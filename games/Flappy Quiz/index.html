@@ -208,6 +208,13 @@ function yeniSoru() {
 
   const siralanmisCevaplar = [...cevaplar].sort((a, b) => b.length - a.length);
   const bulutTipleri = ["big", "normal", "small"];
+  const yPozisyonlari = [Y/2 - BULUT_ARALIK_Y, Y/2, Y/2 + BULUT_ARALIK_Y];
+
+  // Cevapların üst/orta/alt sırasını her soruda rastgele karıştır (Fisher-Yates).
+  for (let i = yPozisyonlari.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [yPozisyonlari[i], yPozisyonlari[j]] = [yPozisyonlari[j], yPozisyonlari[i]];
+  }
 
   bulutlar = [];
   for (let i = 0; i < 3; i++) {
@@ -223,7 +230,6 @@ function yeniSoru() {
     }
 
     const dogruIndex = aktifSoru.cevaplar.indexOf(cevap);
-    const yPozisyonlari = [Y/2 - BULUT_ARALIK_Y, Y/2, Y/2 + BULUT_ARALIK_Y];
 
     bulutlar.push({
       x: BULUT_SAG_SINIR - w / 2,
@@ -747,5 +753,6 @@ window.quizQuestions.ready.then(bank => {
 });
 </script>
 <script src="../../assets/language.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
