@@ -2675,7 +2675,11 @@
                     puanlar[kurban] -= calinan;
                     puanlar[aktif] += calinan;
                     mesaj = `Team ${no} stole ${calinan} points from Team ${kurban + 1}!`;
-                    kasa = { adaylar: rakipler.slice(), hedef: kurban };
+                    // Only show chest animation when there are multiple opponents to choose from.
+                    // With a single opponent, steal directly without the chest mini-game.
+                    if (rakipler.length > 1) {
+                        kasa = { adaylar: rakipler.slice(), hedef: kurban };
+                    }
                 } else {
                     puanlar[aktif] += p;
                     mesaj = `No opponents had points to steal! Team ${no} added +${p} points to themselves!`;
