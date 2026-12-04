@@ -920,9 +920,24 @@
             margin-bottom: 20px;
         }
         .join-icon {
-            font-size: 34px;
-            margin-bottom: 10px;
+            width: 34px;
+            height: 34px;
+            margin: 0 auto 10px;
             display: block;
+            color: #8ad63f;
+        }
+        .join-icon svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Loading spinner */
+        .loading-spinner {
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
         }
         .join-title {
             color: #ffffff;
@@ -977,19 +992,34 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 8px;
-            padding: 12px 16px;
-            background: rgba(110, 187, 48, 0.1);
-            border: 1px solid rgba(110, 187, 48, 0.3);
-            border-radius: 10px;
+            gap: 10px;
+            padding: 16px 20px;
+            background: linear-gradient(135deg, rgba(110, 187, 48, 0.15) 0%, rgba(110, 187, 48, 0.08) 100%);
+            border: 2px solid rgba(110, 187, 48, 0.4);
+            border-radius: 12px;
             color: #8ad63f;
-            font-size: 14px;
-            font-weight: 700;
-            margin-bottom: 16px;
+            font-size: 15px;
+            font-weight: 800;
+            margin-bottom: 20px;
             text-align: center;
+            box-shadow: 0 8px 24px rgba(110, 187, 48, 0.15);
+            animation: badgePop 0.4s cubic-bezier(0.18, 0.89, 0.32, 1.28) forwards;
+        }
+        @keyframes badgePop {
+            from { transform: scale(0.8); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+        .team-check {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+        }
+        .team-check svg {
+            width: 100%;
+            height: 100%;
         }
         .team-badge .team-id {
-            font-size: 20px;
+            font-size: 22px;
             font-weight: 900;
         }
         .team-badge .team-label, .team-badge .team-of {
@@ -1004,10 +1034,16 @@
             margin-bottom: 16px;
         }
         .waiting-icon {
-            font-size: 38px;
-            margin-bottom: 10px;
+            width: 38px;
+            height: 38px;
+            margin: 0 auto 10px;
             display: block;
             animation: floatIcon 2.5s ease-in-out infinite;
+            color: #a0a0a0;
+        }
+        .waiting-icon svg {
+            width: 100%;
+            height: 100%;
         }
         @keyframes floatIcon {
             0%, 100% { transform: translateY(0); }
@@ -1572,7 +1608,16 @@
             <div class="ayar-bolum" id="katilBolum">
                 <div class="join-card">
                     <div class="join-header">
-                        <div class="join-icon">🎮</div>
+                        <div class="join-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M13 2L3 2v9h6l3 3h6a2 2 0 0 0 2-2V2h-7z"/>
+                                <path d="M8 2v2"/>
+                                <path d="M12 2v2"/>
+                                <path d="M16 2v2"/>
+                                <path d="M3 16a2 2 0 0 0-2 2v1h4v-1a2 2 0 0 0-2-2z"/>
+                                <path d="M7 16a2 2 0 0 0-2 2v1h4v-1a2 2 0 0 0-2-2z"/>
+                            </svg>
+                        </div>
                         <h2 class="join-title">Join a Game</h2>
                         <p class="join-subtitle" id="joinSubtitle">Enter the 5-digit game code to join your friend's room</p>
                     </div>
@@ -1586,14 +1631,23 @@
                     
                     <!-- Team assignment badge (shown after connecting) -->
                     <div class="team-badge" id="teamBadge" style="display:none">
-                        <span class="team-label">You are</span>
+                        <div class="team-check">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                        </div>
+                        <span class="team-label">You joined as</span>
                         <span class="team-id" id="teamId">Team 1</span>
                         <span class="team-of">of <span id="teamTotal">2</span> teams</span>
                     </div>
                     
                     <!-- Waiting state -->
                     <div class="waiting-state" id="waitingState" style="display:none">
-                        <div class="waiting-icon">⏳</div>
+                        <div class="waiting-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="loading-spinner">
+                                <circle cx="12" cy="12" r="10"/>
+                            </svg>
+                        </div>
                         <p id="waitingText">Waiting for the host to start the game…</p>
                         <div class="dots"><span></span><span></span><span></span></div>
                     </div>
