@@ -53,9 +53,25 @@
       <a href="games/Grammar%20Clash/index.html"><strong>Oyunu aç →</strong></a>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/game-sentence.png" alt="Sentence Builder oyun görseli" width="360"><br>
+      <h3>Sentence Builder</h3>
+      Karışık kelimeleri doğru sıraya getirerek anlamlı İngilizce cümleler kur.<br><br>
+      <a href="games/Sentence%20Builder/index.html"><strong>Oyunu aç →</strong></a>
+    </td>
+    <td align="center" width="50%"></td>
+  </tr>
 </table>
 
-Her iki oyunda da sağ üstte **çıkış butonu** bulunur. Oyun soruları İngilizcedir; arayüz dili Ayarlar'dan değiştirilebilir.
+Her üç oyununda da sağ üstte **çıkış butonu** bulunur. Oyun soruları İngilizcedir; arayüz dili Ayarlar'dan değiştirilebilir.
+
+### Sentence Builder
+
+- Karışık kelimeleri sıraya dizerek doğru İngilizce cümlesini oluştur.
+- Her doğru cümle puan kazandırır; süre dolduğunda veya yanlış sonuçta can kaybedersin.
+- 3 canınla başlıyorsun; tüm canları kaybettiğinizde oyun biter.
+- En iyi skor tarayıcıda saklanır.
 
 ### Flappy Quiz
 
@@ -155,8 +171,9 @@ assets/
   css/                           base + sayfa bazlı stiller (home, games, about, settings, end)
   vendor/peerjs.min.js           PeerJS (yerel kopya, CDN gerekmez)
   language.js                    İngilizce / Türkçe arayüz metinleri
-  sorular.json                   1000 soruluk ortak dosya
+  sorular.json                   1500 soruluk ortak dosya (Flappy 500, Grammar 500, Sentence 500)
   soru-havuzu.js                 Soru seçimi ve gösterim geçmişi
+  game-sentence.png              Sentence Builder oyun kare karekasi
   readme/                        README ekran görüntüleri
   okul/                          Okul ve ekip görselleri
   ...                            Logo, oyun kartları ve diğer görseller
@@ -165,6 +182,8 @@ games/
     index.html
     assets/                      Oyun görselleri ve sesleri
   Grammar Clash/
+    index.html
+  Sentence Builder/
     index.html
 fonts/                           Yazı tipi dosyaları (Inter, woff2)
 tools/validate.py                Soru bankası ve yerel kaynak doğrulama
