@@ -887,7 +887,8 @@
         }
         .geri-btn {
             display: block;
-            margin: 10px auto 0;
+            margin: 14px auto 0 auto;
+            padding: 8px 16px;
             background: none;
             border: none;
             color: #a0a0a0;
@@ -895,9 +896,202 @@
             font-weight: 600;
             cursor: pointer;
             font-family: inherit;
+            border-radius: 6px;
+            text-align: center;
+            transition: all 0.2s ease;
         }
         .geri-btn:hover {
             color: #ffffff;
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        /* ---------- MODERN KATILMA KARTI ---------- */
+        .join-card {
+            background: linear-gradient(145deg, #2a2a2a 0%, #1e1e1e 100%);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 24px;
+            max-width: 420px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+        .join-header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .join-icon {
+            font-size: 34px;
+            margin-bottom: 10px;
+            display: block;
+        }
+        .join-title {
+            color: #ffffff;
+            font-size: 22px;
+            font-weight: 800;
+            margin: 0 0 8px;
+            letter-spacing: -0.5px;
+        }
+        .join-subtitle {
+            color: #a0a0a0;
+            font-size: 13px;
+            margin: 0;
+            line-height: 1.5;
+        }
+        .join-code-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+        .join-btn {
+            width: 100%;
+            background: linear-gradient(135deg, #8ad63f 0%, #6EBB30 50%, #4e8c1f 100%);
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 17px;
+            padding: 14px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 6px 16px rgba(110, 187, 48, 0.5);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            font-family: inherit;
+        }
+        .join-btn:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px rgba(110, 187, 48, 0.7);
+        }
+        .join-btn:active:not(:disabled) {
+            transform: translateY(0);
+        }
+        .join-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+        
+        /* Team assignment badge */
+        .team-badge {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 16px;
+            background: rgba(110, 187, 48, 0.1);
+            border: 1px solid rgba(110, 187, 48, 0.3);
+            border-radius: 10px;
+            color: #8ad63f;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            text-align: center;
+        }
+        .team-badge .team-id {
+            font-size: 20px;
+            font-weight: 900;
+        }
+        .team-badge .team-label, .team-badge .team-of {
+            color: #a0a0a0;
+            font-weight: 600;
+            font-size: 13px;
+        }
+        
+        /* Waiting state */
+        .waiting-state {
+            text-align: center;
+            margin-bottom: 16px;
+        }
+        .waiting-icon {
+            font-size: 38px;
+            margin-bottom: 10px;
+            display: block;
+            animation: floatIcon 2.5s ease-in-out infinite;
+        }
+        @keyframes floatIcon {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+        .waiting-state p {
+            color: #a0a0a0;
+            font-size: 14px;
+            margin: 0 0 10px;
+            font-weight: 600;
+        }
+        .dots {
+            display: flex;
+            gap: 4px;
+            justify-content: center;
+        }
+        .dots span {
+            width: 7px;
+            height: 7px;
+            background: #6EBB30;
+            border-radius: 50%;
+            display: inline-block;
+            animation: dotPulse 1.4s ease-in-out infinite both;
+        }
+        .dots span:nth-child(1) { animation-delay: -0.32s; }
+        .dots span:nth-child(2) { animation-delay: -0.16s; }
+        .dots span:nth-child(3) { animation-delay: 0s; }
+        @keyframes dotPulse {
+            0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; }
+            40% { transform: scale(1); opacity: 1; }
+        }
+        
+        /* Guest lobby */
+        .guest-lobby {
+            margin-bottom: 16px;
+        }
+        .lobby-title {
+            color: #a0a0a0;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 8px;
+            text-align: center;
+        }
+        .lobby-teams {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .lobby-team {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 12px;
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            color: #e0e0e0;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .lobby-team.you {
+            background: rgba(110, 187, 48, 0.15);
+            border-color: rgba(110, 187, 48, 0.4);
+            color: #8ad63f;
+        }
+        .lobby-team .team-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #a0a0a0;
+            flex-shrink: 0;
+        }
+        .lobby-team.you .team-dot {
+            background: #8ad63f;
+            box-shadow: 0 0 8px rgba(138, 214, 63, 0.6);
+        }
+        .lobby-team .team-name {
+            flex: 1;
+        }
+        .lobby-team .team-status {
+            font-size: 12px;
+            color: #a0a0a0;
         }
         .basla-btn:disabled {
             opacity: 0.45;
@@ -1251,7 +1445,7 @@
     #qmExitBtn{padding:0 11px}
   }
 </style>
-<a id="qmExitBtn" href="../#games" onclick="qmExitGo(event)" aria-label="Oyundan çık, ana sayfaya dön" title="Oyundan Çık">
+<a id="qmExitBtn" href="../../index.html#page=games" onclick="qmExitGo(event)" aria-label="Oyundan çık, ana sayfaya dön" title="Oyundan Çık">
   <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
     <polyline points="16 17 21 12 16 7"/>
@@ -1264,7 +1458,7 @@
     if (e) { e.preventDefault(); }
     try{ if (window.__qmStop) window.__qmStop(); }catch(err){}
     // ana sayfa yolu (games/<oyun>/index.html -> iki seviye yukarı)
-    var home = location.protocol === 'file:' ? new URL('../../index.html#games', location.href).href : new URL('/index.html#games', location.origin).href;
+    var home = location.protocol === 'file:' ? new URL('../../index.html#page=games', location.href).href : new URL('/index.html#page=games', location.origin).href;
     try{
       var ref = document.referrer || '';
       var sameHost = ref && ref.indexOf(location.protocol + '//' + location.host) === 0 && location.protocol !== 'file:';
@@ -1374,13 +1568,44 @@
                 <button class="geri-btn" id="olusturGeri">&larr; Back</button>
             </div>
 
-            <!-- OYUNA KATIL -->
+            <!-- OYUNA KATIL (modern katılma kartı) -->
             <div class="ayar-bolum" id="katilBolum">
-                <span class="ayar-etiket">Enter Game Code</span>
-                <input class="kod-giris" id="kodGiris" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="5" placeholder="00000" autocomplete="off">
-                <button class="basla-btn goster" id="baglanBtn">Connect</button>
-                <p class="durum-metin" id="katilDurum"></p>
-                <button class="geri-btn" id="katilGeri">&larr; Back</button>
+                <div class="join-card">
+                    <div class="join-header">
+                        <div class="join-icon">🎮</div>
+                        <h2 class="join-title">Join a Game</h2>
+                        <p class="join-subtitle" id="joinSubtitle">Enter the 5-digit game code to join your friend's room</p>
+                    </div>
+                    
+                    <div class="join-code-group">
+                        <input class="kod-giris" id="kodGiris" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="5" placeholder="00000" autocomplete="off">
+                        <button class="join-btn" id="baglanBtn">Join Game</button>
+                    </div>
+                    
+                    <p class="durum-metin" id="katilDurum"></p>
+                    
+                    <!-- Team assignment badge (shown after connecting) -->
+                    <div class="team-badge" id="teamBadge" style="display:none">
+                        <span class="team-label">You are</span>
+                        <span class="team-id" id="teamId">Team 1</span>
+                        <span class="team-of">of <span id="teamTotal">2</span> teams</span>
+                    </div>
+                    
+                    <!-- Waiting state -->
+                    <div class="waiting-state" id="waitingState" style="display:none">
+                        <div class="waiting-icon">⏳</div>
+                        <p id="waitingText">Waiting for the host to start the game…</p>
+                        <div class="dots"><span></span><span></span><span></span></div>
+                    </div>
+                    
+                    <!-- Guest lobby (who else is connected) -->
+                    <div class="guest-lobby" id="guestLobby" style="display:none">
+                        <p class="lobby-title">Players in the room</p>
+                        <div class="lobby-teams" id="lobbyTeams"></div>
+                    </div>
+                    
+                    <button class="geri-btn" id="katilGeri">← Back</button>
+                </div>
             </div>
 
             <button class="basla-btn" id="baslaBtn">
@@ -1447,8 +1672,8 @@
     <div class="bildirim" id="bildirim"></div>
 
     <div id="soru-yukleme" role="status" style="position:fixed;inset:0;z-index:10000;background:#191919;color:white;display:grid;place-items:center;font:16px system-ui;text-align:center;padding:20px">Loading questions…</div>
-    <script>document.write('<script src="'+(location.protocol==='file:'?'../../assets/soru-havuzu.js':'/assets/soru-havuzu.js')+'"><\/script>');</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.4/peerjs.min.js" onerror="this.onerror=null;var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js';document.head.appendChild(s);"></script>
+    <script src="/assets/soru-havuzu.js"></script>
+    <script src="/assets/vendor/peerjs.min.js"></script>
     <script>
         const PUANLAR = { kolay: 10, orta: 15, zor: 20 };
         const SORU_SURELERI = { kolay: 10, orta: 15, zor: 20 };
@@ -1496,6 +1721,28 @@
             madalya: `<svg class="ikon" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="15" r="6"/><path d="M12 9L8 2h8l-4 7z" opacity="0.6"/></svg>`,
             defne: `<svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c-4-2-6-6-6-10 0-4 2-8 6-10 4 2 6 6 6 10 0 4-2 8-6 10z"/><path d="M12 22V12"/><path d="M9 15l3-3 3 3"/></svg>`
         };
+
+        // Statik (uygulama içi, güvenli) SVG ikonunu metinle birleştirip bildirim gösterir
+        function ikonluBildirim(ikonSvg, metin) {
+            geriBildirim.textContent = '';
+            geriBildirim.innerHTML = ikonSvg;
+            const span = document.createElement('span');
+            span.textContent = metin;
+            geriBildirim.appendChild(span);
+        }
+
+        // Soru metnini (___ yer tutucusu ile) HTML enjeksiyonuna izin vermeden oluşturur
+        function soruMetniniYaz(soru) {
+            modalSoru.textContent = '';
+            String(soru).split('___').forEach((parca, i) => {
+                if (i > 0) {
+                    const strong = document.createElement('strong');
+                    strong.textContent = '___';
+                    modalSoru.appendChild(strong);
+                }
+                modalSoru.appendChild(document.createTextNode(parca));
+            });
+        }
 
         let sorular = [];
 
@@ -1561,6 +1808,16 @@
         const bildirim = document.getElementById('bildirim');
         const olusturGeri = document.getElementById('olusturGeri');
         const katilGeri = document.getElementById('katilGeri');
+
+        // Yeni katılma kartı elemanları
+        const joinSubtitle = document.getElementById('joinSubtitle');
+        const teamBadge = document.getElementById('teamBadge');
+        const teamIdEl = document.getElementById('teamId');
+        const teamTotalEl = document.getElementById('teamTotal');
+        const waitingState = document.getElementById('waitingState');
+        const waitingText = document.getElementById('waitingText');
+        const guestLobby = document.getElementById('guestLobby');
+        const lobbyTeams = document.getElementById('lobbyTeams');
 
         // Oluşturma akışında takım sayısı bekleniyor mu?
         let olusturAkisi = false;
@@ -1878,9 +2135,14 @@
         katilBtn.addEventListener('click', () => {
             // Doğrudan katılma ekranına git (takım sayısı sormadan)
             bolumGoster('katilBolum');
-            modalAltBaslik.textContent = 'Enter the 5-digit game code';
+            modalAltBaslik.textContent = 'Join a Game';
+            joinSubtitle.textContent = 'Enter the 5-digit game code to join your friend’s room';
             katilDurum.textContent = '';
             baglanBtn.disabled = false;
+            // Katılma kartı elemanlarını sıfırla
+            teamBadge.style.display = 'none';
+            waitingState.style.display = 'none';
+            guestLobby.style.display = 'none';
             kodGiris.focus();
         });
 
@@ -1903,12 +2165,20 @@
             agiTemizle();
             rol = 'misafir';
             baglanBtn.disabled = true;
-            katilDurum.textContent = 'Connecting…';
+            katilDurum.textContent = '';
+            // Katılma kartını connecting durumuna al
+            teamBadge.style.display = 'none';
+            waitingState.style.display = 'block';
+            waitingText.textContent = 'Connecting to the game…';
+            guestLobby.style.display = 'none';
+            kodGiris.disabled = true;
 
             const hata = (metin) => {
                 clearTimeout(zamanAsimi);
                 katilDurum.textContent = metin;
                 baglanBtn.disabled = false;
+                kodGiris.disabled = false;
+                waitingState.style.display = 'none';
             };
             const zamanAsimi = setTimeout(() => {
                 hata('Could not connect. Check the code and try again.');
@@ -1940,15 +2210,28 @@
             if (m.t === 'hos') {
                 takimSayisi = m.takimSayisi;
                 benimTakim = m.takim;
-                katilDurum.textContent = `Connected! You are Team ${m.takim} of ${m.takimSayisi}. Waiting for the host to start…`;
+                // Connecting durumunu bitir, takım rozetini göster
+                waitingState.style.display = 'none';
+                teamBadge.style.display = 'flex';
+                teamIdEl.textContent = `Team ${m.takim}`;
+                teamTotalEl.textContent = m.takimSayisi;
+                katilDurum.textContent = `Connected — you are Team ${m.takim} of ${m.takimSayisi}.`;
+                // Misafir lobisini göster (başlangıçta sadece kendi takımı)
+                guestLobby.style.display = 'block';
+                lobiMisafirGuncelle(m.takim, m.takimSayisi, 1);
             } else if (m.t === 'lobi') {
                 if (benimTakim && !oyunBasladi) {
-                    katilDurum.textContent = `Connected! You are Team ${benimTakim} of ${m.toplam}. Players: ${m.baglanan}/${m.toplam}. Waiting for the host…`;
+                    waitingText.textContent = `Waiting for the host to start the game…`;
+                    katilDurum.textContent = `Connected! You are Team ${benimTakim} of ${m.toplam}. Players: ${m.baglanan}/${m.toplam}.`;
+                    // Lobiyi güncelle: bağlı takım sayısı kadar rozet göster
+                    lobiMisafirGuncelle(benimTakim, m.toplam, m.baglanan);
                 }
             } else if (m.t === 'red') {
                 redMesaji = m.neden;
                 katilDurum.textContent = m.neden;
                 baglanBtn.disabled = false;
+                kodGiris.disabled = false;
+                waitingState.style.display = 'none';
             } else if (m.t === 'basla') {
                 takimSayisi = m.takimSayisi;
                 oyunBasladi = true;
@@ -1963,6 +2246,27 @@
                 durumUygula(m);
             } else if (m.t === 'sonucTablosu') {
                 sonucTablosunuGoster(m);
+            }
+        }
+
+        // Misafir tarafında odadaki takımları göster (başka cihazlardan gelen lobi güncellemeleriyle)
+        function lobiMisafirGuncelle(benimTakim, toplam, baglanan) {
+            lobbyTeams.innerHTML = '';
+            for (let t = 1; t <= toplam; t++) {
+                const div = document.createElement('div');
+                div.className = `lobby-team${t === benimTakim ? ' you' : ''}`;
+                const dot = document.createElement('div');
+                dot.className = 'team-dot';
+                const name = document.createElement('span');
+                name.className = 'team-name';
+                name.textContent = t === benimTakim ? 'You' : `Team ${t}`;
+                const status = document.createElement('span');
+                status.className = 'team-status';
+                status.textContent = t === benimTakim ? 'You' : (t <= baglanan ? 'Connected' : 'Waiting…');
+                div.appendChild(dot);
+                div.appendChild(name);
+                div.appendChild(status);
+                lobbyTeams.appendChild(div);
             }
         }
 
@@ -2206,9 +2510,15 @@
                 else if (aksiyonTipi === 'birinci_ol') aksiyonMetni = 'Instantly Become 1st Place';
 
                 modalPuanMetin.textContent = 'Choose amount';
-                modalSoru.innerHTML = etkilesim
-                    ? `You selected: <strong>${aksiyonMetni}</strong><br>How many points do you want to use?`
-                    : `Team ${siradakiTakim} selected: <strong>${aksiyonMetni}</strong>`;
+                modalSoru.textContent = '';
+                modalSoru.appendChild(document.createTextNode(etkilesim ? 'You selected: ' : `Team ${siradakiTakim} selected: `));
+                const aksiyonEl = document.createElement('strong');
+                aksiyonEl.textContent = aksiyonMetni;
+                modalSoru.appendChild(aksiyonEl);
+                if (etkilesim) {
+                    modalSoru.appendChild(document.createElement('br'));
+                    modalSoru.appendChild(document.createTextNode('How many points do you want to use?'));
+                }
 
                 [5, 10, 15, 20, 25].forEach(p => {
                     const btn = document.createElement('button');
@@ -2226,7 +2536,7 @@
 
                 const puan = PUANLAR[veri.zorluk];
                 modalPuanMetin.textContent = puan + ' Points';
-                modalSoru.innerHTML = veri.soru.replace('___', '<strong>___</strong>');
+                soruMetniniYaz(veri.soru);
 
                 veri.siklar.forEach((sik, i) => {
                     const btn = document.createElement('button');
@@ -2239,7 +2549,10 @@
 
             if (!etkilesim) {
                 siklarKutu.querySelectorAll('.sik').forEach(b => b.classList.add('devre-disi'));
-                geriBildirim.innerHTML = `<span>Team ${siradakiTakim} is answering…</span>`;
+                geriBildirim.textContent = '';
+                const bekleyenSpan = document.createElement('span');
+                bekleyenSpan.textContent = `Team ${siradakiTakim} is answering…`;
+                geriBildirim.appendChild(bekleyenSpan);
             }
 
             modalArkaplan.classList.add('acik');
@@ -2295,7 +2608,7 @@
 
             if (tip === 'kendine_ekle') {
                 puanlar[aktif] += p;
-                mesaj = `Team ${no} added <strong>+${p}</strong> points to themselves!`;
+                mesaj = `Team ${no} added +${p} points to themselves!`;
 
             } else if (tip === 'rakipten_cal') {
                 const rakipler = [];
@@ -2307,11 +2620,11 @@
                     const calinan = Math.min(p, puanlar[kurban]);
                     puanlar[kurban] -= calinan;
                     puanlar[aktif] += calinan;
-                    mesaj = `Team ${no} stole <strong>${calinan}</strong> points from Team ${kurban + 1}!`;
+                    mesaj = `Team ${no} stole ${calinan} points from Team ${kurban + 1}!`;
                     kasa = { adaylar: rakipler.slice(), hedef: kurban };
                 } else {
                     puanlar[aktif] += p;
-                    mesaj = `No opponents had points to steal! Team ${no} added <strong>+${p}</strong> points to themselves!`;
+                    mesaj = `No opponents had points to steal! Team ${no} added +${p} points to themselves!`;
                 }
 
             } else if (tip === 'rakibe_ver') {
@@ -2321,17 +2634,17 @@
                 }
                 const hedef = rakipler[Math.floor(Math.random() * rakipler.length)];
                 puanlar[hedef] += p;
-                mesaj = `Team ${no} gave <strong>+${p}</strong> points to Team ${hedef + 1}!`;
+                mesaj = `Team ${no} gave +${p} points to Team ${hedef + 1}!`;
 
             } else if (tip === 'birinci_ol') {
                 const enYuksek = Math.max(...puanlar);
                 if (puanlar[aktif] === enYuksek && puanlar.filter(x => x === enYuksek).length === 1) {
                     puanlar[aktif] += p;
-                    mesaj = `You were already 1st! You gained an extra <strong>+${p}</strong> points!`;
+                    mesaj = `You were already 1st! You gained an extra +${p} points!`;
                 } else {
                     puanlar[aktif] = enYuksek + p;
                     birinciOldu = true;
-                    mesaj = `Team ${no} instantly jumped to <strong>1st place</strong>! (Score: ${puanlar[aktif]})`;
+                    mesaj = `Team ${no} instantly jumped to 1st place! (Score: ${puanlar[aktif]})`;
                 }
             }
             return { mesaj, birinciOldu, kasa };
@@ -2347,7 +2660,7 @@
         }
 
         function bonusMesajiGoster(sonuc) {
-            geriBildirim.innerHTML = `${IKONLAR.hediye}<span>${sonuc.mesaj}</span>`;
+            ikonluBildirim(IKONLAR.hediye, sonuc.mesaj);
             geriBildirim.className = 'geri-bildirim bonus-bildirim';
             geriBildirim.style.color = '#f2c94c';
         }
@@ -2360,7 +2673,7 @@
 
             // Rakipten puan çalma: önce kasa animasyonu, puanlar çıkan takımdan animasyon bitince alınır
             if (sonuc.tip === 'bonus' && sonuc.kasa) {
-                geriBildirim.innerHTML = `${IKONLAR.hediye}<span>Drawing a team…</span>`;
+                ikonluBildirim(IKONLAR.hediye, 'Drawing a team…');
                 geriBildirim.className = 'geri-bildirim bonus-bildirim';
                 geriBildirim.style.color = '#f2c94c';
                 kutuyuKapatVeSirayiGec(sonuc.index);
@@ -2383,12 +2696,12 @@
                 const btn = tumSiklar[sonuc.secilen];
                 if (sonuc.dogru) {
                     if (btn) btn.classList.add('dogru');
-                    geriBildirim.innerHTML = `${IKONLAR.dogru}<span>Correct! +${sonuc.puan} points (Team ${sonuc.takimNo})</span>`;
+                    ikonluBildirim(IKONLAR.dogru, `Correct! +${sonuc.puan} points (Team ${sonuc.takimNo})`);
                     geriBildirim.className = 'geri-bildirim dogru';
                 } else {
                     if (btn) btn.classList.add('yanlis');
                     const mesaj = sonuc.sureDoldu ? 'Time is up! Correct answer: ' : 'Wrong. Correct answer: ';
-                    geriBildirim.innerHTML = `${IKONLAR.yanlis}<span>${mesaj}${String.fromCharCode(65 + sonuc.dogruIndex)}</span>`;
+                    ikonluBildirim(IKONLAR.yanlis, mesaj + String.fromCharCode(65 + sonuc.dogruIndex));
                     geriBildirim.className = 'geri-bildirim yanlis';
                 }
             } else {
@@ -2590,9 +2903,16 @@
         if (davetEslesme) {
             secilenMod = 'farkli';
             bolumGoster('katilBolum');
+            modalAltBaslik.textContent = 'Join a Game';
+            joinSubtitle.textContent = 'Joining your game…';
             kodGiris.value = davetEslesme[1];
-            modalAltBaslik.textContent = 'Joining your game';
-            katilDurum.textContent = 'Connecting…';
+            katilDurum.textContent = '';
+            // Katılma kartını connecting durumuna al
+            teamBadge.style.display = 'none';
+            waitingState.style.display = 'block';
+            waitingText.textContent = 'Connecting to the game…';
+            guestLobby.style.display = 'none';
+            kodGiris.disabled = true;
             let bekleme = 0;
             const peerBekle = setInterval(() => {
                 if (typeof Peer !== 'undefined') {
@@ -2602,6 +2922,8 @@
                     clearInterval(peerBekle);
                     katilDurum.textContent = 'Connection service could not be loaded. Check your internet and try again.';
                     baglanBtn.disabled = false;
+                    kodGiris.disabled = false;
+                    waitingState.style.display = 'none';
                 }
             }, 100);
         }
@@ -2609,7 +2931,7 @@
     </script>
 <script>
   { const langScript=document.createElement('script');
-    langScript.src=location.protocol==='file:'?'../../assets/language.js':'/assets/language.js';
+    langScript.src='/assets/language.js';
     document.body.appendChild(langScript); }
 </script>
 </body>

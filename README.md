@@ -93,7 +93,7 @@ Doğru cevapta puan kalan süreye göre hesaplanır: ne kadar hızlı cevap, o k
 3. Davet bağlantısını açan oyuncu kod yazmadan odaya katılır. İsteyen oyuncu kodu elle de girebilir.
 4. Herkes katıldığında kurucu oyunu başlatır.
 
-> Farklı cihaz modu internet bağlantısı ve CDN üzerinden yüklenen **PeerJS** kullanır. Odayı oluşturan oyuncu bağlantısını açık tutmalıdır. Bağlantı, sitenin yayınlandığı alan adını kullanır.
+> Farklı cihaz modu, siteye paketlenmiş **PeerJS** (`assets/vendor/peerjs.min.js`) ile çalışır; ancak sinyalleşme PeerJS bulut hizmetine gider, yani yine de internet gerekir. Odayı oluşturan oyuncu bağlantısını açık tutmalıdır. Bağlantı, sitenin yayınlandığı alan adını kullanır.
 
 ## Soru havuzu
 
@@ -127,7 +127,13 @@ Projeyi indirdikten sonra proje klasöründe basit bir yerel sunucu başlat:
 python3 -m http.server 8000
 ```
 
-Tarayıcıda **http://localhost:8000** adresini aç. Aynı cihaz oyunları için ayrıca kurulum gerekmez.
+Tarayıcıda **http://localhost:8000** adresini aç. Aynı cihaz oyunları için ayrıca kurulum gerekmez. Site `file://` protokolüyle açılamaz; mutlaka bir HTTP sunucusu üzerinden açılmalıdır.
+
+Katkıda bulunmadan önce soruların ve yerel kaynakların sağlam olduğunu doğrula:
+
+```bash
+python tools/validate.py
+```
 
 > Davet bağlantılarındaki `/grammar-clash/room/12345` biçimi yönlendirme gerektirir. Basit Python sunucusu bu yönlendirmeyi kendiliğinden yapmaz; yerelde oyun koduyla katılabilirsin. Paylaşılabilir bağlantıları yayınlanmış sitede test et.
 
@@ -144,8 +150,10 @@ Tarayıcıda **http://localhost:8000** adresini aç. Aynı cihaz oyunları için
 
 ```text
 index.html                       Ana sayfa, Oyunlar, Hakkında ve Ayarlar
-vercel.json                      Davet bağlantısı yönlendirmesi
+vercel.json                      Davet bağlantısı yönlendirmesi ve güvenlik/cache başlıkları
 assets/
+  css/                           base + sayfa bazlı stiller (home, games, about, settings, end)
+  vendor/peerjs.min.js           PeerJS (yerel kopya, CDN gerekmez)
   language.js                    İngilizce / Türkçe arayüz metinleri
   sorular.json                   1000 soruluk ortak dosya
   soru-havuzu.js                 Soru seçimi ve gösterim geçmişi
@@ -158,7 +166,9 @@ games/
     assets/                      Oyun görselleri ve sesleri
   Grammar Clash/
     index.html
-fonts/                           Yazı tipi dosyaları
+fonts/                           Yazı tipi dosyaları (Inter, woff2)
+tools/validate.py                Soru bankası ve yerel kaynak doğrulama
+.github/workflows/validate.yml   Her push/PR'da doğrulama çalıştırır
 ```
 
 ## Projenin arkasında

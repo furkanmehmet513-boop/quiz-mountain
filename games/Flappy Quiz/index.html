@@ -44,7 +44,7 @@
     #qmExitBtn{padding:0 11px}
   }
 </style>
-<a id="qmExitBtn" href="../#games" onclick="qmExitGo(event)" aria-label="Oyundan çık, ana sayfaya dön" title="Oyundan Çık">
+<a id="qmExitBtn" href="../../index.html#page=games" onclick="qmExitGo(event)" aria-label="Oyundan çık, ana sayfaya dön" title="Oyundan Çık">
   <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
     <polyline points="16 17 21 12 16 7"/>
@@ -179,7 +179,8 @@ function sifirla() {
   kareSayaci = 0;
   arkaplanKaydirma = 0;
   zeminKaydirma = 0;
-  enIyi = parseInt(localStorage.getItem("flappyQuizEnIyi") || "0");
+  enIyi = parseInt(localStorage.getItem("flappyQuizEnIyi") || "0", 10);
+  if (!Number.isFinite(enIyi) || enIyi < 0) enIyi = 0;
 
   can = 3;
   maxCan = 3;

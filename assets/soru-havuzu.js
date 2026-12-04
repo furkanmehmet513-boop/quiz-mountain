@@ -11,7 +11,7 @@
   });
   window.quizQuestions={ready, pick(game, pool){
     if(!Array.isArray(pool)||!pool.length)throw Error('Empty question pool');
-    try {const stored=JSON.parse(localStorage.getItem(cacheKey)||'{}');if(Array.isArray(stored[game]))memory[game]=stored[game].filter(x=>typeof x==='string');if(Array.isArray(stored[game==='flappy'?'grammar':'flappy']))memory[game==='flappy'?'grammar':'flappy']=stored[game==='flappy'?'grammar':'flappy'];}catch(_){}
+    try {const stored=JSON.parse(localStorage.getItem(cacheKey)||'{}');for(const k of ['flappy','grammar'])if(Array.isArray(stored[k]))memory[k]=stored[k].filter(x=>typeof x==='string');}catch(_){}
     const valid=new Set(pool.map(q=>q.id)); let seen=new Set((memory[game]||[]).filter(id=>valid.has(id)));
     let available=pool.filter(q=>!seen.has(q.id));
     if(!available.length){const last=memory[game][memory[game].length-1];seen.clear();memory[game]=[];available=pool.length>1?pool.filter(q=>q.id!==last):pool.slice()}
