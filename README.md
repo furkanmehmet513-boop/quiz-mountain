@@ -44,13 +44,13 @@
       <img src="assets/game-flappy.png" alt="Flappy Quiz oyun görseli" width="360"><br>
       <h3>Flappy Quiz</h3>
       Kuşu uçur, doğru cevabı bul ve puanını yükselt.<br><br>
-      <a href="[games/Flappy%20Quiz/index.html](https://quiz-mountain.vercel.app/games/Flappy%20Quiz/index.html)"><strong>Oyunu aç →</strong></a>
+      <a href="games/Flappy%20Quiz/index.html"><strong>Oyunu aç →</strong></a>
     </td>
     <td align="center" width="50%">
       <img src="assets/game-grammar.png" alt="Grammar Clash oyun görseli" width="360"><br>
       <h3>Grammar Clash</h3>
       Takımını seç, İngilizce sorularını cevapla ve rakiplerinle yarış.<br><br>
-      <a href="[games/Grammar%20Clash/index.html](https://quiz-mountain.vercel.app/games/Grammar%20Clash/index.html)"><strong>Oyunu aç →</strong></a>
+      <a href="games/Grammar%20Clash/index.html"><strong>Oyunu aç →</strong></a>
     </td>
   </tr>
 </table>
