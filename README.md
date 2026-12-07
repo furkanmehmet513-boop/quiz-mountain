@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="#oyunlar">Oyunlar</a> ·
+  <a href="#grammar-astronot">Grammar Astronot</a> ·
   <a href="#grammar-clash">Grammar Clash</a> ·
   <a href="#ayarlar">Ayarlar</a> ·
   <a href="#çalıştırma">Çalıştırma</a>
@@ -40,14 +41,20 @@
 
 <table>
   <tr>
-    <td align="center" width="50%">
-      <img src="assets/game-flappy.png" alt="Flappy Quiz oyun görseli" width="360"><br>
+    <td align="center" width="33%">
+      <img src="assets/game-flappy.png" alt="Flappy Quiz oyun görseli" width="280"><br>
       <h3>Flappy Quiz</h3>
       Kuşu uçur, doğru cevabı bul ve puanını yükselt.<br><br>
       <a href="games/Flappy%20Quiz/index.html"><strong>Oyunu aç →</strong></a>
     </td>
-    <td align="center" width="50%">
-      <img src="assets/game-grammar.png" alt="Grammar Clash oyun görseli" width="360"><br>
+    <td align="center" width="33%">
+      <img src="assets/game-astronaut.png" alt="Grammar Astronot oyun görseli" width="280"><br>
+      <h3>Grammar Astronot</h3>
+      Uzay labirentinde ilerle ve doğru cevabı bul.<br><br>
+      <a href="games/Grammar%20Astronot/index.html"><strong>Oyunu aç →</strong></a>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/game-grammar.png" alt="Grammar Clash oyun görseli" width="280"><br>
       <h3>Grammar Clash</h3>
       Takımını seç, İngilizce sorularını cevapla ve rakiplerinle yarış.<br><br>
       <a href="games/Grammar%20Clash/index.html"><strong>Oyunu aç →</strong></a>
@@ -55,7 +62,7 @@
   </tr>
 </table>
 
-Her iki oyunda da sağ üstte **çıkış butonu** bulunur. Oyun soruları İngilizcedir; arayüz dili Ayarlar'dan değiştirilebilir.
+Üç oyunda da sağ üstte **çıkış butonu** bulunur. Oyun soruları İngilizcedir; arayüz dili Ayarlar'dan değiştirilebilir.
 
 ### Flappy Quiz
 
@@ -63,6 +70,12 @@ Her iki oyunda da sağ üstte **çıkış butonu** bulunur. Oyun soruları İngi
 - Soruyu oku ve doğru cevabın bulunduğu buluta ulaş.
 - Doğru cevaplarla puan kazan; canlarını korumaya çalış.
 - En iyi skor tarayıcıda saklanır.
+
+### Grammar Astronot
+
+- Uzay temalı labirentte astronotu yönlendir.
+- Doğru cevaplı kapıdan geç, yanlış cevaptan uzak dur.
+- Her doğru cevap puan kazandırır; seri yaptıkça tempo artar.
 
 ### Grammar Clash
 
@@ -97,7 +110,7 @@ Doğru cevapta puan kalan süreye göre hesaplanır: ne kadar hızlı cevap, o k
 
 ## Soru havuzu
 
-Oyunlar soruları `assets/sorular.json` dosyasından yükler: Flappy Quiz için 500, Grammar Clash için 500 soru. Her sorunun oyununa özgü ID'si, zorluğu, konusu, seçenekleri ve doğru cevap indeksi bulunur. Gösterilen soru ID'leri tarayıcıdaki `quizMountainSeenQuestionsV1` anahtarında oyun bazında saklanır. Bir oyundaki 500 sorunun tamamı gösterildiğinde o oyunun geçmişi sıfırlanır ve yeni tur başlar. Grammar Clash'in farklı cihaz modunda soru seçimi ve soru geçmişi oda kurucusunun cihazında yönetilir.
+Oyunlar soruları `assets/sorular.json` dosyasından yükler: Flappy Quiz için 500, Grammar Clash için 500, Grammar Astronot için 500 soru. Her sorunun oyununa özgü ID'si, zorluğu, konusu, seçenekleri ve doğru cevap indeksi bulunur. Gösterilen soru ID'leri tarayıcıdaki `quizMountainSeenQuestionsV1` anahtarında oyun bazında saklanır. Bir oyundaki 500 sorunun tamamı gösterildiğinde o oyunun geçmişi sıfırlanır ve yeni tur başlar. Grammar Clash'in farklı cihaz modunda soru seçimi ve soru geçmişi oda kurucusunun cihazında yönetilir.
 
 Soru dosyasının yüklenmesi için siteyi HTTP sunucusuyla veya yayınlanmış adreste aç; `file://` üzerinden açmak tarayıcı güvenliği nedeniyle çalışmayabilir. Tarayıcı verileri silinirse soru geçmişi de silinir.
 
@@ -155,7 +168,7 @@ assets/
   css/                           base + sayfa bazlı stiller (home, games, about, settings, end)
   vendor/peerjs.min.js           PeerJS (yerel kopya, CDN gerekmez)
   language.js                    İngilizce / Türkçe arayüz metinleri
-  sorular.json                   1000 soruluk ortak dosya (Flappy 500, Grammar 500)
+  sorular.json                   1500 soruluk ortak dosya (Flappy 500, Clash 500, Astronot 500)
   soru-havuzu.js                 Soru seçimi ve gösterim geçmişi
   readme/                        README ekran görüntüleri
   okul/                          Okul ve ekip görselleri
@@ -164,6 +177,9 @@ games/
   Flappy Quiz/
     index.html
     assets/                      Oyun görselleri ve sesleri
+  Grammar Astronot/
+    index.html
+    assets/                      Astronot, uzaylı ve uzay görselleri
   Grammar Clash/
     index.html
 fonts/                           Yazı tipi dosyaları (Inter, woff2)

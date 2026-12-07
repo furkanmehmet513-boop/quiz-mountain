@@ -12504,6 +12504,6508 @@
         ],
         "correct": 1
       }
+    ],
+    "grammar_astronaut": [
+      {
+        "id": "GA-0001",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the oxygen levels every morning.",
+        "options": [
+          "checked",
+          "is checking",
+          "check",
+          "checks"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0002",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the oxygen levels right now.",
+        "options": [
+          "check",
+          "are checking",
+          "is checking",
+          "checks"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0003",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the oxygen levels before every mission.",
+        "options": [
+          "checked",
+          "are checking",
+          "checks",
+          "check"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0004",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the oxygen levels.",
+        "options": [
+          "check",
+          "is checking",
+          "are checking",
+          "checked"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0005",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the oxygen levels.",
+        "options": [
+          "checks",
+          "checked",
+          "check",
+          "is checking"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0006",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the oxygen levels.",
+        "options": [
+          "checked",
+          "checks",
+          "will check",
+          "is checking"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0007",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the oxygen levels during lunch.",
+        "options": [
+          "check",
+          "checked",
+          "checks",
+          "checking"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0008",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the oxygen levels before launch?",
+        "options": [
+          "checking",
+          "check",
+          "checks",
+          "checked"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0009",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the oxygen levels yesterday?",
+        "options": [
+          "checked",
+          "checks",
+          "checking",
+          "check"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0010",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the oxygen levels before launch.",
+        "options": [
+          "checking",
+          "checked",
+          "check",
+          "checks"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0011",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the control panel every morning.",
+        "options": [
+          "checked",
+          "checks",
+          "is checking",
+          "check"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0012",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the control panel right now.",
+        "options": [
+          "checks",
+          "is checking",
+          "are checking",
+          "check"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0013",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the control panel before every mission.",
+        "options": [
+          "are checking",
+          "checked",
+          "check",
+          "checks"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0014",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the control panel.",
+        "options": [
+          "is checking",
+          "check",
+          "are checking",
+          "checked"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0015",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the control panel.",
+        "options": [
+          "checks",
+          "checked",
+          "check",
+          "is checking"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0016",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the control panel.",
+        "options": [
+          "checks",
+          "is checking",
+          "checked",
+          "will check"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0017",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the control panel during lunch.",
+        "options": [
+          "checking",
+          "checks",
+          "checked",
+          "check"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0018",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the control panel before launch?",
+        "options": [
+          "check",
+          "checks",
+          "checked",
+          "checking"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0019",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the control panel yesterday?",
+        "options": [
+          "check",
+          "checked",
+          "checking",
+          "checks"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0020",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the control panel before launch.",
+        "options": [
+          "checking",
+          "checks",
+          "check",
+          "checked"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0021",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the space suit every morning.",
+        "options": [
+          "inspected",
+          "inspect",
+          "is inspecting",
+          "inspects"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0022",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the space suit right now.",
+        "options": [
+          "are inspecting",
+          "inspect",
+          "inspects",
+          "is inspecting"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0023",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the space suit before every mission.",
+        "options": [
+          "inspected",
+          "inspect",
+          "are inspecting",
+          "inspects"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0024",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the space suit.",
+        "options": [
+          "inspect",
+          "are inspecting",
+          "is inspecting",
+          "inspected"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0025",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the space suit.",
+        "options": [
+          "inspect",
+          "is inspecting",
+          "inspected",
+          "inspects"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0026",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the space suit.",
+        "options": [
+          "inspected",
+          "inspects",
+          "will inspect",
+          "is inspecting"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0027",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the space suit during lunch.",
+        "options": [
+          "inspecting",
+          "inspected",
+          "inspect",
+          "inspects"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0028",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the space suit before launch?",
+        "options": [
+          "inspect",
+          "inspecting",
+          "inspects",
+          "inspected"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0029",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the space suit yesterday?",
+        "options": [
+          "inspected",
+          "inspect",
+          "inspects",
+          "inspecting"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0030",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the space suit before launch.",
+        "options": [
+          "inspecting",
+          "inspected",
+          "inspect",
+          "inspects"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0031",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the solar panels every morning.",
+        "options": [
+          "inspected",
+          "is inspecting",
+          "inspects",
+          "inspect"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0032",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the solar panels right now.",
+        "options": [
+          "is inspecting",
+          "inspects",
+          "are inspecting",
+          "inspect"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0033",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the solar panels before every mission.",
+        "options": [
+          "inspected",
+          "are inspecting",
+          "inspect",
+          "inspects"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0034",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the solar panels.",
+        "options": [
+          "inspect",
+          "are inspecting",
+          "is inspecting",
+          "inspected"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0035",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the solar panels.",
+        "options": [
+          "inspects",
+          "is inspecting",
+          "inspected",
+          "inspect"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0036",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the solar panels.",
+        "options": [
+          "will inspect",
+          "is inspecting",
+          "inspected",
+          "inspects"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0037",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the solar panels during lunch.",
+        "options": [
+          "inspected",
+          "inspects",
+          "inspect",
+          "inspecting"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0038",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the solar panels before launch?",
+        "options": [
+          "inspects",
+          "inspect",
+          "inspecting",
+          "inspected"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0039",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the solar panels yesterday?",
+        "options": [
+          "inspects",
+          "inspected",
+          "inspect",
+          "inspecting"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0040",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the solar panels before launch.",
+        "options": [
+          "inspected",
+          "inspect",
+          "inspecting",
+          "inspects"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0041",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the antenna every morning.",
+        "options": [
+          "repair",
+          "repaired",
+          "is repairing",
+          "repairs"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0042",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the antenna right now.",
+        "options": [
+          "repairs",
+          "is repairing",
+          "repair",
+          "are repairing"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0043",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the antenna before every mission.",
+        "options": [
+          "repair",
+          "are repairing",
+          "repaired",
+          "repairs"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0044",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the antenna.",
+        "options": [
+          "are repairing",
+          "repaired",
+          "is repairing",
+          "repair"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0045",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the antenna.",
+        "options": [
+          "repair",
+          "repaired",
+          "repairs",
+          "is repairing"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0046",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the antenna.",
+        "options": [
+          "repairs",
+          "is repairing",
+          "will repair",
+          "repaired"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0047",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the antenna during lunch.",
+        "options": [
+          "repairing",
+          "repair",
+          "repairs",
+          "repaired"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0048",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the antenna before launch?",
+        "options": [
+          "repairs",
+          "repairing",
+          "repair",
+          "repaired"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0049",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the antenna yesterday?",
+        "options": [
+          "repaired",
+          "repair",
+          "repairing",
+          "repairs"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0050",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the antenna before launch.",
+        "options": [
+          "repaired",
+          "repair",
+          "repairs",
+          "repairing"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0051",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the air filter every morning.",
+        "options": [
+          "repair",
+          "repaired",
+          "repairs",
+          "is repairing"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0052",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the air filter right now.",
+        "options": [
+          "are repairing",
+          "repair",
+          "repairs",
+          "is repairing"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0053",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the air filter before every mission.",
+        "options": [
+          "repaired",
+          "repair",
+          "repairs",
+          "are repairing"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0054",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the air filter.",
+        "options": [
+          "repair",
+          "are repairing",
+          "is repairing",
+          "repaired"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0055",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the air filter.",
+        "options": [
+          "is repairing",
+          "repaired",
+          "repair",
+          "repairs"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0056",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the air filter.",
+        "options": [
+          "is repairing",
+          "will repair",
+          "repaired",
+          "repairs"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0057",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the air filter during lunch.",
+        "options": [
+          "repair",
+          "repairs",
+          "repaired",
+          "repairing"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0058",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the air filter before launch?",
+        "options": [
+          "repairing",
+          "repairs",
+          "repair",
+          "repaired"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0059",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the air filter yesterday?",
+        "options": [
+          "repairing",
+          "repairs",
+          "repair",
+          "repaired"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0060",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the air filter before launch.",
+        "options": [
+          "repair",
+          "repaired",
+          "repairs",
+          "repairing"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0061",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the navigation system every morning.",
+        "options": [
+          "tested",
+          "is testing",
+          "test",
+          "tests"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0062",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the navigation system right now.",
+        "options": [
+          "tests",
+          "are testing",
+          "is testing",
+          "test"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0063",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the navigation system before every mission.",
+        "options": [
+          "tested",
+          "tests",
+          "are testing",
+          "test"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0064",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the navigation system.",
+        "options": [
+          "is testing",
+          "are testing",
+          "test",
+          "tested"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0065",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the navigation system.",
+        "options": [
+          "is testing",
+          "test",
+          "tested",
+          "tests"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0066",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the navigation system.",
+        "options": [
+          "will test",
+          "tested",
+          "tests",
+          "is testing"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0067",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the navigation system during lunch.",
+        "options": [
+          "tests",
+          "tested",
+          "testing",
+          "test"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0068",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the navigation system before launch?",
+        "options": [
+          "tested",
+          "testing",
+          "tests",
+          "test"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0069",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the navigation system yesterday?",
+        "options": [
+          "tested",
+          "test",
+          "testing",
+          "tests"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0070",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the navigation system before launch.",
+        "options": [
+          "testing",
+          "test",
+          "tests",
+          "tested"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0071",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the radio every morning.",
+        "options": [
+          "tested",
+          "test",
+          "is testing",
+          "tests"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0072",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the radio right now.",
+        "options": [
+          "tests",
+          "is testing",
+          "are testing",
+          "test"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0073",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the radio before every mission.",
+        "options": [
+          "tests",
+          "are testing",
+          "test",
+          "tested"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0074",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the radio.",
+        "options": [
+          "is testing",
+          "test",
+          "are testing",
+          "tested"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0075",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the radio.",
+        "options": [
+          "tests",
+          "test",
+          "is testing",
+          "tested"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0076",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the radio.",
+        "options": [
+          "is testing",
+          "tests",
+          "tested",
+          "will test"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0077",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the radio during lunch.",
+        "options": [
+          "tested",
+          "test",
+          "testing",
+          "tests"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0078",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the radio before launch?",
+        "options": [
+          "tested",
+          "test",
+          "tests",
+          "testing"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0079",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the radio yesterday?",
+        "options": [
+          "test",
+          "tests",
+          "tested",
+          "testing"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0080",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the radio before launch.",
+        "options": [
+          "tested",
+          "testing",
+          "tests",
+          "test"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0081",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the visor every morning.",
+        "options": [
+          "cleaned",
+          "cleans",
+          "clean",
+          "is cleaning"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0082",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the visor right now.",
+        "options": [
+          "clean",
+          "cleans",
+          "is cleaning",
+          "are cleaning"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0083",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the visor before every mission.",
+        "options": [
+          "clean",
+          "cleaned",
+          "cleans",
+          "are cleaning"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0084",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the visor.",
+        "options": [
+          "cleaned",
+          "is cleaning",
+          "are cleaning",
+          "clean"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0085",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the visor.",
+        "options": [
+          "clean",
+          "cleaned",
+          "is cleaning",
+          "cleans"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0086",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the visor.",
+        "options": [
+          "is cleaning",
+          "cleaned",
+          "will clean",
+          "cleans"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0087",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the visor during lunch.",
+        "options": [
+          "cleaned",
+          "cleaning",
+          "cleans",
+          "clean"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0088",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the visor before launch?",
+        "options": [
+          "cleans",
+          "cleaned",
+          "clean",
+          "cleaning"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0089",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the visor yesterday?",
+        "options": [
+          "clean",
+          "cleans",
+          "cleaned",
+          "cleaning"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0090",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the visor before launch.",
+        "options": [
+          "cleaning",
+          "cleaned",
+          "clean",
+          "cleans"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0091",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the observation window every morning.",
+        "options": [
+          "cleaned",
+          "is cleaning",
+          "cleans",
+          "clean"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0092",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the observation window right now.",
+        "options": [
+          "cleans",
+          "are cleaning",
+          "clean",
+          "is cleaning"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0093",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the observation window before every mission.",
+        "options": [
+          "are cleaning",
+          "clean",
+          "cleaned",
+          "cleans"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0094",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the observation window.",
+        "options": [
+          "cleaned",
+          "are cleaning",
+          "is cleaning",
+          "clean"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0095",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the observation window.",
+        "options": [
+          "cleans",
+          "clean",
+          "is cleaning",
+          "cleaned"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0096",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the observation window.",
+        "options": [
+          "is cleaning",
+          "cleaned",
+          "will clean",
+          "cleans"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0097",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the observation window during lunch.",
+        "options": [
+          "cleans",
+          "cleaning",
+          "cleaned",
+          "clean"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0098",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the observation window before launch?",
+        "options": [
+          "cleaned",
+          "clean",
+          "cleaning",
+          "cleans"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0099",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the observation window yesterday?",
+        "options": [
+          "clean",
+          "cleaning",
+          "cleans",
+          "cleaned"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0100",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the observation window before launch.",
+        "options": [
+          "cleaned",
+          "cleaning",
+          "cleans",
+          "clean"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0101",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ rock samples every morning.",
+        "options": [
+          "collects",
+          "collected",
+          "collect",
+          "is collecting"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0102",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ rock samples right now.",
+        "options": [
+          "collect",
+          "collects",
+          "are collecting",
+          "is collecting"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0103",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ rock samples before every mission.",
+        "options": [
+          "collects",
+          "collected",
+          "are collecting",
+          "collect"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0104",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ rock samples.",
+        "options": [
+          "collected",
+          "collect",
+          "is collecting",
+          "are collecting"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0105",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ rock samples.",
+        "options": [
+          "collected",
+          "is collecting",
+          "collect",
+          "collects"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0106",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ rock samples.",
+        "options": [
+          "collected",
+          "collects",
+          "will collect",
+          "is collecting"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0107",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ rock samples during lunch.",
+        "options": [
+          "collect",
+          "collects",
+          "collecting",
+          "collected"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0108",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ rock samples before launch?",
+        "options": [
+          "collected",
+          "collect",
+          "collects",
+          "collecting"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0109",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ rock samples yesterday?",
+        "options": [
+          "collects",
+          "collect",
+          "collecting",
+          "collected"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0110",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ rock samples before launch.",
+        "options": [
+          "collects",
+          "collect",
+          "collected",
+          "collecting"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0111",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ dust samples every morning.",
+        "options": [
+          "collected",
+          "is collecting",
+          "collects",
+          "collect"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0112",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ dust samples right now.",
+        "options": [
+          "is collecting",
+          "collects",
+          "collect",
+          "are collecting"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0113",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ dust samples before every mission.",
+        "options": [
+          "collected",
+          "collects",
+          "are collecting",
+          "collect"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0114",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ dust samples.",
+        "options": [
+          "collected",
+          "is collecting",
+          "are collecting",
+          "collect"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0115",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ dust samples.",
+        "options": [
+          "collects",
+          "collected",
+          "is collecting",
+          "collect"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0116",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ dust samples.",
+        "options": [
+          "will collect",
+          "collects",
+          "collected",
+          "is collecting"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0117",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ dust samples during lunch.",
+        "options": [
+          "collecting",
+          "collects",
+          "collected",
+          "collect"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0118",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ dust samples before launch?",
+        "options": [
+          "collected",
+          "collects",
+          "collect",
+          "collecting"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0119",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ dust samples yesterday?",
+        "options": [
+          "collected",
+          "collects",
+          "collect",
+          "collecting"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0120",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ dust samples before launch.",
+        "options": [
+          "collected",
+          "collect",
+          "collects",
+          "collecting"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0121",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the temperature every morning.",
+        "options": [
+          "records",
+          "record",
+          "recorded",
+          "is recording"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0122",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the temperature right now.",
+        "options": [
+          "is recording",
+          "record",
+          "records",
+          "are recording"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0123",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the temperature before every mission.",
+        "options": [
+          "records",
+          "record",
+          "recorded",
+          "are recording"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0124",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the temperature.",
+        "options": [
+          "is recording",
+          "are recording",
+          "record",
+          "recorded"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0125",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the temperature.",
+        "options": [
+          "record",
+          "records",
+          "recorded",
+          "is recording"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0126",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the temperature.",
+        "options": [
+          "recorded",
+          "records",
+          "will record",
+          "is recording"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0127",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the temperature during lunch.",
+        "options": [
+          "recorded",
+          "record",
+          "records",
+          "recording"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0128",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the temperature before launch?",
+        "options": [
+          "records",
+          "recorded",
+          "record",
+          "recording"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0129",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the temperature yesterday?",
+        "options": [
+          "records",
+          "record",
+          "recording",
+          "recorded"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0130",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the temperature before launch.",
+        "options": [
+          "recording",
+          "records",
+          "record",
+          "recorded"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0131",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the experiment results every morning.",
+        "options": [
+          "recorded",
+          "is recording",
+          "record",
+          "records"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0132",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the experiment results right now.",
+        "options": [
+          "record",
+          "are recording",
+          "records",
+          "is recording"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0133",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the experiment results before every mission.",
+        "options": [
+          "records",
+          "are recording",
+          "record",
+          "recorded"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0134",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the experiment results.",
+        "options": [
+          "are recording",
+          "recorded",
+          "is recording",
+          "record"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0135",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the experiment results.",
+        "options": [
+          "record",
+          "recorded",
+          "is recording",
+          "records"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0136",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the experiment results.",
+        "options": [
+          "recorded",
+          "will record",
+          "is recording",
+          "records"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0137",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the experiment results during lunch.",
+        "options": [
+          "recording",
+          "records",
+          "recorded",
+          "record"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0138",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the experiment results before launch?",
+        "options": [
+          "recording",
+          "records",
+          "recorded",
+          "record"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0139",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the experiment results yesterday?",
+        "options": [
+          "records",
+          "record",
+          "recording",
+          "recorded"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0140",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the experiment results before launch.",
+        "options": [
+          "record",
+          "records",
+          "recorded",
+          "recording"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0141",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the air pressure every morning.",
+        "options": [
+          "measured",
+          "is measuring",
+          "measure",
+          "measures"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0142",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the air pressure right now.",
+        "options": [
+          "measure",
+          "measures",
+          "is measuring",
+          "are measuring"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0143",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the air pressure before every mission.",
+        "options": [
+          "measured",
+          "measure",
+          "measures",
+          "are measuring"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0144",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the air pressure.",
+        "options": [
+          "measured",
+          "is measuring",
+          "are measuring",
+          "measure"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0145",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the air pressure.",
+        "options": [
+          "measures",
+          "is measuring",
+          "measure",
+          "measured"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0146",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the air pressure.",
+        "options": [
+          "measured",
+          "measures",
+          "is measuring",
+          "will measure"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0147",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the air pressure during lunch.",
+        "options": [
+          "measured",
+          "measures",
+          "measuring",
+          "measure"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0148",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the air pressure before launch?",
+        "options": [
+          "measure",
+          "measured",
+          "measuring",
+          "measures"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0149",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the air pressure yesterday?",
+        "options": [
+          "measure",
+          "measured",
+          "measuring",
+          "measures"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0150",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the air pressure before launch.",
+        "options": [
+          "measuring",
+          "measures",
+          "measure",
+          "measured"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0151",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the radiation level every morning.",
+        "options": [
+          "measured",
+          "is measuring",
+          "measures",
+          "measure"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0152",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the radiation level right now.",
+        "options": [
+          "is measuring",
+          "measures",
+          "measure",
+          "are measuring"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0153",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the radiation level before every mission.",
+        "options": [
+          "are measuring",
+          "measured",
+          "measure",
+          "measures"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0154",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the radiation level.",
+        "options": [
+          "is measuring",
+          "measure",
+          "are measuring",
+          "measured"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0155",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the radiation level.",
+        "options": [
+          "measures",
+          "is measuring",
+          "measured",
+          "measure"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0156",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the radiation level.",
+        "options": [
+          "will measure",
+          "measures",
+          "is measuring",
+          "measured"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0157",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the radiation level during lunch.",
+        "options": [
+          "measures",
+          "measuring",
+          "measured",
+          "measure"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0158",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the radiation level before launch?",
+        "options": [
+          "measures",
+          "measure",
+          "measured",
+          "measuring"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0159",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the radiation level yesterday?",
+        "options": [
+          "measures",
+          "measure",
+          "measured",
+          "measuring"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0160",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the radiation level before launch.",
+        "options": [
+          "measuring",
+          "measure",
+          "measured",
+          "measures"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0161",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the fuel level every morning.",
+        "options": [
+          "monitored",
+          "is monitoring",
+          "monitor",
+          "monitors"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0162",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the fuel level right now.",
+        "options": [
+          "is monitoring",
+          "are monitoring",
+          "monitor",
+          "monitors"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0163",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the fuel level before every mission.",
+        "options": [
+          "monitored",
+          "are monitoring",
+          "monitor",
+          "monitors"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0164",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the fuel level.",
+        "options": [
+          "monitored",
+          "monitor",
+          "is monitoring",
+          "are monitoring"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0165",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the fuel level.",
+        "options": [
+          "monitor",
+          "monitors",
+          "is monitoring",
+          "monitored"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0166",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the fuel level.",
+        "options": [
+          "monitored",
+          "monitors",
+          "is monitoring",
+          "will monitor"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0167",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the fuel level during lunch.",
+        "options": [
+          "monitored",
+          "monitors",
+          "monitor",
+          "monitoring"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0168",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the fuel level before launch?",
+        "options": [
+          "monitors",
+          "monitor",
+          "monitored",
+          "monitoring"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0169",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the fuel level yesterday?",
+        "options": [
+          "monitor",
+          "monitoring",
+          "monitored",
+          "monitors"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0170",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the fuel level before launch.",
+        "options": [
+          "monitors",
+          "monitored",
+          "monitor",
+          "monitoring"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0171",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the spacecraft systems every morning.",
+        "options": [
+          "monitor",
+          "monitors",
+          "is monitoring",
+          "monitored"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0172",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the spacecraft systems right now.",
+        "options": [
+          "is monitoring",
+          "are monitoring",
+          "monitor",
+          "monitors"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0173",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the spacecraft systems before every mission.",
+        "options": [
+          "monitor",
+          "monitored",
+          "monitors",
+          "are monitoring"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0174",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the spacecraft systems.",
+        "options": [
+          "monitor",
+          "are monitoring",
+          "is monitoring",
+          "monitored"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0175",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the spacecraft systems.",
+        "options": [
+          "is monitoring",
+          "monitors",
+          "monitor",
+          "monitored"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0176",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the spacecraft systems.",
+        "options": [
+          "will monitor",
+          "monitors",
+          "monitored",
+          "is monitoring"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0177",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the spacecraft systems during lunch.",
+        "options": [
+          "monitored",
+          "monitoring",
+          "monitor",
+          "monitors"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0178",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the spacecraft systems before launch?",
+        "options": [
+          "monitored",
+          "monitor",
+          "monitors",
+          "monitoring"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0179",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the spacecraft systems yesterday?",
+        "options": [
+          "monitor",
+          "monitors",
+          "monitoring",
+          "monitored"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0180",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the spacecraft systems before launch.",
+        "options": [
+          "monitored",
+          "monitoring",
+          "monitor",
+          "monitors"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0181",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the science equipment every morning.",
+        "options": [
+          "is preparing",
+          "prepare",
+          "prepared",
+          "prepares"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0182",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the science equipment right now.",
+        "options": [
+          "prepare",
+          "is preparing",
+          "prepares",
+          "are preparing"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0183",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the science equipment before every mission.",
+        "options": [
+          "prepare",
+          "are preparing",
+          "prepares",
+          "prepared"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0184",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the science equipment.",
+        "options": [
+          "prepared",
+          "is preparing",
+          "are preparing",
+          "prepare"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0185",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the science equipment.",
+        "options": [
+          "prepare",
+          "prepares",
+          "is preparing",
+          "prepared"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0186",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the science equipment.",
+        "options": [
+          "will prepare",
+          "prepares",
+          "prepared",
+          "is preparing"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0187",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the science equipment during lunch.",
+        "options": [
+          "prepared",
+          "preparing",
+          "prepares",
+          "prepare"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0188",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the science equipment before launch?",
+        "options": [
+          "prepared",
+          "prepare",
+          "prepares",
+          "preparing"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0189",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the science equipment yesterday?",
+        "options": [
+          "prepared",
+          "preparing",
+          "prepares",
+          "prepare"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0190",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the science equipment before launch.",
+        "options": [
+          "prepared",
+          "prepare",
+          "prepares",
+          "preparing"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0191",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the emergency supplies every morning.",
+        "options": [
+          "is preparing",
+          "prepares",
+          "prepared",
+          "prepare"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0192",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the emergency supplies right now.",
+        "options": [
+          "are preparing",
+          "prepares",
+          "prepare",
+          "is preparing"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0193",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the emergency supplies before every mission.",
+        "options": [
+          "prepares",
+          "prepare",
+          "are preparing",
+          "prepared"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0194",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the emergency supplies.",
+        "options": [
+          "are preparing",
+          "prepared",
+          "is preparing",
+          "prepare"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0195",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the emergency supplies.",
+        "options": [
+          "prepared",
+          "prepare",
+          "prepares",
+          "is preparing"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0196",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the emergency supplies.",
+        "options": [
+          "is preparing",
+          "prepared",
+          "prepares",
+          "will prepare"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0197",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the emergency supplies during lunch.",
+        "options": [
+          "prepare",
+          "prepares",
+          "prepared",
+          "preparing"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0198",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the emergency supplies before launch?",
+        "options": [
+          "prepares",
+          "prepared",
+          "prepare",
+          "preparing"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0199",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the emergency supplies yesterday?",
+        "options": [
+          "preparing",
+          "prepared",
+          "prepares",
+          "prepare"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0200",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the emergency supplies before launch.",
+        "options": [
+          "preparing",
+          "prepares",
+          "prepare",
+          "prepared"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0201",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the cargo every morning.",
+        "options": [
+          "secured",
+          "is securing",
+          "secure",
+          "secures"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0202",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the cargo right now.",
+        "options": [
+          "are securing",
+          "secures",
+          "is securing",
+          "secure"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0203",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the cargo before every mission.",
+        "options": [
+          "secure",
+          "secures",
+          "are securing",
+          "secured"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0204",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the cargo.",
+        "options": [
+          "is securing",
+          "secured",
+          "are securing",
+          "secure"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0205",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the cargo.",
+        "options": [
+          "secure",
+          "secures",
+          "is securing",
+          "secured"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0206",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the cargo.",
+        "options": [
+          "is securing",
+          "will secure",
+          "secures",
+          "secured"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0207",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the cargo during lunch.",
+        "options": [
+          "secures",
+          "securing",
+          "secured",
+          "secure"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0208",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the cargo before launch?",
+        "options": [
+          "securing",
+          "secured",
+          "secures",
+          "secure"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0209",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the cargo yesterday?",
+        "options": [
+          "secures",
+          "secure",
+          "securing",
+          "secured"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0210",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the cargo before launch.",
+        "options": [
+          "secured",
+          "secures",
+          "securing",
+          "secure"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0211",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the safety harness every morning.",
+        "options": [
+          "secures",
+          "secure",
+          "is securing",
+          "secured"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0212",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the safety harness right now.",
+        "options": [
+          "secures",
+          "secure",
+          "are securing",
+          "is securing"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0213",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the safety harness before every mission.",
+        "options": [
+          "secures",
+          "secured",
+          "are securing",
+          "secure"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0214",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the safety harness.",
+        "options": [
+          "is securing",
+          "secured",
+          "are securing",
+          "secure"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0215",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the safety harness.",
+        "options": [
+          "is securing",
+          "secures",
+          "secure",
+          "secured"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0216",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the safety harness.",
+        "options": [
+          "will secure",
+          "is securing",
+          "secures",
+          "secured"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0217",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the safety harness during lunch.",
+        "options": [
+          "secures",
+          "securing",
+          "secure",
+          "secured"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0218",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the safety harness before launch?",
+        "options": [
+          "securing",
+          "secure",
+          "secures",
+          "secured"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0219",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the safety harness yesterday?",
+        "options": [
+          "securing",
+          "secure",
+          "secured",
+          "secures"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0220",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the safety harness before launch.",
+        "options": [
+          "secured",
+          "securing",
+          "secure",
+          "secures"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0221",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the camera every morning.",
+        "options": [
+          "adjusts",
+          "adjusted",
+          "adjust",
+          "is adjusting"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0222",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the camera right now.",
+        "options": [
+          "adjusts",
+          "adjust",
+          "are adjusting",
+          "is adjusting"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0223",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the camera before every mission.",
+        "options": [
+          "adjusts",
+          "adjust",
+          "are adjusting",
+          "adjusted"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0224",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the camera.",
+        "options": [
+          "is adjusting",
+          "are adjusting",
+          "adjust",
+          "adjusted"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0225",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the camera.",
+        "options": [
+          "adjust",
+          "is adjusting",
+          "adjusted",
+          "adjusts"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0226",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the camera.",
+        "options": [
+          "is adjusting",
+          "adjusts",
+          "will adjust",
+          "adjusted"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0227",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the camera during lunch.",
+        "options": [
+          "adjust",
+          "adjusting",
+          "adjusts",
+          "adjusted"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0228",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the camera before launch?",
+        "options": [
+          "adjusts",
+          "adjust",
+          "adjusted",
+          "adjusting"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0229",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the camera yesterday?",
+        "options": [
+          "adjusted",
+          "adjust",
+          "adjusts",
+          "adjusting"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0230",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the camera before launch.",
+        "options": [
+          "adjust",
+          "adjusted",
+          "adjusting",
+          "adjusts"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0231",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the telescope every morning.",
+        "options": [
+          "adjusts",
+          "is adjusting",
+          "adjust",
+          "adjusted"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0232",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the telescope right now.",
+        "options": [
+          "is adjusting",
+          "are adjusting",
+          "adjust",
+          "adjusts"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0233",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the telescope before every mission.",
+        "options": [
+          "adjusted",
+          "are adjusting",
+          "adjusts",
+          "adjust"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0234",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the telescope.",
+        "options": [
+          "are adjusting",
+          "adjusted",
+          "is adjusting",
+          "adjust"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0235",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the telescope.",
+        "options": [
+          "adjusted",
+          "is adjusting",
+          "adjust",
+          "adjusts"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0236",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the telescope.",
+        "options": [
+          "will adjust",
+          "adjusted",
+          "is adjusting",
+          "adjusts"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0237",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the telescope during lunch.",
+        "options": [
+          "adjusting",
+          "adjust",
+          "adjusted",
+          "adjusts"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0238",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the telescope before launch?",
+        "options": [
+          "adjusts",
+          "adjust",
+          "adjusted",
+          "adjusting"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0239",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the telescope yesterday?",
+        "options": [
+          "adjusts",
+          "adjusting",
+          "adjust",
+          "adjusted"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0240",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the telescope before launch.",
+        "options": [
+          "adjusts",
+          "adjust",
+          "adjusted",
+          "adjusting"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0241",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the moon rocks every morning.",
+        "options": [
+          "examine",
+          "examined",
+          "is examining",
+          "examines"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0242",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the moon rocks right now.",
+        "options": [
+          "examine",
+          "are examining",
+          "examines",
+          "is examining"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0243",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the moon rocks before every mission.",
+        "options": [
+          "examine",
+          "examined",
+          "examines",
+          "are examining"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0244",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the moon rocks.",
+        "options": [
+          "examined",
+          "examine",
+          "are examining",
+          "is examining"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0245",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the moon rocks.",
+        "options": [
+          "examine",
+          "examined",
+          "examines",
+          "is examining"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0246",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the moon rocks.",
+        "options": [
+          "is examining",
+          "will examine",
+          "examined",
+          "examines"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0247",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the moon rocks during lunch.",
+        "options": [
+          "examines",
+          "examined",
+          "examine",
+          "examining"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0248",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the moon rocks before launch?",
+        "options": [
+          "examine",
+          "examines",
+          "examined",
+          "examining"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0249",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the moon rocks yesterday?",
+        "options": [
+          "examines",
+          "examined",
+          "examine",
+          "examining"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0250",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the moon rocks before launch.",
+        "options": [
+          "examined",
+          "examining",
+          "examines",
+          "examine"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0251",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the surface samples every morning.",
+        "options": [
+          "examined",
+          "is examining",
+          "examine",
+          "examines"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0252",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the surface samples right now.",
+        "options": [
+          "examine",
+          "is examining",
+          "examines",
+          "are examining"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0253",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the surface samples before every mission.",
+        "options": [
+          "examines",
+          "examined",
+          "examine",
+          "are examining"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0254",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the surface samples.",
+        "options": [
+          "examined",
+          "is examining",
+          "examine",
+          "are examining"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0255",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the surface samples.",
+        "options": [
+          "examines",
+          "is examining",
+          "examine",
+          "examined"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0256",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the surface samples.",
+        "options": [
+          "will examine",
+          "examined",
+          "examines",
+          "is examining"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0257",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the surface samples during lunch.",
+        "options": [
+          "examined",
+          "examining",
+          "examines",
+          "examine"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0258",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the surface samples before launch?",
+        "options": [
+          "examines",
+          "examined",
+          "examine",
+          "examining"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0259",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the surface samples yesterday?",
+        "options": [
+          "examine",
+          "examined",
+          "examines",
+          "examining"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0260",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the surface samples before launch.",
+        "options": [
+          "examines",
+          "examine",
+          "examined",
+          "examining"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0261",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the mission log every morning.",
+        "options": [
+          "update",
+          "is updating",
+          "updates",
+          "updated"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0262",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the mission log right now.",
+        "options": [
+          "is updating",
+          "update",
+          "are updating",
+          "updates"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0263",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the mission log before every mission.",
+        "options": [
+          "update",
+          "are updating",
+          "updates",
+          "updated"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0264",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the mission log.",
+        "options": [
+          "update",
+          "is updating",
+          "updated",
+          "are updating"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0265",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the mission log.",
+        "options": [
+          "updates",
+          "is updating",
+          "update",
+          "updated"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0266",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the mission log.",
+        "options": [
+          "is updating",
+          "updated",
+          "will update",
+          "updates"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0267",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the mission log during lunch.",
+        "options": [
+          "updated",
+          "updating",
+          "updates",
+          "update"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0268",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the mission log before launch?",
+        "options": [
+          "updating",
+          "updated",
+          "update",
+          "updates"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0269",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the mission log yesterday?",
+        "options": [
+          "updated",
+          "update",
+          "updates",
+          "updating"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0270",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the mission log before launch.",
+        "options": [
+          "update",
+          "updating",
+          "updated",
+          "updates"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0271",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the flight plan every morning.",
+        "options": [
+          "updates",
+          "is updating",
+          "updated",
+          "update"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0272",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the flight plan right now.",
+        "options": [
+          "is updating",
+          "updates",
+          "update",
+          "are updating"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0273",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the flight plan before every mission.",
+        "options": [
+          "are updating",
+          "update",
+          "updates",
+          "updated"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0274",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the flight plan.",
+        "options": [
+          "update",
+          "are updating",
+          "is updating",
+          "updated"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0275",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the flight plan.",
+        "options": [
+          "updated",
+          "updates",
+          "is updating",
+          "update"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0276",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the flight plan.",
+        "options": [
+          "updated",
+          "updates",
+          "is updating",
+          "will update"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0277",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the flight plan during lunch.",
+        "options": [
+          "updated",
+          "updates",
+          "updating",
+          "update"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0278",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the flight plan before launch?",
+        "options": [
+          "updating",
+          "update",
+          "updates",
+          "updated"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0279",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the flight plan yesterday?",
+        "options": [
+          "updates",
+          "update",
+          "updated",
+          "updating"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0280",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the flight plan before launch.",
+        "options": [
+          "update",
+          "updated",
+          "updating",
+          "updates"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0281",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the landing system every morning.",
+        "options": [
+          "activate",
+          "activated",
+          "is activating",
+          "activates"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0282",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the landing system right now.",
+        "options": [
+          "is activating",
+          "are activating",
+          "activate",
+          "activates"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0283",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the landing system before every mission.",
+        "options": [
+          "activates",
+          "activated",
+          "activate",
+          "are activating"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0284",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the landing system.",
+        "options": [
+          "is activating",
+          "activate",
+          "activated",
+          "are activating"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0285",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the landing system.",
+        "options": [
+          "activate",
+          "activated",
+          "activates",
+          "is activating"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0286",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the landing system.",
+        "options": [
+          "activated",
+          "activates",
+          "is activating",
+          "will activate"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0287",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the landing system during lunch.",
+        "options": [
+          "activate",
+          "activated",
+          "activating",
+          "activates"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0288",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the landing system before launch?",
+        "options": [
+          "activating",
+          "activates",
+          "activated",
+          "activate"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0289",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the landing system yesterday?",
+        "options": [
+          "activates",
+          "activating",
+          "activate",
+          "activated"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0290",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the landing system before launch.",
+        "options": [
+          "activated",
+          "activate",
+          "activating",
+          "activates"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0291",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the backup computer every morning.",
+        "options": [
+          "activates",
+          "is activating",
+          "activate",
+          "activated"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0292",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the backup computer right now.",
+        "options": [
+          "is activating",
+          "activate",
+          "are activating",
+          "activates"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0293",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the backup computer before every mission.",
+        "options": [
+          "activate",
+          "activated",
+          "are activating",
+          "activates"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0294",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the backup computer.",
+        "options": [
+          "activated",
+          "is activating",
+          "activate",
+          "are activating"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0295",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the backup computer.",
+        "options": [
+          "activates",
+          "activate",
+          "activated",
+          "is activating"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0296",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the backup computer.",
+        "options": [
+          "activates",
+          "activated",
+          "will activate",
+          "is activating"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0297",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the backup computer during lunch.",
+        "options": [
+          "activates",
+          "activating",
+          "activate",
+          "activated"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0298",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the backup computer before launch?",
+        "options": [
+          "activated",
+          "activate",
+          "activates",
+          "activating"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0299",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the backup computer yesterday?",
+        "options": [
+          "activated",
+          "activate",
+          "activating",
+          "activates"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0300",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the backup computer before launch.",
+        "options": [
+          "activate",
+          "activating",
+          "activates",
+          "activated"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0301",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the batteries every morning.",
+        "options": [
+          "charge",
+          "charges",
+          "charged",
+          "is charging"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0302",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the batteries right now.",
+        "options": [
+          "charge",
+          "are charging",
+          "is charging",
+          "charges"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0303",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the batteries before every mission.",
+        "options": [
+          "charges",
+          "are charging",
+          "charged",
+          "charge"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0304",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the batteries.",
+        "options": [
+          "charge",
+          "are charging",
+          "is charging",
+          "charged"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0305",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the batteries.",
+        "options": [
+          "charges",
+          "charge",
+          "charged",
+          "is charging"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0306",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the batteries.",
+        "options": [
+          "charged",
+          "charges",
+          "is charging",
+          "will charge"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0307",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the batteries during lunch.",
+        "options": [
+          "charging",
+          "charge",
+          "charges",
+          "charged"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0308",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the batteries before launch?",
+        "options": [
+          "charges",
+          "charge",
+          "charging",
+          "charged"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0309",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the batteries yesterday?",
+        "options": [
+          "charge",
+          "charging",
+          "charged",
+          "charges"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0310",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the batteries before launch.",
+        "options": [
+          "charges",
+          "charge",
+          "charging",
+          "charged"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0311",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the handheld device every morning.",
+        "options": [
+          "charged",
+          "is charging",
+          "charge",
+          "charges"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0312",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the handheld device right now.",
+        "options": [
+          "charges",
+          "charge",
+          "is charging",
+          "are charging"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0313",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the handheld device before every mission.",
+        "options": [
+          "charges",
+          "are charging",
+          "charge",
+          "charged"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0314",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the handheld device.",
+        "options": [
+          "is charging",
+          "are charging",
+          "charge",
+          "charged"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0315",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the handheld device.",
+        "options": [
+          "charge",
+          "charges",
+          "is charging",
+          "charged"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0316",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the handheld device.",
+        "options": [
+          "is charging",
+          "charges",
+          "will charge",
+          "charged"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0317",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the handheld device during lunch.",
+        "options": [
+          "charged",
+          "charge",
+          "charging",
+          "charges"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0318",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the handheld device before launch?",
+        "options": [
+          "charges",
+          "charge",
+          "charging",
+          "charged"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0319",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the handheld device yesterday?",
+        "options": [
+          "charging",
+          "charged",
+          "charges",
+          "charge"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0320",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the handheld device before launch.",
+        "options": [
+          "charges",
+          "charging",
+          "charged",
+          "charge"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0321",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the storage compartment every morning.",
+        "options": [
+          "open",
+          "opens",
+          "is opening",
+          "opened"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0322",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the storage compartment right now.",
+        "options": [
+          "opens",
+          "open",
+          "is opening",
+          "are opening"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0323",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the storage compartment before every mission.",
+        "options": [
+          "opened",
+          "open",
+          "opens",
+          "are opening"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0324",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the storage compartment.",
+        "options": [
+          "is opening",
+          "are opening",
+          "open",
+          "opened"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0325",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the storage compartment.",
+        "options": [
+          "opened",
+          "is opening",
+          "open",
+          "opens"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0326",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the storage compartment.",
+        "options": [
+          "will open",
+          "opens",
+          "is opening",
+          "opened"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0327",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the storage compartment during lunch.",
+        "options": [
+          "opened",
+          "opening",
+          "open",
+          "opens"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0328",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the storage compartment before launch?",
+        "options": [
+          "opened",
+          "opens",
+          "opening",
+          "open"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0329",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the storage compartment yesterday?",
+        "options": [
+          "opens",
+          "open",
+          "opening",
+          "opened"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0330",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the storage compartment before launch.",
+        "options": [
+          "opens",
+          "opened",
+          "opening",
+          "open"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0331",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the equipment case every morning.",
+        "options": [
+          "opened",
+          "opens",
+          "is opening",
+          "open"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0332",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the equipment case right now.",
+        "options": [
+          "is opening",
+          "are opening",
+          "open",
+          "opens"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0333",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the equipment case before every mission.",
+        "options": [
+          "are opening",
+          "opens",
+          "open",
+          "opened"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0334",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the equipment case.",
+        "options": [
+          "open",
+          "are opening",
+          "opened",
+          "is opening"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0335",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the equipment case.",
+        "options": [
+          "opened",
+          "is opening",
+          "opens",
+          "open"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0336",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the equipment case.",
+        "options": [
+          "will open",
+          "opened",
+          "opens",
+          "is opening"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0337",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the equipment case during lunch.",
+        "options": [
+          "open",
+          "opens",
+          "opened",
+          "opening"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0338",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the equipment case before launch?",
+        "options": [
+          "opening",
+          "open",
+          "opened",
+          "opens"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0339",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the equipment case yesterday?",
+        "options": [
+          "opened",
+          "opens",
+          "opening",
+          "open"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0340",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the equipment case before launch.",
+        "options": [
+          "opening",
+          "open",
+          "opens",
+          "opened"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0341",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the spacecraft hatch every morning.",
+        "options": [
+          "is closing",
+          "closed",
+          "closes",
+          "close"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0342",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the spacecraft hatch right now.",
+        "options": [
+          "is closing",
+          "close",
+          "closes",
+          "are closing"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0343",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the spacecraft hatch before every mission.",
+        "options": [
+          "are closing",
+          "close",
+          "closes",
+          "closed"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0344",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the spacecraft hatch.",
+        "options": [
+          "closed",
+          "are closing",
+          "is closing",
+          "close"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0345",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the spacecraft hatch.",
+        "options": [
+          "close",
+          "closes",
+          "closed",
+          "is closing"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0346",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the spacecraft hatch.",
+        "options": [
+          "closed",
+          "closes",
+          "will close",
+          "is closing"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0347",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the spacecraft hatch during lunch.",
+        "options": [
+          "closing",
+          "closed",
+          "close",
+          "closes"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0348",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the spacecraft hatch before launch?",
+        "options": [
+          "close",
+          "closing",
+          "closed",
+          "closes"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0349",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the spacecraft hatch yesterday?",
+        "options": [
+          "closed",
+          "closing",
+          "closes",
+          "close"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0350",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the spacecraft hatch before launch.",
+        "options": [
+          "closed",
+          "closing",
+          "close",
+          "closes"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0351",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the external airlock every morning.",
+        "options": [
+          "closes",
+          "closed",
+          "is closing",
+          "close"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0352",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the external airlock right now.",
+        "options": [
+          "close",
+          "is closing",
+          "are closing",
+          "closes"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0353",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the external airlock before every mission.",
+        "options": [
+          "are closing",
+          "closes",
+          "closed",
+          "close"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0354",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the external airlock.",
+        "options": [
+          "closed",
+          "is closing",
+          "are closing",
+          "close"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0355",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the external airlock.",
+        "options": [
+          "closed",
+          "closes",
+          "close",
+          "is closing"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0356",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the external airlock.",
+        "options": [
+          "closes",
+          "is closing",
+          "will close",
+          "closed"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0357",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the external airlock during lunch.",
+        "options": [
+          "closes",
+          "closing",
+          "closed",
+          "close"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0358",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the external airlock before launch?",
+        "options": [
+          "closed",
+          "closes",
+          "close",
+          "closing"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0359",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the external airlock yesterday?",
+        "options": [
+          "closed",
+          "closing",
+          "close",
+          "closes"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0360",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the external airlock before launch.",
+        "options": [
+          "closed",
+          "closing",
+          "close",
+          "closes"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0361",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the sensors every morning.",
+        "options": [
+          "calibrate",
+          "is calibrating",
+          "calibrated",
+          "calibrates"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0362",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the sensors right now.",
+        "options": [
+          "is calibrating",
+          "are calibrating",
+          "calibrate",
+          "calibrates"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0363",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the sensors before every mission.",
+        "options": [
+          "are calibrating",
+          "calibrated",
+          "calibrate",
+          "calibrates"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0364",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the sensors.",
+        "options": [
+          "calibrated",
+          "are calibrating",
+          "is calibrating",
+          "calibrate"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0365",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the sensors.",
+        "options": [
+          "calibrates",
+          "calibrate",
+          "calibrated",
+          "is calibrating"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0366",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the sensors.",
+        "options": [
+          "is calibrating",
+          "calibrates",
+          "calibrated",
+          "will calibrate"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0367",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the sensors during lunch.",
+        "options": [
+          "calibrated",
+          "calibrate",
+          "calibrates",
+          "calibrating"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0368",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the sensors before launch?",
+        "options": [
+          "calibrate",
+          "calibrated",
+          "calibrating",
+          "calibrates"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0369",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the sensors yesterday?",
+        "options": [
+          "calibrates",
+          "calibrating",
+          "calibrated",
+          "calibrate"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0370",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the sensors before launch.",
+        "options": [
+          "calibrating",
+          "calibrates",
+          "calibrated",
+          "calibrate"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0371",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the instruments every morning.",
+        "options": [
+          "is calibrating",
+          "calibrate",
+          "calibrates",
+          "calibrated"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0372",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the instruments right now.",
+        "options": [
+          "is calibrating",
+          "calibrates",
+          "calibrate",
+          "are calibrating"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0373",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the instruments before every mission.",
+        "options": [
+          "calibrates",
+          "calibrate",
+          "are calibrating",
+          "calibrated"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0374",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the instruments.",
+        "options": [
+          "calibrated",
+          "calibrate",
+          "are calibrating",
+          "is calibrating"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0375",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the instruments.",
+        "options": [
+          "is calibrating",
+          "calibrates",
+          "calibrated",
+          "calibrate"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0376",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the instruments.",
+        "options": [
+          "calibrated",
+          "will calibrate",
+          "calibrates",
+          "is calibrating"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0377",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the instruments during lunch.",
+        "options": [
+          "calibrates",
+          "calibrated",
+          "calibrating",
+          "calibrate"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0378",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the instruments before launch?",
+        "options": [
+          "calibrate",
+          "calibrated",
+          "calibrates",
+          "calibrating"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0379",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the instruments yesterday?",
+        "options": [
+          "calibrated",
+          "calibrate",
+          "calibrates",
+          "calibrating"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0380",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the instruments before launch.",
+        "options": [
+          "calibrates",
+          "calibrate",
+          "calibrated",
+          "calibrating"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0381",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the distant planet every morning.",
+        "options": [
+          "observes",
+          "observe",
+          "observed",
+          "is observing"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0382",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the distant planet right now.",
+        "options": [
+          "is observing",
+          "are observing",
+          "observe",
+          "observes"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0383",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the distant planet before every mission.",
+        "options": [
+          "observed",
+          "observes",
+          "are observing",
+          "observe"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0384",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the distant planet.",
+        "options": [
+          "observed",
+          "are observing",
+          "is observing",
+          "observe"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0385",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the distant planet.",
+        "options": [
+          "is observing",
+          "observes",
+          "observed",
+          "observe"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0386",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the distant planet.",
+        "options": [
+          "observed",
+          "is observing",
+          "observes",
+          "will observe"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0387",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the distant planet during lunch.",
+        "options": [
+          "observes",
+          "observed",
+          "observing",
+          "observe"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0388",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the distant planet before launch?",
+        "options": [
+          "observes",
+          "observe",
+          "observed",
+          "observing"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0389",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the distant planet yesterday?",
+        "options": [
+          "observed",
+          "observing",
+          "observes",
+          "observe"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0390",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the distant planet before launch.",
+        "options": [
+          "observing",
+          "observed",
+          "observe",
+          "observes"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0391",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the lunar surface every morning.",
+        "options": [
+          "observe",
+          "observes",
+          "is observing",
+          "observed"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0392",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the lunar surface right now.",
+        "options": [
+          "observes",
+          "observe",
+          "is observing",
+          "are observing"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0393",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the lunar surface before every mission.",
+        "options": [
+          "observe",
+          "are observing",
+          "observes",
+          "observed"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0394",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the lunar surface.",
+        "options": [
+          "observe",
+          "observed",
+          "are observing",
+          "is observing"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0395",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the lunar surface.",
+        "options": [
+          "observed",
+          "is observing",
+          "observe",
+          "observes"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0396",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the lunar surface.",
+        "options": [
+          "observed",
+          "will observe",
+          "observes",
+          "is observing"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0397",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the lunar surface during lunch.",
+        "options": [
+          "observing",
+          "observe",
+          "observed",
+          "observes"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0398",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the lunar surface before launch?",
+        "options": [
+          "observe",
+          "observing",
+          "observed",
+          "observes"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0399",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the lunar surface yesterday?",
+        "options": [
+          "observing",
+          "observe",
+          "observes",
+          "observed"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0400",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the lunar surface before launch.",
+        "options": [
+          "observing",
+          "observes",
+          "observe",
+          "observed"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0401",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the landing area every morning.",
+        "options": [
+          "is mapping",
+          "map",
+          "maps",
+          "mapped"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0402",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the landing area right now.",
+        "options": [
+          "maps",
+          "is mapping",
+          "are mapping",
+          "map"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0403",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the landing area before every mission.",
+        "options": [
+          "mapped",
+          "map",
+          "are mapping",
+          "maps"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0404",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the landing area.",
+        "options": [
+          "is mapping",
+          "map",
+          "are mapping",
+          "mapped"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0405",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the landing area.",
+        "options": [
+          "is mapping",
+          "mapped",
+          "maps",
+          "map"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0406",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the landing area.",
+        "options": [
+          "maps",
+          "will map",
+          "is mapping",
+          "mapped"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0407",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the landing area during lunch.",
+        "options": [
+          "map",
+          "mapping",
+          "maps",
+          "mapped"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0408",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the landing area before launch?",
+        "options": [
+          "map",
+          "mapped",
+          "maps",
+          "mapping"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0409",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the landing area yesterday?",
+        "options": [
+          "mapping",
+          "mapped",
+          "map",
+          "maps"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0410",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the landing area before launch.",
+        "options": [
+          "map",
+          "maps",
+          "mapped",
+          "mapping"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0411",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the crater every morning.",
+        "options": [
+          "maps",
+          "map",
+          "mapped",
+          "is mapping"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0412",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the crater right now.",
+        "options": [
+          "maps",
+          "are mapping",
+          "is mapping",
+          "map"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0413",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the crater before every mission.",
+        "options": [
+          "maps",
+          "map",
+          "mapped",
+          "are mapping"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0414",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the crater.",
+        "options": [
+          "map",
+          "is mapping",
+          "mapped",
+          "are mapping"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0415",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the crater.",
+        "options": [
+          "maps",
+          "is mapping",
+          "mapped",
+          "map"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0416",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the crater.",
+        "options": [
+          "mapped",
+          "is mapping",
+          "maps",
+          "will map"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0417",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the crater during lunch.",
+        "options": [
+          "maps",
+          "map",
+          "mapped",
+          "mapping"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0418",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the crater before launch?",
+        "options": [
+          "mapping",
+          "maps",
+          "mapped",
+          "map"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0419",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the crater yesterday?",
+        "options": [
+          "mapping",
+          "maps",
+          "mapped",
+          "map"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0420",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the crater before launch.",
+        "options": [
+          "mapping",
+          "map",
+          "mapped",
+          "maps"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0421",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the Martian horizon every morning.",
+        "options": [
+          "photographed",
+          "is photographing",
+          "photograph",
+          "photographs"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0422",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the Martian horizon right now.",
+        "options": [
+          "photograph",
+          "are photographing",
+          "photographs",
+          "is photographing"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0423",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the Martian horizon before every mission.",
+        "options": [
+          "photographed",
+          "photographs",
+          "are photographing",
+          "photograph"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0424",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the Martian horizon.",
+        "options": [
+          "photograph",
+          "are photographing",
+          "is photographing",
+          "photographed"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0425",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the Martian horizon.",
+        "options": [
+          "photographs",
+          "photographed",
+          "photograph",
+          "is photographing"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0426",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the Martian horizon.",
+        "options": [
+          "is photographing",
+          "photographed",
+          "will photograph",
+          "photographs"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0427",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the Martian horizon during lunch.",
+        "options": [
+          "photographs",
+          "photograph",
+          "photographing",
+          "photographed"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0428",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the Martian horizon before launch?",
+        "options": [
+          "photographs",
+          "photographing",
+          "photograph",
+          "photographed"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0429",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the Martian horizon yesterday?",
+        "options": [
+          "photographing",
+          "photograph",
+          "photographed",
+          "photographs"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0430",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the Martian horizon before launch.",
+        "options": [
+          "photographing",
+          "photographed",
+          "photographs",
+          "photograph"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0431",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the space station every morning.",
+        "options": [
+          "photographs",
+          "photograph",
+          "photographed",
+          "is photographing"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0432",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the space station right now.",
+        "options": [
+          "are photographing",
+          "photograph",
+          "photographs",
+          "is photographing"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0433",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the space station before every mission.",
+        "options": [
+          "photographs",
+          "are photographing",
+          "photograph",
+          "photographed"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0434",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the space station.",
+        "options": [
+          "are photographing",
+          "photograph",
+          "photographed",
+          "is photographing"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0435",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the space station.",
+        "options": [
+          "photographs",
+          "photographed",
+          "is photographing",
+          "photograph"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0436",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the space station.",
+        "options": [
+          "will photograph",
+          "is photographing",
+          "photographed",
+          "photographs"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0437",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the space station during lunch.",
+        "options": [
+          "photographs",
+          "photograph",
+          "photographing",
+          "photographed"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0438",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the space station before launch?",
+        "options": [
+          "photographs",
+          "photograph",
+          "photographed",
+          "photographing"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0439",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the space station yesterday?",
+        "options": [
+          "photographing",
+          "photographs",
+          "photographed",
+          "photograph"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0440",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the space station before launch.",
+        "options": [
+          "photograph",
+          "photographs",
+          "photographing",
+          "photographed"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0441",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the research tools every morning.",
+        "options": [
+          "is packing",
+          "packs",
+          "packed",
+          "pack"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0442",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the research tools right now.",
+        "options": [
+          "are packing",
+          "is packing",
+          "packs",
+          "pack"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0443",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the research tools before every mission.",
+        "options": [
+          "are packing",
+          "packs",
+          "pack",
+          "packed"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0444",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the research tools.",
+        "options": [
+          "are packing",
+          "pack",
+          "packed",
+          "is packing"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0445",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the research tools.",
+        "options": [
+          "packs",
+          "packed",
+          "pack",
+          "is packing"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0446",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the research tools.",
+        "options": [
+          "packed",
+          "will pack",
+          "is packing",
+          "packs"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0447",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the research tools during lunch.",
+        "options": [
+          "packing",
+          "pack",
+          "packed",
+          "packs"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0448",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the research tools before launch?",
+        "options": [
+          "packs",
+          "pack",
+          "packed",
+          "packing"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0449",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the research tools yesterday?",
+        "options": [
+          "packed",
+          "packs",
+          "packing",
+          "pack"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0450",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the research tools before launch.",
+        "options": [
+          "packs",
+          "pack",
+          "packing",
+          "packed"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0451",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the emergency kit every morning.",
+        "options": [
+          "packs",
+          "packed",
+          "is packing",
+          "pack"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0452",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the emergency kit right now.",
+        "options": [
+          "is packing",
+          "are packing",
+          "packs",
+          "pack"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0453",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the emergency kit before every mission.",
+        "options": [
+          "are packing",
+          "packed",
+          "packs",
+          "pack"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0454",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the emergency kit.",
+        "options": [
+          "pack",
+          "is packing",
+          "packed",
+          "are packing"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0455",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the emergency kit.",
+        "options": [
+          "pack",
+          "packed",
+          "packs",
+          "is packing"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0456",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the emergency kit.",
+        "options": [
+          "will pack",
+          "packs",
+          "packed",
+          "is packing"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0457",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the emergency kit during lunch.",
+        "options": [
+          "packed",
+          "packs",
+          "packing",
+          "pack"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0458",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the emergency kit before launch?",
+        "options": [
+          "pack",
+          "packed",
+          "packing",
+          "packs"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0459",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the emergency kit yesterday?",
+        "options": [
+          "packing",
+          "packs",
+          "packed",
+          "pack"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0460",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the emergency kit before launch.",
+        "options": [
+          "packed",
+          "packing",
+          "packs",
+          "pack"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0461",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the sample containers every morning.",
+        "options": [
+          "labelled",
+          "is labelling",
+          "label",
+          "labels"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0462",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the sample containers right now.",
+        "options": [
+          "is labelling",
+          "label",
+          "labels",
+          "are labelling"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0463",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the sample containers before every mission.",
+        "options": [
+          "label",
+          "labelled",
+          "are labelling",
+          "labels"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0464",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the sample containers.",
+        "options": [
+          "are labelling",
+          "label",
+          "labelled",
+          "is labelling"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0465",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the sample containers.",
+        "options": [
+          "is labelling",
+          "labelled",
+          "label",
+          "labels"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0466",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the sample containers.",
+        "options": [
+          "will label",
+          "labels",
+          "labelled",
+          "is labelling"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0467",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the sample containers during lunch.",
+        "options": [
+          "labelling",
+          "labels",
+          "label",
+          "labelled"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0468",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the sample containers before launch?",
+        "options": [
+          "label",
+          "labelling",
+          "labelled",
+          "labels"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0469",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the sample containers yesterday?",
+        "options": [
+          "labelling",
+          "labelled",
+          "label",
+          "labels"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0470",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the sample containers before launch.",
+        "options": [
+          "labelling",
+          "labels",
+          "label",
+          "labelled"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0471",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the equipment boxes every morning.",
+        "options": [
+          "labels",
+          "labelled",
+          "label",
+          "is labelling"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0472",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the equipment boxes right now.",
+        "options": [
+          "label",
+          "labels",
+          "are labelling",
+          "is labelling"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0473",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the equipment boxes before every mission.",
+        "options": [
+          "labelled",
+          "labels",
+          "label",
+          "are labelling"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0474",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the equipment boxes.",
+        "options": [
+          "is labelling",
+          "are labelling",
+          "label",
+          "labelled"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0475",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the equipment boxes.",
+        "options": [
+          "is labelling",
+          "label",
+          "labels",
+          "labelled"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0476",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the equipment boxes.",
+        "options": [
+          "is labelling",
+          "will label",
+          "labels",
+          "labelled"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0477",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the equipment boxes during lunch.",
+        "options": [
+          "label",
+          "labelled",
+          "labelling",
+          "labels"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0478",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the equipment boxes before launch?",
+        "options": [
+          "labelling",
+          "label",
+          "labelled",
+          "labels"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0479",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the equipment boxes yesterday?",
+        "options": [
+          "labels",
+          "label",
+          "labelled",
+          "labelling"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0480",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the equipment boxes before launch.",
+        "options": [
+          "labelled",
+          "label",
+          "labels",
+          "labelling"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0481",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the battery every morning.",
+        "options": [
+          "replaces",
+          "replaced",
+          "replace",
+          "is replacing"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0482",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the battery right now.",
+        "options": [
+          "are replacing",
+          "replaces",
+          "replace",
+          "is replacing"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0483",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the battery before every mission.",
+        "options": [
+          "replace",
+          "replaces",
+          "replaced",
+          "are replacing"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0484",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the battery.",
+        "options": [
+          "replace",
+          "is replacing",
+          "are replacing",
+          "replaced"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0485",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the battery.",
+        "options": [
+          "is replacing",
+          "replaced",
+          "replaces",
+          "replace"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0486",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the battery.",
+        "options": [
+          "is replacing",
+          "will replace",
+          "replaces",
+          "replaced"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0487",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the battery during lunch.",
+        "options": [
+          "replace",
+          "replacing",
+          "replaces",
+          "replaced"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0488",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the battery before launch?",
+        "options": [
+          "replaces",
+          "replaced",
+          "replacing",
+          "replace"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0489",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the battery yesterday?",
+        "options": [
+          "replacing",
+          "replace",
+          "replaces",
+          "replaced"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0490",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the battery before launch.",
+        "options": [
+          "replaced",
+          "replacing",
+          "replace",
+          "replaces"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0491",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronaut ___ the damaged cable every morning.",
+        "options": [
+          "replaced",
+          "replace",
+          "replaces",
+          "is replacing"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0492",
+        "difficulty": "kolay",
+        "topic": "Present Continuous",
+        "question": "Look! The astronaut ___ the damaged cable right now.",
+        "options": [
+          "are replacing",
+          "is replacing",
+          "replace",
+          "replaces"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0493",
+        "difficulty": "kolay",
+        "topic": "Present Simple",
+        "question": "The astronauts ___ the damaged cable before every mission.",
+        "options": [
+          "replace",
+          "replaced",
+          "are replacing",
+          "replaces"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0494",
+        "difficulty": "orta",
+        "topic": "Present Continuous",
+        "question": "At the moment, the astronauts ___ the damaged cable.",
+        "options": [
+          "is replacing",
+          "are replacing",
+          "replaced",
+          "replace"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "GA-0495",
+        "difficulty": "orta",
+        "topic": "Past Simple",
+        "question": "Yesterday, the astronaut ___ the damaged cable.",
+        "options": [
+          "is replacing",
+          "replace",
+          "replaces",
+          "replaced"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0496",
+        "difficulty": "orta",
+        "topic": "Future",
+        "question": "Tomorrow, the astronaut ___ the damaged cable.",
+        "options": [
+          "is replacing",
+          "replaced",
+          "will replace",
+          "replaces"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "GA-0497",
+        "difficulty": "orta",
+        "topic": "Present Simple negative",
+        "question": "The astronaut does not ___ the damaged cable during lunch.",
+        "options": [
+          "replace",
+          "replaces",
+          "replaced",
+          "replacing"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "GA-0498",
+        "difficulty": "zor",
+        "topic": "Present Simple question",
+        "question": "Does the astronaut ___ the damaged cable before launch?",
+        "options": [
+          "replaced",
+          "replacing",
+          "replaces",
+          "replace"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0499",
+        "difficulty": "zor",
+        "topic": "Past Simple question",
+        "question": "Did the astronaut ___ the damaged cable yesterday?",
+        "options": [
+          "replacing",
+          "replaces",
+          "replaced",
+          "replace"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "GA-0500",
+        "difficulty": "zor",
+        "topic": "Modal verbs",
+        "question": "The astronaut must ___ the damaged cable before launch.",
+        "options": [
+          "replaces",
+          "replaced",
+          "replace",
+          "replacing"
+        ],
+        "correct": 2
+      }
     ]
   }
 }
