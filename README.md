@@ -73,8 +73,8 @@
 
 ### Grammar Astronot
 
-- Uzay temalı labirentte astronotu yönlendir.
-- Doğru cevaplı kapıdan geç, yanlış cevaptan uzak dur.
+- Astronotu yönlendir, doğru cevabın bulunduğu yoldan ilerle.
+- Sorular diğer oyunlarla aynı türdendir: günlük dilbilgisi (Present Simple/Continuous, Past Simple, Future, soru ve modal kalıpları).
 - Her doğru cevap puan kazandırır; seri yaptıkça tempo artar.
 
 ### Grammar Clash
@@ -110,7 +110,7 @@ Doğru cevapta puan kalan süreye göre hesaplanır: ne kadar hızlı cevap, o k
 
 ## Soru havuzu
 
-Oyunlar soruları `assets/sorular.json` dosyasından yükler: Flappy Quiz için 500, Grammar Clash için 500, Grammar Astronot için 500 soru. Her sorunun oyununa özgü ID'si, zorluğu, konusu, seçenekleri ve doğru cevap indeksi bulunur. Gösterilen soru ID'leri tarayıcıdaki `quizMountainSeenQuestionsV1` anahtarında oyun bazında saklanır. Bir oyundaki 500 sorunun tamamı gösterildiğinde o oyunun geçmişi sıfırlanır ve yeni tur başlar. Grammar Clash'in farklı cihaz modunda soru seçimi ve soru geçmişi oda kurucusunun cihazında yönetilir.
+Oyunlar soruları `assets/sorular.json` dosyasından yükler: Flappy Quiz için 500, Grammar Clash için 500, Grammar Astronot için 500 soru. **Grammar Astronot** soruları diğer iki oyunla aynı tarzdadır — günlük dilbilgisi cümleleri (uzay teması yoktur): Present Simple 100, Present Continuous 100, Past Simple 50, Future 50, Present Simple negative 50, Present Simple question 50, Past Simple question 50, Modal verbs 50. Banka `tools/gen_astronot_questions.py` ile yeniden üretilebilir. Her sorunun oyununa özgü ID'si, zorluğu, konusu, seçenekleri ve doğru cevap indeksi bulunur. Gösterilen soru ID'leri tarayıcıdaki `quizMountainSeenQuestionsV1` anahtarında oyun bazında saklanır. Bir oyundaki 500 sorunun tamamı gösterildiğinde o oyunun geçmişi sıfırlanır ve yeni tur başlar. Grammar Clash'in farklı cihaz modunda soru seçimi ve soru geçmişi oda kurucusunun cihazında yönetilir.
 
 Soru dosyasının yüklenmesi için siteyi HTTP sunucusuyla veya yayınlanmış adreste aç; `file://` üzerinden açmak tarayıcı güvenliği nedeniyle çalışmayabilir. Tarayıcı verileri silinirse soru geçmişi de silinir.
 
@@ -184,6 +184,7 @@ games/
     index.html
 fonts/                           Yazı tipi dosyaları (Inter, woff2)
 tools/validate.py                Soru bankası ve yerel kaynak doğrulama
+tools/gen_astronot_questions.py  Grammar Astronot sorularını yeniden üretir
 .github/workflows/validate.yml   Her push/PR'da doğrulama çalıştırır
 ```
 
