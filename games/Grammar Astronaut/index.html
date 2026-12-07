@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Grammar Astronot — Quiz Mountain</title>
+<title>Grammar Astronaut — Quiz Mountain</title>
 <style>
   html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:monospace;color:#dfe4ee;-webkit-user-select:none;user-select:none}
   #map{display:none}
@@ -69,6 +69,9 @@
   #qmExit svg{width:16px;height:16px;stroke:#91d65b;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
   #question-loading{position:fixed;inset:0;z-index:15;display:grid;place-items:center;padding:24px;text-align:center;background:#10141f;color:#fff;font:15px system-ui}
   #question-loading[hidden]{display:none}
+  #ql-inner{display:flex;flex-direction:column;align-items:center;gap:14px;max-width:min(78vw,420px)}
+  #ql-logo{width:100%;max-width:340px;height:auto;display:block;border-radius:18px;box-shadow:0 18px 46px rgba(0,0,0,.6)}
+  #ql-name{margin:0;font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:#9fb0cc}
   @media(max-width:600px){#qmExit{width:44px;padding:0;justify-content:center}#qmExit span{display:none}#hud{right:64px}#hud-q{font-size:13px}#hud-lives{top:var(--lives-top, 76px)}.heart{font-size:15px}}
 </style>
 </head>
@@ -90,7 +93,13 @@
   </defs>
 </svg>
 <a id="qmExit" href="../../index.html#page=games" aria-label="Exit game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg><span>Exit</span></a>
-<div id="question-loading" role="status">Loading questions…</div>
+<div id="question-loading" role="status">
+  <div id="ql-inner">
+    <img id="ql-logo" src="../../assets/grammar-astronaut-logo.png" alt="Grammar Astronaut" decoding="async">
+    <p id="ql-name">Grammar Astronaut</p>
+    <span id="ql-msg">Loading questions…</span>
+  </div>
+</div>
 <canvas id="c"></canvas>
 <div id="dpad" aria-label="Yön kontrolleri">
   <button type="button" class="dir-btn" data-dir="up" aria-label="Yukarı"><svg viewBox="0 0 24 24"><path d="M12 4.5L20.5 19.5L3.5 19.5Z"/></svg></button>
@@ -718,7 +727,7 @@ window.quizQuestions.ready.then(bank => {
   if (!Array.isArray(QUESTIONS) || QUESTIONS.length !== 500) throw new Error('Invalid question bank');
   document.getElementById('question-loading').hidden = true;
   loadQuestion(); gameState = 'playing';
-}).catch(() => {document.getElementById('question-loading').textContent = 'Questions could not be loaded. Check your connection and refresh. / Sorular yüklenemedi. Bağlantını kontrol edip sayfayı yenile.';});
+}).catch(() => {document.getElementById('ql-msg').textContent = 'Questions could not be loaded. Check your connection and refresh. / Sorular yüklenemedi. Bağlantını kontrol edip sayfayı yenile.';});
 
 const keyboardDirections = {ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right',KeyW:'up',KeyS:'down',KeyA:'left',KeyD:'right'};
 document.addEventListener('keydown', e => {if (e.code === 'Escape'){location.href='../../index.html#page=games';return;} const dir=keyboardDirections[e.code];if(dir){e.preventDefault();if(gameState==='playing')p.queuedDir=dir;}});

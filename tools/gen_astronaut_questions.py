@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grammar Astronot soru bankasını yeniden üretir.
+"""Grammar Astronaut soru bankasını yeniden üretir.
 
 Diğer oyunlarla (Flappy / Grammar Clash) aynı tarz: günlük dilbilgisi
 soruları, uzay/astronot teması YOK. Fiil-nesne eşleşmeleri diğer

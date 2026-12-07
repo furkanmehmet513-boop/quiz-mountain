@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="#oyunlar">Oyunlar</a> ·
-  <a href="#grammar-astronot">Grammar Astronot</a> ·
+  <a href="#grammar-astronaut">Grammar Astronaut</a> ·
   <a href="#grammar-clash">Grammar Clash</a> ·
   <a href="#ayarlar">Ayarlar</a> ·
   <a href="#çalıştırma">Çalıştırma</a>
@@ -48,10 +48,10 @@
       <a href="games/Flappy%20Quiz/index.html"><strong>Oyunu aç →</strong></a>
     </td>
     <td align="center" width="33%">
-      <img src="assets/game-astronaut.png" alt="Grammar Astronot oyun görseli" width="280"><br>
-      <h3>Grammar Astronot</h3>
+      <img src="assets/game-astronaut.png" alt="Grammar Astronaut oyun görseli" width="280"><br>
+      <h3>Grammar Astronaut</h3>
       Uzay labirentinde ilerle ve doğru cevabı bul.<br><br>
-      <a href="games/Grammar%20Astronot/index.html"><strong>Oyunu aç →</strong></a>
+      <a href="games/Grammar%20Astronaut/index.html"><strong>Oyunu aç →</strong></a>
     </td>
     <td align="center" width="33%">
       <img src="assets/game-grammar.png" alt="Grammar Clash oyun görseli" width="280"><br>
@@ -71,9 +71,9 @@
 - Doğru cevaplarla puan kazan; canlarını korumaya çalış.
 - En iyi skor tarayıcıda saklanır.
 
-### Grammar Astronot
+### Grammar Astronaut
 
-- Astronotu yönlendir, doğru cevabın bulunduğu yoldan ilerle.
+- Astronaut'u yönlendir, doğru cevabın bulunduğu yoldan ilerle.
 - Sorular diğer oyunlarla aynı türdendir: günlük dilbilgisi (Present Simple/Continuous, Past Simple, Future, soru ve modal kalıpları).
 - Her doğru cevap puan kazandırır; seri yaptıkça tempo artar.
 
@@ -110,7 +110,7 @@ Doğru cevapta puan kalan süreye göre hesaplanır: ne kadar hızlı cevap, o k
 
 ## Soru havuzu
 
-Oyunlar soruları `assets/sorular.json` dosyasından yükler: Flappy Quiz için 500, Grammar Clash için 500, Grammar Astronot için 500 soru. **Grammar Astronot** soruları diğer iki oyunla aynı tarzdadır — günlük dilbilgisi cümleleri (uzay teması yoktur): Present Simple 100, Present Continuous 100, Past Simple 50, Future 50, Present Simple negative 50, Present Simple question 50, Past Simple question 50, Modal verbs 50. Banka `tools/gen_astronot_questions.py` ile yeniden üretilebilir. Her sorunun oyununa özgü ID'si, zorluğu, konusu, seçenekleri ve doğru cevap indeksi bulunur. Gösterilen soru ID'leri tarayıcıdaki `quizMountainSeenQuestionsV1` anahtarında oyun bazında saklanır. Bir oyundaki 500 sorunun tamamı gösterildiğinde o oyunun geçmişi sıfırlanır ve yeni tur başlar. Grammar Clash'in farklı cihaz modunda soru seçimi ve soru geçmişi oda kurucusunun cihazında yönetilir.
+Oyunlar soruları `assets/sorular.json` dosyasından yükler: Flappy Quiz için 500, Grammar Clash için 500, Grammar Astronaut için 500 soru. **Grammar Astronaut** soruları diğer iki oyunla aynı tarzdadır — günlük dilbilgisi cümleleri (uzay teması yoktur): Present Simple 100, Present Continuous 100, Past Simple 50, Future 50, Present Simple negative 50, Present Simple question 50, Past Simple question 50, Modal verbs 50. Banka `tools/gen_astronaut_questions.py` ile yeniden üretilebilir. Her sorunun oyununa özgü ID'si, zorluğu, konusu, seçenekleri ve doğru cevap indeksi bulunur. Gösterilen soru ID'leri tarayıcıdaki `quizMountainSeenQuestionsV1` anahtarında oyun bazında saklanır. Bir oyundaki 500 sorunun tamamı gösterildiğinde o oyunun geçmişi sıfırlanır ve yeni tur başlar. Grammar Clash'in farklı cihaz modunda soru seçimi ve soru geçmişi oda kurucusunun cihazında yönetilir.
 
 Soru dosyasının yüklenmesi için siteyi HTTP sunucusuyla veya yayınlanmış adreste aç; `file://` üzerinden açmak tarayıcı güvenliği nedeniyle çalışmayabilir. Tarayıcı verileri silinirse soru geçmişi de silinir.
 
@@ -168,7 +168,7 @@ assets/
   css/                           base + sayfa bazlı stiller (home, games, about, settings, end)
   vendor/peerjs.min.js           PeerJS (yerel kopya, CDN gerekmez)
   language.js                    İngilizce / Türkçe arayüz metinleri
-  sorular.json                   1500 soruluk ortak dosya (Flappy 500, Clash 500, Astronot 500)
+  sorular.json                   1500 soruluk ortak dosya (Flappy 500, Clash 500, Astronaut 500)
   soru-havuzu.js                 Soru seçimi ve gösterim geçmişi
   readme/                        README ekran görüntüleri
   okul/                          Okul ve ekip görselleri
@@ -177,14 +177,14 @@ games/
   Flappy Quiz/
     index.html
     assets/                      Oyun görselleri ve sesleri
-  Grammar Astronot/
+  Grammar Astronaut/
     index.html
-    assets/                      Astronot, uzaylı ve uzay görselleri
+    assets/                      Astronaut, uzaylı ve uzay görselleri
   Grammar Clash/
     index.html
 fonts/                           Yazı tipi dosyaları (Inter, woff2)
 tools/validate.py                Soru bankası ve yerel kaynak doğrulama
-tools/gen_astronot_questions.py  Grammar Astronot sorularını yeniden üretir
+tools/gen_astronaut_questions.py  Grammar Astronaut sorularını yeniden üretir
 .github/workflows/validate.yml   Her push/PR'da doğrulama çalıştırır
 ```
 
