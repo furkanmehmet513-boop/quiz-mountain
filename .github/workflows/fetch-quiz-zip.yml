@@ -6,32 +6,33 @@ on:
       - '.github/workflows/fetch-quiz-zip.yml'
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
-      - name: Download ZIP from Google Drive
-        run: |
-          set -x
-          ID=1I10v07a_4sw6mAvnBM9ClQ88JL0KFvkX
-          curl -sSL -o a.zip "https://drive.usercontent.google.com/download?id=${ID}&export=download&confirm=t" || true
-          file a.zip; ls -la a.zip
-          if ! unzip -tq a.zip >/dev/null 2>&1; then
-            curl -sSL -o b.zip "https://drive.google.com/uc?export=download&id=${ID}&confirm=t" || true
-            file b.zip; ls -la b.zip
-            if unzip -tq b.zip >/dev/null 2>&1; then cp b.zip a.zip; fi
-          fi
-          if ! unzip -tq a.zip >/dev/null 2>&1; then
-            pip install --quiet gdown
-            gdown --fuzzy "https://drive.google.com/file/d/${ID}/view" -O c.zip || true
-            file c.zip; ls -la c.zip
-            if unzip -tq c.zip >/dev/null 2>&1; then cp c.zip a.zip; fi
-          fi
-          unzip -tq a.zip
-
-      - name: Upload ZIP artifact
-        uses: actions/upload-artifact@v4
+      - uses: actions/checkout@v4
         with:
-          name: quiz-mountain-zip
-          path: a.zip
-          retention-days: 1
+          ref: arena/1a254ff1-quiz-mountain
+
+      - name: Download and extract ZIP from Google Drive
+        run: |
+          set -e
+          ID=1I10v07a_4sw6mAvnBM9ClQ88JL0KFvkX
+          curl -sSL -o a.zip "https://drive.usercontent.google.com/download?id=${ID}&export=download&confirm=t"
+          unzip -tq a.zip
+          ls -la
+          mkdir -p _incoming
+          unzip -q a.zip -d _incoming
+          find _incoming -maxdepth 2 | head -50
+          du -sh _incoming
+
+      - name: Commit extracted contents
+        run: |
+          git config user.name "zip-bot"
+          git config user.email "zip-bot@users.noreply.github.com"
+          git add -f _incoming
+          git commit -m "chore: add extracted zip contents"
+          git push origin HEAD:arena/1a254ff1-quiz-mountain
