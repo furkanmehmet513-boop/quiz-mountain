@@ -190,7 +190,7 @@
   .section-gap{margin-top:72px}
 
   /* ---- oynanabilir oyunlar (büyük kartlar) ---- */
-  .game-grid--live{display:grid;grid-template-columns:repeat(2,1fr);gap:30px;margin-top:52px}
+  .game-grid--live{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:52px}
   .g-card--live{
     display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);
     border-radius:22px;padding:18px;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;
@@ -272,7 +272,7 @@
   .cta-band .g-play{width:auto;padding:0 26px;flex:0 0 auto}
 
   @media (max-width:1000px){
-    .game-grid--live{grid-template-columns:1fr;gap:26px}
+    .game-grid--live{grid-template-columns:repeat(2,1fr);gap:26px}
     .soon-grid{grid-template-columns:1fr 1fr;gap:18px}
     .page{padding-top:56px;padding-bottom:76px}
     .section-gap{margin-top:56px}
@@ -281,7 +281,7 @@
     .stats-row{max-width:none}
   }
   @media (max-width:700px){
-    .game-grid--live{gap:22px;margin-top:38px}
+    .game-grid--live{grid-template-columns:1fr;gap:22px;margin-top:38px}
     .soon-grid{grid-template-columns:1fr;gap:16px;margin-top:26px}
     .page{padding-top:40px;padding-bottom:60px}
     .page-head p{font-size:14px;line-height:24px}
