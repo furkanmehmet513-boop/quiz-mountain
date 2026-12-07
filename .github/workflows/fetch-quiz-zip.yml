@@ -1,0 +1,25 @@
+name: Fetch Quiz ZIP
+
+on:
+  push:
+    paths:
+      - '.github/workflows/fetch-quiz-zip.yml'
+  workflow_dispatch:
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download ZIP from Google Drive
+        run: |
+          pip install --quiet gdown
+          gdown --id 1I10v07a_4sw6mAvnBM9ClQ88JL0KFvkX -O quiz-mountain.zip
+          ls -la
+          file quiz-mountain.zip
+
+      - name: Upload ZIP artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: quiz-mountain-zip
+          path: quiz-mountain.zip
+          retention-days: 1
