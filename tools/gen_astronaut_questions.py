@@ -118,7 +118,16 @@ def add(topic, difficulty, question, correct, wrong1, wrong2, base='', third='',
                 opts.append(extra)
             if len(opts) >= 3:
                 break
-    assert len(opts) == 3, (topic, question, opts)
+    # Oyun haritalarında her soru için 4 oda (4 şık) var.
+    # Eksikse AYNI fiilin kalan biçimleriyle 4'e tamamla -> "undefined" oda olmaz.
+    if len(opts) < 4:
+        for extra in (past, third, ing, base, f'to {base}', f'will {base}'):
+            extra = (extra or '').strip()
+            if extra and extra != correct and extra not in opts:
+                opts.append(extra)
+            if len(opts) >= 4:
+                break
+    assert len(opts) == 4, (topic, question, opts)
     assert len(opts) == len(set(opts)), (topic, question, opts)
     assert correct in opts
     assert question.count('___') == 1, question

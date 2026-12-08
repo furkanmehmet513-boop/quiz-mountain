@@ -607,12 +607,51 @@ function restartGame() {
 
 if (restartBtn) restartBtn.addEventListener('click', restartGame);
 
+// loadQuestion() için yedek seçenek havuzu.
+// Doğru cevabı ve mevcut seçenekleri kullanarak, kısa ve anlamlı biçimde
+// farklı görünen yedek şıklar üretir (fiil çekimi / olumsuzluk / soru kalıbı).
+function buildFallbackOptions(answer, options, used) {
+  const out = [];
+  const push = (v) => {
+    if (typeof v !== 'string') return;
+    const t = v.trim();
+    if (!t) return;
+    const k = t.toLowerCase();
+    if (used.has(k)) return;
+    used.add(k);
+    out.push(t);
+  };
+  const base = String(answer || '').trim();
+  push('to ' + base);
+  push('not ' + base);
+  push(base + ' not');
+  push('does ' + base);
+  push('did ' + base);
+  push(base + 's');
+  push(base.replace(/e$/, '') + 'ing');
+  push(base + (base.endsWith('e') ? 'd' : 'ed'));
+  (options || []).forEach(push);
+  // son çare: güvenli dolgu (asla undefined olmaz)
+  ['none of these', 'all of these', 'not sure'].forEach(push);
+  return out;
+}
+
 function loadQuestion() {
   const item = window.quizQuestions.pick('grammar_astronaut', QUESTIONS);
   currentQ = {id:item.id, q:item.question, answer:item.options[item.correct], distractors:item.options.filter((_,i)=>i!==item.correct)};
   const opts = shuffle([currentQ.answer, ...currentQ.distractors]);
+  // Her odada bir seçenek gösterilir. Soru bankasındaki bazı sorularda seçenek
+  // sayısı oda sayısından az (3 seçenek / 4 oda) olabildiği için, kalan odalara
+  // aynı fiilin/nesnenin farklı bir biçimi gibi anlamlı bir yedek seçenek
+  // yazılır. Böylece hiçbir odada "undefined" görünmez.
+  const used = new Set(opts.filter(o => typeof o === 'string' && o.trim()).map(o => o.trim().toLowerCase()));
+  const pool = buildFallbackOptions(currentQ.answer, item.options, used);
   for (let i = 0; i < ROOMS.length; i++) {
-    ROOMS[i].option = opts[i];
+    let opt = opts[i];
+    if (opt === undefined || opt === null || String(opt).trim() === '' || String(opt).trim().toLowerCase() === 'undefined') {
+      opt = pool.shift() || '—';
+    }
+    ROOMS[i].option = opt;
     ROOMS[i].locked = false;
   }
   if (hudQ) hudQ.textContent = currentQ.q;
