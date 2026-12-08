@@ -12512,9 +12512,10 @@
         "topic": "Present Simple",
         "question": "I ___ a question every Sunday.",
         "options": [
-          "answering",
+          "answered",
           "answers",
-          "answer"
+          "answer",
+          "answering"
         ],
         "correct": 2
       },
@@ -12524,11 +12525,12 @@
         "topic": "Present Simple",
         "question": "He ___ bread after school.",
         "options": [
-          "bake",
           "bakes",
-          "baking"
+          "baked",
+          "baking",
+          "bake"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0003",
@@ -12536,11 +12538,12 @@
         "topic": "Present Simple",
         "question": "She ___ the dog every morning.",
         "options": [
-          "brushing",
+          "brushed",
+          "brushes",
           "brush",
-          "brushes"
+          "brushing"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0004",
@@ -12548,11 +12551,12 @@
         "topic": "Present Simple",
         "question": "They ___ a model every evening.",
         "options": [
-          "build",
           "builds",
-          "building"
+          "building",
+          "built",
+          "build"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0005",
@@ -12560,11 +12564,12 @@
         "topic": "Present Simple",
         "question": "We ___ a bag every day.",
         "options": [
-          "carrying",
+          "carried",
+          "carry",
           "carries",
-          "carry"
+          "carrying"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0006",
@@ -12572,11 +12577,12 @@
         "topic": "Present Simple",
         "question": "I ___ the answers on Saturdays.",
         "options": [
-          "checks",
           "checking",
+          "checked",
+          "checks",
           "check"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0007",
@@ -12584,9 +12590,10 @@
         "topic": "Present Simple",
         "question": "He ___ the kitchen after dinner.",
         "options": [
-          "clean",
+          "cleaning",
           "cleans",
-          "cleaning"
+          "clean",
+          "cleaned"
         ],
         "correct": 1
       },
@@ -12596,11 +12603,12 @@
         "topic": "Present Simple",
         "question": "She ___ a hill before breakfast.",
         "options": [
-          "climb",
+          "climbed",
+          "climbing",
           "climbs",
-          "climbing"
+          "climb"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0009",
@@ -12608,11 +12616,12 @@
         "topic": "Present Simple",
         "question": "They ___ the door every Sunday.",
         "options": [
+          "close",
           "closing",
           "closes",
-          "close"
+          "closed"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0010",
@@ -12622,7 +12631,8 @@
         "options": [
           "cook",
           "cooks",
-          "cooking"
+          "cooking",
+          "cooked"
         ],
         "correct": 0
       },
@@ -12632,11 +12642,12 @@
         "topic": "Present Simple",
         "question": "I ___ the paper every morning.",
         "options": [
-          "cutting",
+          "cut",
+          "to cut",
           "cuts",
-          "cut"
+          "cutting"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0012",
@@ -12644,11 +12655,12 @@
         "topic": "Present Simple",
         "question": "He ___ the room every evening.",
         "options": [
+          "decorates",
           "decorate",
-          "decorating",
-          "decorates"
+          "decorated",
+          "decorating"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0013",
@@ -12656,11 +12668,12 @@
         "topic": "Present Simple",
         "question": "She ___ a poster every day.",
         "options": [
-          "designs",
+          "design",
+          "designed",
           "designing",
-          "design"
+          "designs"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0014",
@@ -12668,11 +12681,12 @@
         "topic": "Present Simple",
         "question": "They ___ a map on Saturdays.",
         "options": [
-          "draw",
           "drawing",
-          "draws"
+          "drew",
+          "draws",
+          "draw"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0015",
@@ -12680,11 +12694,12 @@
         "topic": "Present Simple",
         "question": "We ___ the cat after dinner.",
         "options": [
-          "feed",
+          "feeding",
           "feeds",
-          "feeding"
+          "fed",
+          "feed"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0016",
@@ -12692,9 +12707,10 @@
         "topic": "Present Simple",
         "question": "I ___ the computer before breakfast.",
         "options": [
-          "fixes",
           "fixing",
-          "fix"
+          "fixed",
+          "fix",
+          "fixes"
         ],
         "correct": 2
       },
@@ -12706,7 +12722,8 @@
         "options": [
           "folds",
           "fold",
-          "folding"
+          "folding",
+          "folded"
         ],
         "correct": 0
       },
@@ -12716,11 +12733,12 @@
         "topic": "Present Simple",
         "question": "She ___ a new song after school.",
         "options": [
-          "learns",
           "learn",
-          "learning"
+          "learning",
+          "learnt",
+          "learns"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0019",
@@ -12730,7 +12748,8 @@
         "options": [
           "making",
           "make",
-          "makes"
+          "makes",
+          "made"
         ],
         "correct": 1
       },
@@ -12740,11 +12759,12 @@
         "topic": "Present Simple",
         "question": "We ___ the ingredients every evening.",
         "options": [
+          "mixed",
+          "mixes",
           "mixing",
-          "mix",
-          "mixes"
+          "mix"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0021",
@@ -12752,8 +12772,9 @@
         "topic": "Present Simple",
         "question": "I ___ a chair every day.",
         "options": [
-          "moving",
+          "moved",
           "move",
+          "moving",
           "moves"
         ],
         "correct": 1
@@ -12764,11 +12785,12 @@
         "topic": "Present Simple",
         "question": "He ___ the window on Saturdays.",
         "options": [
+          "opening",
           "open",
-          "opens",
-          "opening"
+          "opened",
+          "opens"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0023",
@@ -12776,11 +12798,12 @@
         "topic": "Present Simple",
         "question": "She ___ a suitcase after dinner.",
         "options": [
-          "pack",
+          "packs",
+          "packed",
           "packing",
-          "packs"
+          "pack"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0024",
@@ -12790,9 +12813,10 @@
         "options": [
           "paints",
           "painting",
+          "painted",
           "paint"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0025",
@@ -12800,11 +12824,12 @@
         "topic": "Present Simple",
         "question": "We ___ an apple every Sunday.",
         "options": [
+          "picked",
           "picking",
           "picks",
           "pick"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0026",
@@ -12812,11 +12837,12 @@
         "topic": "Present Simple",
         "question": "I ___ a tree after school.",
         "options": [
-          "plant",
           "planting",
+          "planted",
+          "plant",
           "plants"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0027",
@@ -12824,11 +12850,12 @@
         "topic": "Present Simple",
         "question": "He ___ chess every morning.",
         "options": [
-          "plays",
+          "playing",
           "play",
-          "playing"
+          "plays",
+          "played"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0028",
@@ -12836,11 +12863,12 @@
         "topic": "Present Simple",
         "question": "She ___ the table every evening.",
         "options": [
+          "polishing",
+          "polished",
           "polish",
-          "polishes",
-          "polishing"
+          "polishes"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0029",
@@ -12849,10 +12877,11 @@
         "question": "They ___ a dance every day.",
         "options": [
           "practising",
-          "practises",
-          "practise"
+          "practise",
+          "practised",
+          "practises"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0030",
@@ -12860,11 +12889,12 @@
         "topic": "Present Simple",
         "question": "We ___ a meal on Saturdays.",
         "options": [
-          "prepare",
           "preparing",
-          "prepares"
+          "prepared",
+          "prepares",
+          "prepare"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0031",
@@ -12872,9 +12902,10 @@
         "topic": "Present Simple",
         "question": "I ___ a book after dinner.",
         "options": [
-          "reading",
+          "to read",
           "read",
-          "reads"
+          "reads",
+          "reading"
         ],
         "correct": 1
       },
@@ -12884,9 +12915,10 @@
         "topic": "Present Simple",
         "question": "He ___ a broken bicycle before breakfast.",
         "options": [
-          "repairing",
           "repair",
-          "repairs"
+          "repairing",
+          "repairs",
+          "repaired"
         ],
         "correct": 2
       },
@@ -12897,6 +12929,7 @@
         "question": "She ___ a bicycle every Sunday.",
         "options": [
           "rides",
+          "rode",
           "riding",
           "ride"
         ],
@@ -12908,11 +12941,12 @@
         "topic": "Present Simple",
         "question": "They ___ the papers after school.",
         "options": [
-          "sorts",
           "sort",
-          "sorting"
+          "sorting",
+          "sorted",
+          "sorts"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0035",
@@ -12920,11 +12954,12 @@
         "topic": "Present Simple",
         "question": "We ___ English every morning.",
         "options": [
+          "studied",
           "studying",
           "studies",
           "study"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0036",
@@ -12932,11 +12967,12 @@
         "topic": "Present Simple",
         "question": "I ___ the floor every evening.",
         "options": [
+          "swept",
           "sweep",
           "sweeping",
           "sweeps"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0037",
@@ -12944,9 +12980,10 @@
         "topic": "Present Simple",
         "question": "He ___ a photograph every day.",
         "options": [
-          "take",
+          "taking",
           "takes",
-          "taking"
+          "take",
+          "took"
         ],
         "correct": 1
       },
@@ -12956,11 +12993,12 @@
         "topic": "Present Simple",
         "question": "She ___ a museum on Saturdays.",
         "options": [
-          "visits",
+          "visiting",
+          "visited",
           "visit",
-          "visiting"
+          "visits"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0039",
@@ -12969,10 +13007,11 @@
         "question": "They ___ the car after dinner.",
         "options": [
           "washing",
+          "washed",
           "washes",
           "wash"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0040",
@@ -12980,11 +13019,12 @@
         "topic": "Present Simple",
         "question": "We ___ a film before breakfast.",
         "options": [
-          "watches",
           "watch",
+          "watched",
+          "watches",
           "watching"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0041",
@@ -12993,6 +13033,7 @@
         "question": "I ___ the plants every Sunday.",
         "options": [
           "water",
+          "watered",
           "watering",
           "waters"
         ],
@@ -13004,11 +13045,12 @@
         "topic": "Present Simple",
         "question": "He ___ a story after school.",
         "options": [
-          "writing",
           "writes",
-          "write"
+          "write",
+          "writing",
+          "wrote"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0043",
@@ -13016,11 +13058,12 @@
         "topic": "Present Simple",
         "question": "She ___ a question every morning.",
         "options": [
+          "answers",
+          "answered",
           "answering",
-          "answer",
-          "answers"
+          "answer"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0044",
@@ -13029,10 +13072,11 @@
         "question": "They ___ a cake every evening.",
         "options": [
           "bakes",
+          "baked",
           "baking",
           "bake"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0045",
@@ -13040,11 +13084,12 @@
         "topic": "Present Simple",
         "question": "We ___ the dog every day.",
         "options": [
-          "brushes",
           "brushing",
+          "brushed",
+          "brushes",
           "brush"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0046",
@@ -13052,9 +13097,10 @@
         "topic": "Present Simple",
         "question": "I ___ a model on Saturdays.",
         "options": [
-          "building",
+          "built",
           "build",
-          "builds"
+          "builds",
+          "building"
         ],
         "correct": 1
       },
@@ -13064,11 +13110,12 @@
         "topic": "Present Simple",
         "question": "He ___ a box after dinner.",
         "options": [
+          "carried",
           "carrying",
-          "carries",
-          "carry"
+          "carry",
+          "carries"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0048",
@@ -13076,11 +13123,12 @@
         "topic": "Present Simple",
         "question": "She ___ the answers before breakfast.",
         "options": [
-          "check",
           "checks",
-          "checking"
+          "checking",
+          "checked",
+          "check"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0049",
@@ -13088,11 +13136,12 @@
         "topic": "Present Simple",
         "question": "They ___ the room every Sunday.",
         "options": [
-          "cleaning",
+          "cleans",
+          "cleaned",
           "clean",
-          "cleans"
+          "cleaning"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0050",
@@ -13100,11 +13149,12 @@
         "topic": "Present Simple",
         "question": "We ___ a hill after school.",
         "options": [
+          "climbed",
           "climbing",
           "climbs",
           "climb"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0051",
@@ -13113,6 +13163,7 @@
         "question": "I ___ the window every morning.",
         "options": [
           "close",
+          "closed",
           "closing",
           "closes"
         ],
@@ -13124,11 +13175,12 @@
         "topic": "Present Simple",
         "question": "He ___ a meal every evening.",
         "options": [
+          "cooks",
           "cook",
-          "cooking",
-          "cooks"
+          "cooked",
+          "cooking"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0053",
@@ -13136,9 +13188,10 @@
         "topic": "Present Simple",
         "question": "She ___ the paper every day.",
         "options": [
-          "cutting",
+          "to cut",
           "cut",
-          "cuts"
+          "cuts",
+          "cutting"
         ],
         "correct": 2
       },
@@ -13148,11 +13201,12 @@
         "topic": "Present Simple",
         "question": "They ___ the room on Saturdays.",
         "options": [
-          "decorate",
           "decorating",
-          "decorates"
+          "decorates",
+          "decorate",
+          "decorated"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0055",
@@ -13160,11 +13214,12 @@
         "topic": "Present Simple",
         "question": "We ___ a poster after dinner.",
         "options": [
-          "design",
+          "designs",
           "designing",
-          "designs"
+          "designed",
+          "design"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0056",
@@ -13174,9 +13229,10 @@
         "options": [
           "draws",
           "drawing",
+          "drew",
           "draw"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0057",
@@ -13184,11 +13240,12 @@
         "topic": "Present Simple",
         "question": "He ___ the dog every Sunday.",
         "options": [
-          "feeds",
+          "feeding",
+          "fed",
           "feed",
-          "feeding"
+          "feeds"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0058",
@@ -13196,11 +13253,12 @@
         "topic": "Present Simple",
         "question": "She ___ the computer after school.",
         "options": [
-          "fixing",
           "fixes",
-          "fix"
+          "fix",
+          "fixing",
+          "fixed"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0059",
@@ -13210,6 +13268,7 @@
         "options": [
           "fold",
           "folding",
+          "folded",
           "folds"
         ],
         "correct": 0
@@ -13220,11 +13279,12 @@
         "topic": "Present Simple",
         "question": "We ___ English every evening.",
         "options": [
-          "learns",
           "learn",
-          "learning"
+          "learning",
+          "learnt",
+          "learns"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0061",
@@ -13233,10 +13293,11 @@
         "question": "I ___ a cake every day.",
         "options": [
           "making",
-          "make",
-          "makes"
+          "makes",
+          "made",
+          "make"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0062",
@@ -13244,11 +13305,12 @@
         "topic": "Present Simple",
         "question": "He ___ the ingredients on Saturdays.",
         "options": [
-          "mixing",
           "mixes",
-          "mix"
+          "mix",
+          "mixed",
+          "mixing"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0063",
@@ -13256,11 +13318,12 @@
         "topic": "Present Simple",
         "question": "She ___ a chair after dinner.",
         "options": [
-          "move",
+          "moved",
           "moving",
+          "move",
           "moves"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0064",
@@ -13268,11 +13331,12 @@
         "topic": "Present Simple",
         "question": "They ___ the door before breakfast.",
         "options": [
+          "opened",
+          "open",
           "opens",
-          "opening",
-          "open"
+          "opening"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0065",
@@ -13280,11 +13344,12 @@
         "topic": "Present Simple",
         "question": "We ___ a bag every Sunday.",
         "options": [
-          "pack",
+          "packed",
           "packing",
+          "pack",
           "packs"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0066",
@@ -13292,11 +13357,12 @@
         "topic": "Present Simple",
         "question": "I ___ a picture after school.",
         "options": [
+          "painted",
           "paint",
-          "paints",
-          "painting"
+          "painting",
+          "paints"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0067",
@@ -13304,11 +13370,12 @@
         "topic": "Present Simple",
         "question": "He ___ a flower every morning.",
         "options": [
-          "picks",
+          "picking",
           "pick",
-          "picking"
+          "picks",
+          "picked"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0068",
@@ -13316,11 +13383,12 @@
         "topic": "Present Simple",
         "question": "She ___ a flower every evening.",
         "options": [
-          "plants",
+          "planted",
           "plant",
-          "planting"
+          "planting",
+          "plants"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0069",
@@ -13329,10 +13397,11 @@
         "question": "They ___ the piano every day.",
         "options": [
           "playing",
-          "play",
-          "plays"
+          "plays",
+          "played",
+          "play"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0070",
@@ -13340,11 +13409,12 @@
         "topic": "Present Simple",
         "question": "We ___ the table on Saturdays.",
         "options": [
+          "polished",
+          "polishes",
           "polish",
-          "polishing",
-          "polishes"
+          "polishing"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0071",
@@ -13352,11 +13422,12 @@
         "topic": "Present Simple",
         "question": "I ___ the piano after dinner.",
         "options": [
+          "practised",
           "practising",
           "practise",
           "practises"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0072",
@@ -13365,10 +13436,11 @@
         "question": "He ___ a presentation before breakfast.",
         "options": [
           "preparing",
+          "prepare",
           "prepares",
-          "prepare"
+          "prepared"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0073",
@@ -13376,11 +13448,12 @@
         "topic": "Present Simple",
         "question": "She ___ a magazine every Sunday.",
         "options": [
-          "read",
+          "reads",
           "reading",
-          "reads"
+          "read",
+          "to read"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0074",
@@ -13388,11 +13461,12 @@
         "topic": "Present Simple",
         "question": "They ___ a broken bicycle after school.",
         "options": [
+          "repaired",
           "repairing",
           "repair",
           "repairs"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0075",
@@ -13400,9 +13474,10 @@
         "topic": "Present Simple",
         "question": "We ___ a bicycle every morning.",
         "options": [
-          "riding",
+          "rides",
           "ride",
-          "rides"
+          "rode",
+          "riding"
         ],
         "correct": 1
       },
@@ -13412,11 +13487,12 @@
         "topic": "Present Simple",
         "question": "I ___ the papers every evening.",
         "options": [
+          "sort",
           "sorts",
           "sorting",
-          "sort"
+          "sorted"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0077",
@@ -13424,11 +13500,12 @@
         "topic": "Present Simple",
         "question": "He ___ English every day.",
         "options": [
+          "studying",
           "studies",
           "study",
-          "studying"
+          "studied"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0078",
@@ -13438,7 +13515,8 @@
         "options": [
           "sweeping",
           "sweep",
-          "sweeps"
+          "sweeps",
+          "swept"
         ],
         "correct": 2
       },
@@ -13448,11 +13526,12 @@
         "topic": "Present Simple",
         "question": "They ___ a photograph after dinner.",
         "options": [
+          "taking",
           "takes",
-          "take",
-          "taking"
+          "took",
+          "take"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0080",
@@ -13460,11 +13539,12 @@
         "topic": "Present Simple",
         "question": "We ___ a museum before breakfast.",
         "options": [
-          "visits",
           "visiting",
+          "visits",
+          "visited",
           "visit"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0081",
@@ -13472,11 +13552,12 @@
         "topic": "Present Simple",
         "question": "I ___ the car every Sunday.",
         "options": [
+          "wash",
           "washes",
           "washing",
-          "wash"
+          "washed"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0082",
@@ -13484,11 +13565,12 @@
         "topic": "Present Simple",
         "question": "He ___ a documentary after school.",
         "options": [
-          "watches",
+          "watch",
           "watching",
-          "watch"
+          "watched",
+          "watches"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0083",
@@ -13496,11 +13578,12 @@
         "topic": "Present Simple",
         "question": "She ___ the plants every morning.",
         "options": [
+          "water",
           "waters",
           "watering",
-          "water"
+          "watered"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0084",
@@ -13508,11 +13591,12 @@
         "topic": "Present Simple",
         "question": "They ___ a letter every evening.",
         "options": [
+          "writes",
+          "wrote",
           "write",
-          "writing",
-          "writes"
+          "writing"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0085",
@@ -13520,11 +13604,12 @@
         "topic": "Present Simple",
         "question": "We ___ a question every day.",
         "options": [
+          "answering",
           "answers",
-          "answer",
-          "answering"
+          "answered",
+          "answer"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0086",
@@ -13532,11 +13617,12 @@
         "topic": "Present Simple",
         "question": "I ___ bread on Saturdays.",
         "options": [
-          "bake",
+          "baked",
           "bakes",
+          "bake",
           "baking"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0087",
@@ -13546,7 +13632,8 @@
         "options": [
           "brush",
           "brushing",
-          "brushes"
+          "brushes",
+          "brushed"
         ],
         "correct": 2
       },
@@ -13556,11 +13643,12 @@
         "topic": "Present Simple",
         "question": "She ___ a model before breakfast.",
         "options": [
-          "build",
+          "builds",
+          "built",
           "building",
-          "builds"
+          "build"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0089",
@@ -13568,11 +13656,12 @@
         "topic": "Present Simple",
         "question": "They ___ a bag every Sunday.",
         "options": [
+          "carrying",
+          "carried",
           "carries",
-          "carry",
-          "carrying"
+          "carry"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0090",
@@ -13580,11 +13669,12 @@
         "topic": "Present Simple",
         "question": "We ___ the answers after school.",
         "options": [
-          "checks",
           "checking",
-          "check"
+          "check",
+          "checks",
+          "checked"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0091",
@@ -13592,11 +13682,12 @@
         "topic": "Present Simple",
         "question": "I ___ the kitchen every morning.",
         "options": [
-          "cleaning",
           "clean",
+          "cleaning",
+          "cleaned",
           "cleans"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0092",
@@ -13604,8 +13695,9 @@
         "topic": "Present Simple",
         "question": "He ___ a hill every evening.",
         "options": [
-          "climbing",
+          "climbed",
           "climbs",
+          "climbing",
           "climb"
         ],
         "correct": 1
@@ -13616,11 +13708,12 @@
         "topic": "Present Simple",
         "question": "She ___ the door every day.",
         "options": [
-          "closes",
           "closing",
-          "close"
+          "closes",
+          "close",
+          "closed"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0094",
@@ -13628,11 +13721,12 @@
         "topic": "Present Simple",
         "question": "They ___ dinner on Saturdays.",
         "options": [
-          "cook",
           "cooking",
+          "cook",
+          "cooked",
           "cooks"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0095",
@@ -13641,8 +13735,9 @@
         "question": "We ___ the paper after dinner.",
         "options": [
           "cut",
-          "cutting",
-          "cuts"
+          "to cut",
+          "cuts",
+          "cutting"
         ],
         "correct": 0
       },
@@ -13652,11 +13747,12 @@
         "topic": "Present Simple",
         "question": "I ___ the room before breakfast.",
         "options": [
-          "decorate",
+          "decorated",
           "decorates",
+          "decorate",
           "decorating"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0097",
@@ -13664,11 +13760,12 @@
         "topic": "Present Simple",
         "question": "He ___ a poster every Sunday.",
         "options": [
-          "design",
           "designing",
+          "designed",
+          "design",
           "designs"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0098",
@@ -13678,7 +13775,8 @@
         "options": [
           "drawing",
           "draw",
-          "draws"
+          "draws",
+          "drew"
         ],
         "correct": 2
       },
@@ -13688,11 +13786,12 @@
         "topic": "Present Simple",
         "question": "They ___ the cat every morning.",
         "options": [
-          "feed",
+          "fed",
           "feeding",
-          "feeds"
+          "feeds",
+          "feed"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0100",
@@ -13700,9 +13799,10 @@
         "topic": "Present Simple",
         "question": "We ___ the computer every evening.",
         "options": [
-          "fixes",
           "fixing",
-          "fix"
+          "fixes",
+          "fix",
+          "fixed"
         ],
         "correct": 2
       },
@@ -13712,11 +13812,12 @@
         "topic": "Present Continuous",
         "question": "Look! I ___ a blanket right now.",
         "options": [
-          "fold",
           "am folding",
-          "is folding"
+          "is folding",
+          "fold",
+          "folded"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0102",
@@ -13724,11 +13825,12 @@
         "topic": "Present Continuous",
         "question": "Look! He ___ a new song at the moment.",
         "options": [
-          "are learning",
           "is learning",
-          "learn"
+          "learnt",
+          "learn",
+          "are learning"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0103",
@@ -13736,11 +13838,12 @@
         "topic": "Present Continuous",
         "question": "Look! She ___ a cake today.",
         "options": [
-          "make",
           "is making",
-          "are making"
+          "made",
+          "are making",
+          "make"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0104",
@@ -13749,8 +13852,9 @@
         "question": "Look! I ___ the ingredients this morning.",
         "options": [
           "am mixing",
-          "mix",
-          "is mixing"
+          "is mixing",
+          "mixed",
+          "mix"
         ],
         "correct": 0
       },
@@ -13762,7 +13866,8 @@
         "options": [
           "move",
           "is moving",
-          "are moving"
+          "are moving",
+          "moved"
         ],
         "correct": 1
       },
@@ -13774,6 +13879,7 @@
         "options": [
           "open",
           "is opening",
+          "opened",
           "are opening"
         ],
         "correct": 1
@@ -13784,9 +13890,10 @@
         "topic": "Present Continuous",
         "question": "Look! I ___ a suitcase right now.",
         "options": [
-          "pack",
+          "packed",
           "am packing",
-          "is packing"
+          "is packing",
+          "pack"
         ],
         "correct": 1
       },
@@ -13796,11 +13903,12 @@
         "topic": "Present Continuous",
         "question": "Look! He ___ a wall today.",
         "options": [
-          "is painting",
           "are painting",
-          "paint"
+          "paint",
+          "painted",
+          "is painting"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0109",
@@ -13808,11 +13916,12 @@
         "topic": "Present Continuous",
         "question": "Look! She ___ an apple right now.",
         "options": [
+          "picked",
+          "is picking",
           "are picking",
-          "pick",
-          "is picking"
+          "pick"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0110",
@@ -13822,9 +13931,10 @@
         "options": [
           "is planting",
           "plant",
+          "planted",
           "am planting"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0111",
@@ -13832,9 +13942,10 @@
         "topic": "Present Continuous",
         "question": "Look! He ___ chess today.",
         "options": [
-          "are playing",
           "play",
-          "is playing"
+          "are playing",
+          "is playing",
+          "played"
         ],
         "correct": 2
       },
@@ -13844,11 +13955,12 @@
         "topic": "Present Continuous",
         "question": "Look! She ___ the table this morning.",
         "options": [
-          "polish",
           "is polishing",
+          "polished",
+          "polish",
           "are polishing"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0113",
@@ -13858,6 +13970,7 @@
         "options": [
           "am practising",
           "practise",
+          "practised",
           "is practising"
         ],
         "correct": 0
@@ -13868,9 +13981,10 @@
         "topic": "Present Continuous",
         "question": "Look! He ___ a meal at the moment.",
         "options": [
+          "prepared",
           "prepare",
-          "are preparing",
-          "is preparing"
+          "is preparing",
+          "are preparing"
         ],
         "correct": 2
       },
@@ -13882,7 +13996,8 @@
         "options": [
           "is reading",
           "are reading",
-          "read"
+          "read",
+          "reads"
         ],
         "correct": 0
       },
@@ -13894,6 +14009,7 @@
         "options": [
           "am repairing",
           "repair",
+          "repaired",
           "is repairing"
         ],
         "correct": 0
@@ -13905,8 +14021,9 @@
         "question": "Look! He ___ a bicycle right now.",
         "options": [
           "is riding",
-          "are riding",
-          "ride"
+          "rode",
+          "ride",
+          "are riding"
         ],
         "correct": 0
       },
@@ -13916,11 +14033,12 @@
         "topic": "Present Continuous",
         "question": "Look! She ___ the papers at the moment.",
         "options": [
-          "sort",
+          "sorted",
+          "is sorting",
           "are sorting",
-          "is sorting"
+          "sort"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0119",
@@ -13928,8 +14046,9 @@
         "topic": "Present Continuous",
         "question": "Look! I ___ English today.",
         "options": [
-          "is studying",
+          "studied",
           "am studying",
+          "is studying",
           "study"
         ],
         "correct": 1
@@ -13940,11 +14059,12 @@
         "topic": "Present Continuous",
         "question": "Look! He ___ the floor this morning.",
         "options": [
-          "sweep",
           "is sweeping",
-          "are sweeping"
+          "are sweeping",
+          "sweep",
+          "swept"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0121",
@@ -13952,11 +14072,12 @@
         "topic": "Present Continuous",
         "question": "Look! She ___ a photograph this afternoon.",
         "options": [
-          "is taking",
+          "are taking",
+          "took",
           "take",
-          "are taking"
+          "is taking"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0122",
@@ -13964,11 +14085,12 @@
         "topic": "Present Continuous",
         "question": "Look! I ___ a museum at the moment.",
         "options": [
+          "visited",
+          "is visiting",
           "am visiting",
-          "visit",
-          "is visiting"
+          "visit"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0123",
@@ -13978,6 +14100,7 @@
         "options": [
           "wash",
           "is washing",
+          "washed",
           "are washing"
         ],
         "correct": 1
@@ -13988,11 +14111,12 @@
         "topic": "Present Continuous",
         "question": "Look! She ___ a film today.",
         "options": [
+          "watched",
           "watch",
-          "is watching",
-          "are watching"
+          "are watching",
+          "is watching"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0125",
@@ -14000,11 +14124,12 @@
         "topic": "Present Continuous",
         "question": "Look! I ___ the plants right now.",
         "options": [
+          "watered",
+          "is watering",
           "water",
-          "am watering",
-          "is watering"
+          "am watering"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0126",
@@ -14012,11 +14137,12 @@
         "topic": "Present Continuous",
         "question": "Look! He ___ a story at the moment.",
         "options": [
-          "are writing",
+          "is writing",
+          "wrote",
           "write",
-          "is writing"
+          "are writing"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0127",
@@ -14024,11 +14150,12 @@
         "topic": "Present Continuous",
         "question": "Look! She ___ a question today.",
         "options": [
-          "are answering",
           "answer",
-          "is answering"
+          "is answering",
+          "answered",
+          "are answering"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0128",
@@ -14036,11 +14163,12 @@
         "topic": "Present Continuous",
         "question": "Look! I ___ a cake this morning.",
         "options": [
-          "bake",
           "is baking",
+          "bake",
+          "baked",
           "am baking"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0129",
@@ -14048,11 +14176,12 @@
         "topic": "Present Continuous",
         "question": "Look! He ___ the dog this afternoon.",
         "options": [
-          "is brushing",
           "brush",
+          "brushed",
+          "is brushing",
           "are brushing"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0130",
@@ -14060,9 +14189,10 @@
         "topic": "Present Continuous",
         "question": "Look! She ___ a model at the moment.",
         "options": [
-          "are building",
           "build",
-          "is building"
+          "built",
+          "is building",
+          "are building"
         ],
         "correct": 2
       },
@@ -14073,10 +14203,11 @@
         "question": "Look! I ___ a box right now.",
         "options": [
           "carry",
+          "carried",
           "is carrying",
           "am carrying"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0132",
@@ -14086,7 +14217,8 @@
         "options": [
           "are checking",
           "is checking",
-          "check"
+          "check",
+          "checked"
         ],
         "correct": 1
       },
@@ -14096,11 +14228,12 @@
         "topic": "Present Continuous",
         "question": "Look! She ___ the room right now.",
         "options": [
+          "cleaned",
+          "clean",
           "are cleaning",
-          "is cleaning",
-          "clean"
+          "is cleaning"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0134",
@@ -14108,11 +14241,12 @@
         "topic": "Present Continuous",
         "question": "Look! I ___ a hill at the moment.",
         "options": [
-          "climb",
           "is climbing",
-          "am climbing"
+          "am climbing",
+          "climb",
+          "climbed"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0135",
@@ -14120,11 +14254,12 @@
         "topic": "Present Continuous",
         "question": "Look! He ___ the window today.",
         "options": [
+          "closed",
           "are closing",
-          "is closing",
-          "close"
+          "close",
+          "is closing"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0136",
@@ -14132,11 +14267,12 @@
         "topic": "Present Continuous",
         "question": "Look! She ___ a meal this morning.",
         "options": [
-          "are cooking",
+          "is cooking",
           "cook",
-          "is cooking"
+          "are cooking",
+          "cooked"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0137",
@@ -14144,9 +14280,10 @@
         "topic": "Present Continuous",
         "question": "Look! I ___ the paper this afternoon.",
         "options": [
-          "is cutting",
+          "cuts",
           "cut",
-          "am cutting"
+          "am cutting",
+          "is cutting"
         ],
         "correct": 2
       },
@@ -14156,11 +14293,12 @@
         "topic": "Present Continuous",
         "question": "Look! He ___ the room at the moment.",
         "options": [
-          "decorate",
+          "decorated",
           "are decorating",
+          "decorate",
           "is decorating"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0139",
@@ -14168,11 +14306,12 @@
         "topic": "Present Continuous",
         "question": "Look! She ___ a poster right now.",
         "options": [
-          "are designing",
+          "is designing",
           "design",
-          "is designing"
+          "designed",
+          "are designing"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0140",
@@ -14180,11 +14319,12 @@
         "topic": "Present Continuous",
         "question": "Look! I ___ a map today.",
         "options": [
-          "is drawing",
+          "drew",
+          "draw",
           "am drawing",
-          "draw"
+          "is drawing"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0141",
@@ -14192,11 +14332,12 @@
         "topic": "Present Continuous",
         "question": "Look! He ___ the dog right now.",
         "options": [
-          "is feeding",
+          "fed",
           "are feeding",
-          "feed"
+          "feed",
+          "is feeding"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0142",
@@ -14204,11 +14345,12 @@
         "topic": "Present Continuous",
         "question": "Look! She ___ the computer at the moment.",
         "options": [
+          "is fixing",
           "are fixing",
           "fix",
-          "is fixing"
+          "fixed"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0143",
@@ -14218,7 +14360,8 @@
         "options": [
           "am folding",
           "is folding",
-          "fold"
+          "fold",
+          "folded"
         ],
         "correct": 0
       },
@@ -14228,11 +14371,12 @@
         "topic": "Present Continuous",
         "question": "Look! He ___ English this morning.",
         "options": [
-          "are learning",
           "is learning",
-          "learn"
+          "are learning",
+          "learn",
+          "learnt"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0145",
@@ -14240,11 +14384,12 @@
         "topic": "Present Continuous",
         "question": "Look! She ___ a cake this afternoon.",
         "options": [
+          "make",
           "is making",
-          "are making",
-          "make"
+          "made",
+          "are making"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0146",
@@ -14252,11 +14397,12 @@
         "topic": "Present Continuous",
         "question": "Look! I ___ the ingredients at the moment.",
         "options": [
-          "am mixing",
+          "mix",
           "is mixing",
-          "mix"
+          "mixed",
+          "am mixing"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0147",
@@ -14266,6 +14412,7 @@
         "options": [
           "are moving",
           "is moving",
+          "moved",
           "move"
         ],
         "correct": 1
@@ -14276,8 +14423,9 @@
         "topic": "Present Continuous",
         "question": "Look! She ___ the door today.",
         "options": [
-          "are opening",
+          "opened",
           "is opening",
+          "are opening",
           "open"
         ],
         "correct": 1
@@ -14288,11 +14436,12 @@
         "topic": "Present Continuous",
         "question": "Look! I ___ a bag right now.",
         "options": [
+          "packed",
           "am packing",
-          "is packing",
-          "pack"
+          "pack",
+          "is packing"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0150",
@@ -14302,7 +14451,8 @@
         "options": [
           "paint",
           "is painting",
-          "are painting"
+          "are painting",
+          "painted"
         ],
         "correct": 1
       },
@@ -14312,11 +14462,12 @@
         "topic": "Present Continuous",
         "question": "At the moment, they ___ a flower.",
         "options": [
+          "picked",
           "pick",
           "are picking",
           "is picking"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0152",
@@ -14324,11 +14475,12 @@
         "topic": "Present Continuous",
         "question": "Right now, we ___ a flower.",
         "options": [
-          "plant",
           "is planting",
+          "plant",
+          "planted",
           "are planting"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0153",
@@ -14336,11 +14488,12 @@
         "topic": "Present Continuous",
         "question": "Today, they ___ the piano.",
         "options": [
-          "is playing",
           "are playing",
-          "play"
+          "is playing",
+          "play",
+          "played"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0154",
@@ -14348,9 +14501,10 @@
         "topic": "Present Continuous",
         "question": "This morning, we ___ the table.",
         "options": [
-          "is polishing",
+          "polished",
           "polish",
-          "are polishing"
+          "are polishing",
+          "is polishing"
         ],
         "correct": 2
       },
@@ -14360,11 +14514,12 @@
         "topic": "Present Continuous",
         "question": "At the moment, they ___ the piano.",
         "options": [
-          "is practising",
           "are practising",
-          "practise"
+          "practise",
+          "is practising",
+          "practised"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0156",
@@ -14373,10 +14528,11 @@
         "question": "Right now, we ___ a presentation.",
         "options": [
           "prepare",
-          "are preparing",
-          "is preparing"
+          "prepared",
+          "is preparing",
+          "are preparing"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0157",
@@ -14384,11 +14540,12 @@
         "topic": "Present Continuous",
         "question": "Today, they ___ a magazine.",
         "options": [
-          "read",
           "are reading",
+          "read",
+          "reads",
           "is reading"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0158",
@@ -14396,11 +14553,12 @@
         "topic": "Present Continuous",
         "question": "This morning, we ___ a broken bicycle.",
         "options": [
-          "repair",
           "are repairing",
-          "is repairing"
+          "is repairing",
+          "repair",
+          "repaired"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0159",
@@ -14408,11 +14566,12 @@
         "topic": "Present Continuous",
         "question": "At the moment, they ___ a bicycle.",
         "options": [
-          "are riding",
+          "rode",
           "is riding",
+          "are riding",
           "ride"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0160",
@@ -14420,9 +14579,10 @@
         "topic": "Present Continuous",
         "question": "Right now, we ___ the papers.",
         "options": [
-          "sort",
+          "is sorting",
           "are sorting",
-          "is sorting"
+          "sort",
+          "sorted"
         ],
         "correct": 1
       },
@@ -14432,9 +14592,10 @@
         "topic": "Present Continuous",
         "question": "Today, they ___ English.",
         "options": [
-          "is studying",
+          "study",
           "are studying",
-          "study"
+          "studied",
+          "is studying"
         ],
         "correct": 1
       },
@@ -14444,11 +14605,12 @@
         "topic": "Present Continuous",
         "question": "This morning, we ___ the floor.",
         "options": [
+          "swept",
+          "sweep",
           "are sweeping",
-          "is sweeping",
-          "sweep"
+          "is sweeping"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0163",
@@ -14457,8 +14619,9 @@
         "question": "At the moment, they ___ a photograph.",
         "options": [
           "are taking",
+          "take",
           "is taking",
-          "take"
+          "took"
         ],
         "correct": 0
       },
@@ -14468,11 +14631,12 @@
         "topic": "Present Continuous",
         "question": "Right now, we ___ a museum.",
         "options": [
+          "are visiting",
           "visit",
-          "is visiting",
-          "are visiting"
+          "visited",
+          "is visiting"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0165",
@@ -14481,6 +14645,7 @@
         "question": "Today, they ___ the car.",
         "options": [
           "are washing",
+          "washed",
           "wash",
           "is washing"
         ],
@@ -14492,11 +14657,12 @@
         "topic": "Present Continuous",
         "question": "This morning, we ___ a documentary.",
         "options": [
-          "are watching",
+          "is watching",
           "watch",
-          "is watching"
+          "are watching",
+          "watched"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0167",
@@ -14505,6 +14671,7 @@
         "question": "At the moment, they ___ the plants.",
         "options": [
           "are watering",
+          "watered",
           "is watering",
           "water"
         ],
@@ -14516,11 +14683,12 @@
         "topic": "Present Continuous",
         "question": "Right now, we ___ a letter.",
         "options": [
+          "wrote",
           "are writing",
-          "write",
-          "is writing"
+          "is writing",
+          "write"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0169",
@@ -14528,11 +14696,12 @@
         "topic": "Present Continuous",
         "question": "Today, they ___ a question.",
         "options": [
-          "is answering",
           "are answering",
+          "answered",
+          "is answering",
           "answer"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0170",
@@ -14540,11 +14709,12 @@
         "topic": "Present Continuous",
         "question": "This morning, we ___ bread.",
         "options": [
+          "bake",
           "is baking",
           "are baking",
-          "bake"
+          "baked"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0171",
@@ -14552,11 +14722,12 @@
         "topic": "Present Continuous",
         "question": "At the moment, they ___ the dog.",
         "options": [
+          "is brushing",
           "brush",
           "are brushing",
-          "is brushing"
+          "brushed"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0172",
@@ -14564,11 +14735,12 @@
         "topic": "Present Continuous",
         "question": "Right now, we ___ a model.",
         "options": [
-          "are building",
           "build",
-          "is building"
+          "built",
+          "is building",
+          "are building"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0173",
@@ -14576,11 +14748,12 @@
         "topic": "Present Continuous",
         "question": "Today, they ___ a bag.",
         "options": [
+          "carried",
+          "carry",
           "is carrying",
-          "are carrying",
-          "carry"
+          "are carrying"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0174",
@@ -14588,11 +14761,12 @@
         "topic": "Present Continuous",
         "question": "This morning, we ___ the answers.",
         "options": [
-          "is checking",
+          "are checking",
+          "checked",
           "check",
-          "are checking"
+          "is checking"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0175",
@@ -14600,9 +14774,10 @@
         "topic": "Present Continuous",
         "question": "At the moment, they ___ the kitchen.",
         "options": [
-          "clean",
           "is cleaning",
-          "are cleaning"
+          "clean",
+          "are cleaning",
+          "cleaned"
         ],
         "correct": 2
       },
@@ -14612,11 +14787,12 @@
         "topic": "Present Continuous",
         "question": "Right now, we ___ a hill.",
         "options": [
+          "climbed",
           "climb",
           "are climbing",
           "is climbing"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0177",
@@ -14624,11 +14800,12 @@
         "topic": "Present Continuous",
         "question": "Today, they ___ the door.",
         "options": [
+          "closed",
           "is closing",
           "close",
           "are closing"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0178",
@@ -14636,11 +14813,12 @@
         "topic": "Present Continuous",
         "question": "This morning, we ___ dinner.",
         "options": [
-          "cook",
           "is cooking",
-          "are cooking"
+          "are cooking",
+          "cooked",
+          "cook"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0179",
@@ -14648,11 +14826,12 @@
         "topic": "Present Continuous",
         "question": "At the moment, they ___ the paper.",
         "options": [
+          "cuts",
+          "are cutting",
           "cut",
-          "is cutting",
-          "are cutting"
+          "is cutting"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0180",
@@ -14660,11 +14839,12 @@
         "topic": "Present Continuous",
         "question": "Right now, we ___ the room.",
         "options": [
-          "is decorating",
           "are decorating",
-          "decorate"
+          "decorate",
+          "is decorating",
+          "decorated"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0181",
@@ -14673,8 +14853,9 @@
         "question": "Today, they ___ a poster.",
         "options": [
           "are designing",
+          "design",
           "is designing",
-          "design"
+          "designed"
         ],
         "correct": 0
       },
@@ -14684,11 +14865,12 @@
         "topic": "Present Continuous",
         "question": "This morning, we ___ a picture.",
         "options": [
+          "drew",
           "is drawing",
           "are drawing",
           "draw"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0183",
@@ -14698,6 +14880,7 @@
         "options": [
           "are feeding",
           "feed",
+          "fed",
           "is feeding"
         ],
         "correct": 0
@@ -14708,9 +14891,10 @@
         "topic": "Present Continuous",
         "question": "Right now, we ___ the computer.",
         "options": [
-          "is fixing",
+          "fixed",
           "are fixing",
-          "fix"
+          "fix",
+          "is fixing"
         ],
         "correct": 1
       },
@@ -14720,9 +14904,10 @@
         "topic": "Present Continuous",
         "question": "Today, they ___ a blanket.",
         "options": [
-          "is folding",
           "fold",
-          "are folding"
+          "folded",
+          "are folding",
+          "is folding"
         ],
         "correct": 2
       },
@@ -14732,11 +14917,12 @@
         "topic": "Present Continuous",
         "question": "This morning, we ___ a new song.",
         "options": [
-          "are learning",
+          "learnt",
           "is learning",
+          "are learning",
           "learn"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0187",
@@ -14744,11 +14930,12 @@
         "topic": "Present Continuous",
         "question": "At the moment, they ___ a cake.",
         "options": [
+          "made",
           "are making",
-          "is making",
-          "make"
+          "make",
+          "is making"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0188",
@@ -14756,9 +14943,10 @@
         "topic": "Present Continuous",
         "question": "Right now, we ___ the ingredients.",
         "options": [
-          "mix",
           "is mixing",
-          "are mixing"
+          "mix",
+          "are mixing",
+          "mixed"
         ],
         "correct": 2
       },
@@ -14768,8 +14956,9 @@
         "topic": "Present Continuous",
         "question": "Today, they ___ a chair.",
         "options": [
-          "move",
+          "moved",
           "are moving",
+          "move",
           "is moving"
         ],
         "correct": 1
@@ -14780,11 +14969,12 @@
         "topic": "Present Continuous",
         "question": "This morning, we ___ the window.",
         "options": [
-          "are opening",
           "is opening",
+          "opened",
+          "are opening",
           "open"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0191",
@@ -14792,11 +14982,12 @@
         "topic": "Present Continuous",
         "question": "At the moment, they ___ a suitcase.",
         "options": [
-          "are packing",
+          "packed",
           "pack",
+          "are packing",
           "is packing"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0192",
@@ -14805,10 +14996,11 @@
         "question": "Right now, we ___ a wall.",
         "options": [
           "is painting",
+          "painted",
           "are painting",
           "paint"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0193",
@@ -14816,11 +15008,12 @@
         "topic": "Present Continuous",
         "question": "Today, they ___ an apple.",
         "options": [
-          "are picking",
+          "picked",
           "is picking",
-          "pick"
+          "pick",
+          "are picking"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0194",
@@ -14828,8 +15021,9 @@
         "topic": "Present Continuous",
         "question": "This morning, we ___ a tree.",
         "options": [
-          "plant",
+          "planted",
           "are planting",
+          "plant",
           "is planting"
         ],
         "correct": 1
@@ -14840,11 +15034,12 @@
         "topic": "Present Continuous",
         "question": "At the moment, they ___ chess.",
         "options": [
-          "are playing",
           "is playing",
-          "play"
+          "are playing",
+          "play",
+          "played"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0196",
@@ -14852,11 +15047,12 @@
         "topic": "Present Continuous",
         "question": "Right now, we ___ the table.",
         "options": [
+          "polish",
           "are polishing",
           "is polishing",
-          "polish"
+          "polished"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0197",
@@ -14864,11 +15060,12 @@
         "topic": "Present Continuous",
         "question": "Today, they ___ a dance.",
         "options": [
-          "is practising",
+          "practised",
+          "are practising",
           "practise",
-          "are practising"
+          "is practising"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0198",
@@ -14878,6 +15075,7 @@
         "options": [
           "prepare",
           "are preparing",
+          "prepared",
           "is preparing"
         ],
         "correct": 1
@@ -14888,9 +15086,10 @@
         "topic": "Present Continuous",
         "question": "At the moment, they ___ a book.",
         "options": [
-          "read",
+          "reads",
           "are reading",
-          "is reading"
+          "is reading",
+          "read"
         ],
         "correct": 1
       },
@@ -14900,9 +15099,10 @@
         "topic": "Present Continuous",
         "question": "Right now, we ___ a broken bicycle.",
         "options": [
-          "repair",
+          "repaired",
           "are repairing",
-          "is repairing"
+          "is repairing",
+          "repair"
         ],
         "correct": 1
       },
@@ -14912,11 +15112,12 @@
         "topic": "Past Simple",
         "question": "Yesterday, I ___ a bicycle.",
         "options": [
+          "rode",
           "rides",
           "ride",
-          "rode"
+          "riding"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0202",
@@ -14924,11 +15125,12 @@
         "topic": "Past Simple",
         "question": "Last Sunday, he ___ the papers.",
         "options": [
-          "sorted",
+          "sorts",
+          "sorting",
           "sort",
-          "sorts"
+          "sorted"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0203",
@@ -14936,11 +15138,12 @@
         "topic": "Past Simple",
         "question": "Last night, she ___ English.",
         "options": [
+          "studying",
+          "studied",
           "studies",
-          "study",
-          "studied"
+          "study"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0204",
@@ -14948,11 +15151,12 @@
         "topic": "Past Simple",
         "question": "Last week, they ___ the floor.",
         "options": [
+          "swept",
+          "sweeping",
           "sweeps",
-          "sweep",
-          "swept"
+          "sweep"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0205",
@@ -14960,11 +15164,12 @@
         "topic": "Past Simple",
         "question": "Two days ago, we ___ a photograph.",
         "options": [
-          "takes",
+          "took",
+          "taking",
           "take",
-          "took"
+          "takes"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0206",
@@ -14972,11 +15177,12 @@
         "topic": "Past Simple",
         "question": "Last Monday, I ___ a museum.",
         "options": [
+          "visited",
+          "visiting",
           "visit",
-          "visits",
-          "visited"
+          "visits"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0207",
@@ -14984,11 +15190,12 @@
         "topic": "Past Simple",
         "question": "Yesterday morning, he ___ the car.",
         "options": [
+          "washing",
           "wash",
           "washes",
           "washed"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0208",
@@ -14996,11 +15203,12 @@
         "topic": "Past Simple",
         "question": "Last Friday, she ___ a film.",
         "options": [
-          "watch",
+          "watches",
+          "watching",
           "watched",
-          "watches"
+          "watch"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0209",
@@ -15009,10 +15217,11 @@
         "question": "Yesterday, they ___ the plants.",
         "options": [
           "waters",
+          "watering",
           "water",
           "watered"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0210",
@@ -15020,11 +15229,12 @@
         "topic": "Past Simple",
         "question": "Last Sunday, we ___ a story.",
         "options": [
-          "write",
           "wrote",
+          "writing",
+          "write",
           "writes"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0211",
@@ -15032,11 +15242,12 @@
         "topic": "Past Simple",
         "question": "Last night, I ___ a question.",
         "options": [
+          "answering",
           "answers",
           "answer",
           "answered"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0212",
@@ -15044,9 +15255,10 @@
         "topic": "Past Simple",
         "question": "Last week, he ___ a cake.",
         "options": [
-          "bake",
+          "bakes",
           "baked",
-          "bakes"
+          "baking",
+          "bake"
         ],
         "correct": 1
       },
@@ -15056,11 +15268,12 @@
         "topic": "Past Simple",
         "question": "Two days ago, she ___ the dog.",
         "options": [
-          "brushes",
           "brushed",
-          "brush"
+          "brush",
+          "brushes",
+          "brushing"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0214",
@@ -15068,11 +15281,12 @@
         "topic": "Past Simple",
         "question": "Last Monday, they ___ a model.",
         "options": [
-          "builds",
           "built",
-          "build"
+          "build",
+          "builds",
+          "building"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0215",
@@ -15080,11 +15294,12 @@
         "topic": "Past Simple",
         "question": "Yesterday morning, we ___ a box.",
         "options": [
+          "carried",
           "carries",
           "carry",
-          "carried"
+          "carrying"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0216",
@@ -15092,11 +15307,12 @@
         "topic": "Past Simple",
         "question": "Last Friday, I ___ the answers.",
         "options": [
+          "check",
           "checked",
           "checks",
-          "check"
+          "checking"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0217",
@@ -15106,6 +15322,7 @@
         "options": [
           "clean",
           "cleaned",
+          "cleaning",
           "cleans"
         ],
         "correct": 1
@@ -15116,11 +15333,12 @@
         "topic": "Past Simple",
         "question": "Last Sunday, she ___ a hill.",
         "options": [
-          "climbs",
           "climb",
+          "climbs",
+          "climbing",
           "climbed"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0219",
@@ -15129,8 +15347,9 @@
         "question": "Last night, they ___ the window.",
         "options": [
           "closed",
-          "closes",
-          "close"
+          "close",
+          "closing",
+          "closes"
         ],
         "correct": 0
       },
@@ -15140,9 +15359,10 @@
         "topic": "Past Simple",
         "question": "Last week, we ___ a meal.",
         "options": [
-          "cooks",
+          "cook",
           "cooked",
-          "cook"
+          "cooking",
+          "cooks"
         ],
         "correct": 1
       },
@@ -15152,11 +15372,12 @@
         "topic": "Past Simple",
         "question": "Two days ago, I ___ the paper.",
         "options": [
-          "cuts",
+          "cut",
           "cutting",
-          "cut"
+          "cuts",
+          "to cut"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0222",
@@ -15166,6 +15387,7 @@
         "options": [
           "decorate",
           "decorated",
+          "decorating",
           "decorates"
         ],
         "correct": 1
@@ -15176,11 +15398,12 @@
         "topic": "Past Simple",
         "question": "Yesterday morning, she ___ a poster.",
         "options": [
-          "designed",
           "design",
+          "designing",
+          "designed",
           "designs"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0224",
@@ -15188,11 +15411,12 @@
         "topic": "Past Simple",
         "question": "Last Friday, they ___ a flower.",
         "options": [
+          "drawing",
           "draw",
           "drew",
           "draws"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0225",
@@ -15200,11 +15424,12 @@
         "topic": "Past Simple",
         "question": "Yesterday, we ___ the dog.",
         "options": [
-          "fed",
           "feeds",
+          "feeding",
+          "fed",
           "feed"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0226",
@@ -15214,6 +15439,7 @@
         "options": [
           "fix",
           "fixed",
+          "fixing",
           "fixes"
         ],
         "correct": 1
@@ -15224,11 +15450,12 @@
         "topic": "Past Simple",
         "question": "Last night, he ___ a blanket.",
         "options": [
-          "fold",
+          "folded",
           "folds",
-          "folded"
+          "fold",
+          "folding"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0228",
@@ -15236,11 +15463,12 @@
         "topic": "Past Simple",
         "question": "Last week, she ___ English.",
         "options": [
+          "learns",
+          "learning",
           "learn",
-          "learnt",
-          "learns"
+          "learnt"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0229",
@@ -15248,11 +15476,12 @@
         "topic": "Past Simple",
         "question": "Two days ago, they ___ a cake.",
         "options": [
+          "making",
           "made",
-          "make",
-          "makes"
+          "makes",
+          "make"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0230",
@@ -15260,11 +15489,12 @@
         "topic": "Past Simple",
         "question": "Last Monday, we ___ the ingredients.",
         "options": [
-          "mixed",
+          "mix",
+          "mixing",
           "mixes",
-          "mix"
+          "mixed"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0231",
@@ -15274,6 +15504,7 @@
         "options": [
           "moved",
           "move",
+          "moving",
           "moves"
         ],
         "correct": 0
@@ -15285,8 +15516,9 @@
         "question": "Last Friday, he ___ the door.",
         "options": [
           "opened",
-          "open",
-          "opens"
+          "opens",
+          "opening",
+          "open"
         ],
         "correct": 0
       },
@@ -15297,8 +15529,9 @@
         "question": "Yesterday, she ___ a bag.",
         "options": [
           "packed",
-          "pack",
-          "packs"
+          "packs",
+          "packing",
+          "pack"
         ],
         "correct": 0
       },
@@ -15308,11 +15541,12 @@
         "topic": "Past Simple",
         "question": "Last Sunday, they ___ a picture.",
         "options": [
-          "painted",
           "paint",
-          "paints"
+          "painted",
+          "paints",
+          "painting"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0235",
@@ -15320,11 +15554,12 @@
         "topic": "Past Simple",
         "question": "Last night, we ___ a flower.",
         "options": [
+          "picks",
           "pick",
           "picked",
-          "picks"
+          "picking"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0236",
@@ -15332,11 +15567,12 @@
         "topic": "Past Simple",
         "question": "Last week, I ___ a flower.",
         "options": [
-          "plants",
+          "planting",
+          "plant",
           "planted",
-          "plant"
+          "plants"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0237",
@@ -15344,9 +15580,10 @@
         "topic": "Past Simple",
         "question": "Two days ago, he ___ the piano.",
         "options": [
-          "play",
           "plays",
-          "played"
+          "play",
+          "played",
+          "playing"
         ],
         "correct": 2
       },
@@ -15356,11 +15593,12 @@
         "topic": "Past Simple",
         "question": "Last Monday, she ___ the table.",
         "options": [
+          "polishing",
           "polished",
           "polishes",
           "polish"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0239",
@@ -15368,11 +15606,12 @@
         "topic": "Past Simple",
         "question": "Yesterday morning, they ___ the piano.",
         "options": [
-          "practise",
           "practised",
+          "practising",
+          "practise",
           "practises"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0240",
@@ -15380,11 +15619,12 @@
         "topic": "Past Simple",
         "question": "Last Friday, we ___ a presentation.",
         "options": [
-          "prepared",
           "prepares",
+          "prepared",
+          "preparing",
           "prepare"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0241",
@@ -15392,11 +15632,12 @@
         "topic": "Past Simple",
         "question": "Yesterday, I ___ a magazine.",
         "options": [
+          "reading",
           "reads",
-          "read",
-          "reading"
+          "to read",
+          "read"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0242",
@@ -15404,11 +15645,12 @@
         "topic": "Past Simple",
         "question": "Last Sunday, he ___ a broken bicycle.",
         "options": [
-          "repair",
+          "repairing",
+          "repaired",
           "repairs",
-          "repaired"
+          "repair"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0243",
@@ -15416,11 +15658,12 @@
         "topic": "Past Simple",
         "question": "Last night, she ___ a bicycle.",
         "options": [
+          "riding",
           "rode",
-          "ride",
-          "rides"
+          "rides",
+          "ride"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0244",
@@ -15428,11 +15671,12 @@
         "topic": "Past Simple",
         "question": "Last week, they ___ the papers.",
         "options": [
+          "sort",
           "sorts",
           "sorted",
-          "sort"
+          "sorting"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0245",
@@ -15440,9 +15684,10 @@
         "topic": "Past Simple",
         "question": "Two days ago, we ___ English.",
         "options": [
+          "studying",
           "study",
-          "studies",
-          "studied"
+          "studied",
+          "studies"
         ],
         "correct": 2
       },
@@ -15452,11 +15697,12 @@
         "topic": "Past Simple",
         "question": "Last Monday, I ___ the floor.",
         "options": [
+          "sweeps",
+          "sweeping",
           "sweep",
-          "swept",
-          "sweeps"
+          "swept"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0247",
@@ -15466,7 +15712,8 @@
         "options": [
           "take",
           "took",
-          "takes"
+          "takes",
+          "taking"
         ],
         "correct": 1
       },
@@ -15476,9 +15723,10 @@
         "topic": "Past Simple",
         "question": "Last Friday, she ___ a museum.",
         "options": [
-          "visit",
+          "visiting",
           "visits",
-          "visited"
+          "visited",
+          "visit"
         ],
         "correct": 2
       },
@@ -15488,11 +15736,12 @@
         "topic": "Past Simple",
         "question": "Yesterday, they ___ the car.",
         "options": [
-          "washed",
+          "wash",
           "washes",
-          "wash"
+          "washed",
+          "washing"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0250",
@@ -15500,11 +15749,12 @@
         "topic": "Past Simple",
         "question": "Last Sunday, we ___ a documentary.",
         "options": [
-          "watch",
+          "watched",
           "watches",
-          "watched"
+          "watching",
+          "watch"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0251",
@@ -15512,11 +15762,12 @@
         "topic": "Future",
         "question": "Tomorrow, I ___ the plants.",
         "options": [
+          "watering",
           "waters",
           "watered",
           "will water"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0252",
@@ -15524,11 +15775,12 @@
         "topic": "Future",
         "question": "Next Sunday, he ___ a letter.",
         "options": [
-          "will write",
           "writes",
+          "writing",
+          "will write",
           "wrote"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0253",
@@ -15536,11 +15788,12 @@
         "topic": "Future",
         "question": "Next week, she ___ a question.",
         "options": [
-          "answers",
+          "answering",
           "answered",
+          "answers",
           "will answer"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0254",
@@ -15548,11 +15801,12 @@
         "topic": "Future",
         "question": "Tomorrow morning, they ___ bread.",
         "options": [
-          "baked",
           "bakes",
+          "baked",
+          "baking",
           "will bake"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0255",
@@ -15562,7 +15816,8 @@
         "options": [
           "will brush",
           "brushes",
-          "brushed"
+          "brushed",
+          "brushing"
         ],
         "correct": 0
       },
@@ -15573,8 +15828,9 @@
         "question": "Tonight, I ___ a model.",
         "options": [
           "will build",
-          "builds",
-          "built"
+          "building",
+          "built",
+          "builds"
         ],
         "correct": 0
       },
@@ -15584,11 +15840,12 @@
         "topic": "Future",
         "question": "Next month, he ___ a bag.",
         "options": [
+          "carried",
           "carries",
-          "will carry",
-          "carried"
+          "carrying",
+          "will carry"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0258",
@@ -15597,8 +15854,9 @@
         "question": "This evening, she ___ the answers.",
         "options": [
           "will check",
-          "checked",
-          "checks"
+          "checks",
+          "checking",
+          "checked"
         ],
         "correct": 0
       },
@@ -15609,10 +15867,11 @@
         "question": "Tomorrow, they ___ the kitchen.",
         "options": [
           "cleans",
-          "will clean",
-          "cleaned"
+          "cleaned",
+          "cleaning",
+          "will clean"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0260",
@@ -15620,8 +15879,9 @@
         "topic": "Future",
         "question": "Next Sunday, we ___ a hill.",
         "options": [
-          "climbed",
+          "climbing",
           "will climb",
+          "climbed",
           "climbs"
         ],
         "correct": 1
@@ -15632,11 +15892,12 @@
         "topic": "Future",
         "question": "Next week, I ___ the door.",
         "options": [
+          "closed",
+          "closing",
           "closes",
-          "will close",
-          "closed"
+          "will close"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0262",
@@ -15644,11 +15905,12 @@
         "topic": "Future",
         "question": "Tomorrow morning, he ___ dinner.",
         "options": [
-          "cooked",
           "will cook",
-          "cooks"
+          "cooks",
+          "cooking",
+          "cooked"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0263",
@@ -15657,10 +15919,11 @@
         "question": "Next Monday, she ___ the paper.",
         "options": [
           "cut",
+          "will cut",
           "cuts",
-          "will cut"
+          "cutting"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0264",
@@ -15668,11 +15931,12 @@
         "topic": "Future",
         "question": "Tonight, they ___ the room.",
         "options": [
+          "decorated",
+          "decorating",
           "will decorate",
-          "decorates",
-          "decorated"
+          "decorates"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0265",
@@ -15680,11 +15944,12 @@
         "topic": "Future",
         "question": "Next month, we ___ a poster.",
         "options": [
-          "will design",
+          "designs",
           "designed",
-          "designs"
+          "designing",
+          "will design"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0266",
@@ -15693,8 +15958,9 @@
         "question": "This evening, I ___ a map.",
         "options": [
           "draws",
-          "drew",
-          "will draw"
+          "drawing",
+          "will draw",
+          "drew"
         ],
         "correct": 2
       },
@@ -15704,11 +15970,12 @@
         "topic": "Future",
         "question": "Tomorrow, he ___ the cat.",
         "options": [
-          "will feed",
+          "feeds",
           "fed",
-          "feeds"
+          "will feed",
+          "feeding"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0268",
@@ -15716,11 +15983,12 @@
         "topic": "Future",
         "question": "Next Sunday, she ___ the computer.",
         "options": [
-          "fixed",
           "will fix",
+          "fixed",
+          "fixing",
           "fixes"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0269",
@@ -15728,11 +15996,12 @@
         "topic": "Future",
         "question": "Next week, they ___ a blanket.",
         "options": [
-          "will fold",
+          "folding",
           "folded",
+          "will fold",
           "folds"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0270",
@@ -15740,11 +16009,12 @@
         "topic": "Future",
         "question": "Tomorrow morning, we ___ a new song.",
         "options": [
+          "learns",
+          "learning",
           "will learn",
-          "learnt",
-          "learns"
+          "learnt"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0271",
@@ -15752,9 +16022,10 @@
         "topic": "Future",
         "question": "Next Monday, I ___ a cake.",
         "options": [
-          "made",
           "makes",
-          "will make"
+          "made",
+          "will make",
+          "making"
         ],
         "correct": 2
       },
@@ -15764,11 +16035,12 @@
         "topic": "Future",
         "question": "Tonight, he ___ the ingredients.",
         "options": [
+          "mixed",
           "will mix",
           "mixes",
-          "mixed"
+          "mixing"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0273",
@@ -15776,11 +16048,12 @@
         "topic": "Future",
         "question": "Next month, she ___ a chair.",
         "options": [
-          "will move",
           "moves",
-          "moved"
+          "moved",
+          "moving",
+          "will move"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0274",
@@ -15788,11 +16061,12 @@
         "topic": "Future",
         "question": "This evening, they ___ the window.",
         "options": [
-          "opens",
+          "opening",
+          "opened",
           "will open",
-          "opened"
+          "opens"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0275",
@@ -15801,8 +16075,9 @@
         "question": "Tomorrow, we ___ a suitcase.",
         "options": [
           "will pack",
-          "packs",
-          "packed"
+          "packing",
+          "packed",
+          "packs"
         ],
         "correct": 0
       },
@@ -15813,8 +16088,9 @@
         "question": "Next Sunday, I ___ a wall.",
         "options": [
           "will paint",
-          "painted",
-          "paints"
+          "paints",
+          "painting",
+          "painted"
         ],
         "correct": 0
       },
@@ -15824,9 +16100,10 @@
         "topic": "Future",
         "question": "Next week, he ___ an apple.",
         "options": [
-          "picks",
+          "picking",
           "will pick",
-          "picked"
+          "picked",
+          "picks"
         ],
         "correct": 1
       },
@@ -15836,11 +16113,12 @@
         "topic": "Future",
         "question": "Tomorrow morning, she ___ a tree.",
         "options": [
-          "will plant",
           "plants",
-          "planted"
+          "planted",
+          "will plant",
+          "planting"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0279",
@@ -15849,10 +16127,11 @@
         "question": "Next Monday, they ___ chess.",
         "options": [
           "played",
-          "plays",
-          "will play"
+          "will play",
+          "playing",
+          "plays"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0280",
@@ -15860,11 +16139,12 @@
         "topic": "Future",
         "question": "Tonight, we ___ the table.",
         "options": [
+          "polishes",
           "polished",
           "will polish",
-          "polishes"
+          "polishing"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0281",
@@ -15872,11 +16152,12 @@
         "topic": "Future",
         "question": "Next month, I ___ a dance.",
         "options": [
-          "practises",
           "will practise",
-          "practised"
+          "practised",
+          "practising",
+          "practises"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0282",
@@ -15884,9 +16165,10 @@
         "topic": "Future",
         "question": "This evening, he ___ a meal.",
         "options": [
-          "prepares",
+          "preparing",
           "prepared",
-          "will prepare"
+          "will prepare",
+          "prepares"
         ],
         "correct": 2
       },
@@ -15896,11 +16178,12 @@
         "topic": "Future",
         "question": "Tomorrow, she ___ a book.",
         "options": [
+          "reading",
           "will read",
           "read",
           "reads"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0284",
@@ -15908,9 +16191,10 @@
         "topic": "Future",
         "question": "Next Sunday, they ___ a broken bicycle.",
         "options": [
-          "repairs",
           "repaired",
-          "will repair"
+          "repairing",
+          "will repair",
+          "repairs"
         ],
         "correct": 2
       },
@@ -15920,11 +16204,12 @@
         "topic": "Future",
         "question": "Next week, we ___ a bicycle.",
         "options": [
-          "will ride",
           "rode",
-          "rides"
+          "riding",
+          "rides",
+          "will ride"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0286",
@@ -15932,11 +16217,12 @@
         "topic": "Future",
         "question": "Tomorrow morning, I ___ the papers.",
         "options": [
-          "sorted",
           "sorts",
+          "sorting",
+          "sorted",
           "will sort"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0287",
@@ -15944,11 +16230,12 @@
         "topic": "Future",
         "question": "Next Monday, he ___ English.",
         "options": [
-          "studied",
           "studies",
+          "studied",
+          "studying",
           "will study"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0288",
@@ -15956,11 +16243,12 @@
         "topic": "Future",
         "question": "Tonight, she ___ the floor.",
         "options": [
+          "sweeping",
           "swept",
           "will sweep",
           "sweeps"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0289",
@@ -15970,7 +16258,8 @@
         "options": [
           "takes",
           "took",
-          "will take"
+          "will take",
+          "taking"
         ],
         "correct": 2
       },
@@ -15980,9 +16269,10 @@
         "topic": "Future",
         "question": "This evening, we ___ a museum.",
         "options": [
-          "visits",
+          "visited",
           "will visit",
-          "visited"
+          "visiting",
+          "visits"
         ],
         "correct": 1
       },
@@ -15992,11 +16282,12 @@
         "topic": "Future",
         "question": "Tomorrow, I ___ the car.",
         "options": [
-          "washed",
+          "will wash",
           "washes",
-          "will wash"
+          "washed",
+          "washing"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0292",
@@ -16004,11 +16295,12 @@
         "topic": "Future",
         "question": "Next Sunday, he ___ a film.",
         "options": [
-          "will watch",
           "watches",
-          "watched"
+          "watched",
+          "watching",
+          "will watch"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0293",
@@ -16016,11 +16308,12 @@
         "topic": "Future",
         "question": "Next week, she ___ the plants.",
         "options": [
-          "will water",
+          "watered",
           "waters",
-          "watered"
+          "will water",
+          "watering"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0294",
@@ -16028,11 +16321,12 @@
         "topic": "Future",
         "question": "Tomorrow morning, they ___ a story.",
         "options": [
+          "writing",
           "will write",
-          "writes",
-          "wrote"
+          "wrote",
+          "writes"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0295",
@@ -16040,11 +16334,12 @@
         "topic": "Future",
         "question": "Next Monday, we ___ a question.",
         "options": [
+          "answers",
+          "answering",
           "will answer",
-          "answered",
-          "answers"
+          "answered"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0296",
@@ -16052,11 +16347,12 @@
         "topic": "Future",
         "question": "Tonight, I ___ a cake.",
         "options": [
-          "bakes",
           "baked",
-          "will bake"
+          "will bake",
+          "bakes",
+          "baking"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0297",
@@ -16064,11 +16360,12 @@
         "topic": "Future",
         "question": "Next month, he ___ the dog.",
         "options": [
+          "will brush",
           "brushes",
           "brushed",
-          "will brush"
+          "brushing"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0298",
@@ -16076,11 +16373,12 @@
         "topic": "Future",
         "question": "This evening, she ___ a model.",
         "options": [
-          "builds",
+          "built",
+          "building",
           "will build",
-          "built"
+          "builds"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0299",
@@ -16088,9 +16386,10 @@
         "topic": "Future",
         "question": "Tomorrow, they ___ a box.",
         "options": [
-          "carried",
+          "carries",
           "will carry",
-          "carries"
+          "carrying",
+          "carried"
         ],
         "correct": 1
       },
@@ -16101,10 +16400,11 @@
         "question": "Next Sunday, we ___ the answers.",
         "options": [
           "checked",
+          "checking",
           "will check",
           "checks"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0301",
@@ -16112,11 +16412,12 @@
         "topic": "Present Simple negative",
         "question": "I do not ___ the room during lunch.",
         "options": [
-          "cleaning",
           "cleans",
-          "clean"
+          "clean",
+          "cleaned",
+          "cleaning"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0302",
@@ -16126,6 +16427,7 @@
         "options": [
           "climbing",
           "climb",
+          "climbed",
           "climbs"
         ],
         "correct": 1
@@ -16136,11 +16438,12 @@
         "topic": "Present Simple negative",
         "question": "She does not ___ the window on Sundays.",
         "options": [
-          "closing",
+          "closes",
+          "closed",
           "close",
-          "closes"
+          "closing"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0304",
@@ -16149,10 +16452,11 @@
         "question": "They do not ___ a meal after school.",
         "options": [
           "cooks",
+          "cooking",
           "cook",
-          "cooking"
+          "cooked"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0305",
@@ -16160,11 +16464,12 @@
         "topic": "Present Simple negative",
         "question": "We do not ___ the paper before dinner.",
         "options": [
-          "cutting",
           "cut",
-          "cuts"
+          "cuts",
+          "to cut",
+          "cutting"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0306",
@@ -16173,10 +16478,11 @@
         "question": "I do not ___ the room in the morning.",
         "options": [
           "decorates",
-          "decorating",
-          "decorate"
+          "decorate",
+          "decorated",
+          "decorating"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0307",
@@ -16184,11 +16490,12 @@
         "topic": "Present Simple negative",
         "question": "He does not ___ a poster at weekends.",
         "options": [
-          "designs",
           "design",
-          "designing"
+          "designs",
+          "designing",
+          "designed"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0308",
@@ -16196,9 +16503,10 @@
         "topic": "Present Simple negative",
         "question": "She does not ___ a picture during the lesson.",
         "options": [
-          "drawing",
+          "draws",
           "draw",
-          "draws"
+          "drawing",
+          "drew"
         ],
         "correct": 1
       },
@@ -16208,11 +16516,12 @@
         "topic": "Present Simple negative",
         "question": "They do not ___ the dog during lunch.",
         "options": [
-          "feeds",
           "feed",
-          "feeding"
+          "fed",
+          "feeding",
+          "feeds"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0310",
@@ -16220,11 +16529,12 @@
         "topic": "Present Simple negative",
         "question": "We do not ___ the computer at night.",
         "options": [
-          "fixes",
+          "fixed",
+          "fix",
           "fixing",
-          "fix"
+          "fixes"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0311",
@@ -16232,11 +16542,12 @@
         "topic": "Present Simple negative",
         "question": "I do not ___ a blanket on Sundays.",
         "options": [
-          "folding",
+          "fold",
           "folds",
-          "fold"
+          "folding",
+          "folded"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0312",
@@ -16245,10 +16556,11 @@
         "question": "He does not ___ English after school.",
         "options": [
           "learns",
+          "learnt",
           "learning",
           "learn"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0313",
@@ -16256,11 +16568,12 @@
         "topic": "Present Simple negative",
         "question": "She does not ___ a cake before dinner.",
         "options": [
-          "making",
+          "make",
+          "made",
           "makes",
-          "make"
+          "making"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0314",
@@ -16269,8 +16582,9 @@
         "question": "They do not ___ the ingredients in the morning.",
         "options": [
           "mixes",
-          "mixing",
-          "mix"
+          "mixed",
+          "mix",
+          "mixing"
         ],
         "correct": 2
       },
@@ -16280,11 +16594,12 @@
         "topic": "Present Simple negative",
         "question": "We do not ___ a chair at weekends.",
         "options": [
-          "moving",
+          "moves",
+          "moved",
           "move",
-          "moves"
+          "moving"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0316",
@@ -16292,11 +16607,12 @@
         "topic": "Present Simple negative",
         "question": "I do not ___ the door during the lesson.",
         "options": [
-          "open",
           "opening",
+          "open",
+          "opened",
           "opens"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0317",
@@ -16304,11 +16620,12 @@
         "topic": "Present Simple negative",
         "question": "He does not ___ a bag during lunch.",
         "options": [
+          "packing",
           "packs",
-          "pack",
-          "packing"
+          "packed",
+          "pack"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0318",
@@ -16316,11 +16633,12 @@
         "topic": "Present Simple negative",
         "question": "She does not ___ a picture at night.",
         "options": [
+          "painted",
+          "paint",
           "paints",
-          "painting",
-          "paint"
+          "painting"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0319",
@@ -16328,11 +16646,12 @@
         "topic": "Present Simple negative",
         "question": "They do not ___ a flower on Sundays.",
         "options": [
+          "pick",
+          "picked",
           "picking",
-          "picks",
-          "pick"
+          "picks"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0320",
@@ -16340,9 +16659,10 @@
         "topic": "Present Simple negative",
         "question": "We do not ___ a flower after school.",
         "options": [
-          "planting",
           "plants",
-          "plant"
+          "planted",
+          "plant",
+          "planting"
         ],
         "correct": 2
       },
@@ -16352,11 +16672,12 @@
         "topic": "Present Simple negative",
         "question": "I do not ___ the piano before dinner.",
         "options": [
-          "playing",
           "play",
-          "plays"
+          "plays",
+          "playing",
+          "played"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0322",
@@ -16364,11 +16685,12 @@
         "topic": "Present Simple negative",
         "question": "He does not ___ the table in the morning.",
         "options": [
+          "polished",
+          "polishes",
           "polish",
-          "polishing",
-          "polishes"
+          "polishing"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0323",
@@ -16376,11 +16698,12 @@
         "topic": "Present Simple negative",
         "question": "She does not ___ the piano at weekends.",
         "options": [
+          "practised",
           "practising",
           "practises",
           "practise"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0324",
@@ -16388,11 +16711,12 @@
         "topic": "Present Simple negative",
         "question": "They do not ___ a presentation during the lesson.",
         "options": [
+          "prepares",
+          "prepared",
           "prepare",
-          "preparing",
-          "prepares"
+          "preparing"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0325",
@@ -16400,11 +16724,12 @@
         "topic": "Present Simple negative",
         "question": "We do not ___ a magazine during lunch.",
         "options": [
+          "read",
           "reading",
-          "reads",
-          "read"
+          "to read",
+          "reads"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0326",
@@ -16412,11 +16737,12 @@
         "topic": "Present Simple negative",
         "question": "I do not ___ a broken bicycle at night.",
         "options": [
-          "repairs",
           "repairing",
-          "repair"
+          "repair",
+          "repaired",
+          "repairs"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0327",
@@ -16424,11 +16750,12 @@
         "topic": "Present Simple negative",
         "question": "He does not ___ a bicycle on Sundays.",
         "options": [
+          "rode",
           "rides",
-          "ride",
-          "riding"
+          "riding",
+          "ride"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0328",
@@ -16436,11 +16763,12 @@
         "topic": "Present Simple negative",
         "question": "She does not ___ the papers after school.",
         "options": [
-          "sorting",
+          "sort",
           "sorts",
-          "sort"
+          "sorted",
+          "sorting"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0329",
@@ -16448,11 +16776,12 @@
         "topic": "Present Simple negative",
         "question": "They do not ___ English before dinner.",
         "options": [
+          "studies",
           "study",
-          "studying",
-          "studies"
+          "studied",
+          "studying"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0330",
@@ -16460,11 +16789,12 @@
         "topic": "Present Simple negative",
         "question": "We do not ___ the floor in the morning.",
         "options": [
-          "sweep",
           "sweeping",
-          "sweeps"
+          "sweeps",
+          "swept",
+          "sweep"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0331",
@@ -16472,11 +16802,12 @@
         "topic": "Present Simple negative",
         "question": "I do not ___ a photograph at weekends.",
         "options": [
+          "took",
           "take",
-          "taking",
-          "takes"
+          "takes",
+          "taking"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0332",
@@ -16484,9 +16815,10 @@
         "topic": "Present Simple negative",
         "question": "He does not ___ a museum during the lesson.",
         "options": [
-          "visits",
+          "visited",
           "visit",
-          "visiting"
+          "visiting",
+          "visits"
         ],
         "correct": 1
       },
@@ -16496,11 +16828,12 @@
         "topic": "Present Simple negative",
         "question": "She does not ___ the car during lunch.",
         "options": [
-          "wash",
           "washes",
+          "washed",
+          "wash",
           "washing"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0334",
@@ -16508,11 +16841,12 @@
         "topic": "Present Simple negative",
         "question": "They do not ___ a documentary at night.",
         "options": [
+          "watching",
           "watches",
           "watch",
-          "watching"
+          "watched"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0335",
@@ -16520,11 +16854,12 @@
         "topic": "Present Simple negative",
         "question": "We do not ___ the plants on Sundays.",
         "options": [
+          "watered",
+          "water",
           "watering",
-          "waters",
-          "water"
+          "waters"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0336",
@@ -16532,11 +16867,12 @@
         "topic": "Present Simple negative",
         "question": "I do not ___ a letter after school.",
         "options": [
+          "wrote",
           "writes",
-          "write",
-          "writing"
+          "writing",
+          "write"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0337",
@@ -16545,10 +16881,11 @@
         "question": "He does not ___ a question before dinner.",
         "options": [
           "answering",
+          "answered",
           "answer",
           "answers"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0338",
@@ -16557,8 +16894,9 @@
         "question": "She does not ___ bread in the morning.",
         "options": [
           "bake",
-          "baking",
-          "bakes"
+          "baked",
+          "bakes",
+          "baking"
         ],
         "correct": 0
       },
@@ -16568,11 +16906,12 @@
         "topic": "Present Simple negative",
         "question": "They do not ___ the dog at weekends.",
         "options": [
+          "brushed",
           "brushing",
           "brush",
           "brushes"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0340",
@@ -16580,11 +16919,12 @@
         "topic": "Present Simple negative",
         "question": "We do not ___ a model during the lesson.",
         "options": [
+          "built",
           "build",
-          "building",
-          "builds"
+          "builds",
+          "building"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0341",
@@ -16592,9 +16932,10 @@
         "topic": "Present Simple negative",
         "question": "I do not ___ a bag during lunch.",
         "options": [
-          "carries",
+          "carried",
           "carry",
-          "carrying"
+          "carrying",
+          "carries"
         ],
         "correct": 1
       },
@@ -16606,7 +16947,8 @@
         "options": [
           "checking",
           "check",
-          "checks"
+          "checks",
+          "checked"
         ],
         "correct": 1
       },
@@ -16616,11 +16958,12 @@
         "topic": "Present Simple negative",
         "question": "She does not ___ the kitchen on Sundays.",
         "options": [
-          "clean",
           "cleans",
-          "cleaning"
+          "clean",
+          "cleaning",
+          "cleaned"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0344",
@@ -16628,11 +16971,12 @@
         "topic": "Present Simple negative",
         "question": "They do not ___ a hill after school.",
         "options": [
-          "climb",
           "climbs",
+          "climb",
+          "climbed",
           "climbing"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0345",
@@ -16640,11 +16984,12 @@
         "topic": "Present Simple negative",
         "question": "We do not ___ the door before dinner.",
         "options": [
+          "closes",
+          "closed",
           "close",
-          "closing",
-          "closes"
+          "closing"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0346",
@@ -16652,11 +16997,12 @@
         "topic": "Present Simple negative",
         "question": "I do not ___ dinner in the morning.",
         "options": [
-          "cook",
           "cooks",
-          "cooking"
+          "cooking",
+          "cooked",
+          "cook"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0347",
@@ -16664,11 +17010,12 @@
         "topic": "Present Simple negative",
         "question": "He does not ___ the paper at weekends.",
         "options": [
+          "to cut",
           "cut",
-          "cutting",
-          "cuts"
+          "cuts",
+          "cutting"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0348",
@@ -16676,11 +17023,12 @@
         "topic": "Present Simple negative",
         "question": "She does not ___ the room during the lesson.",
         "options": [
-          "decorating",
+          "decorated",
+          "decorates",
           "decorate",
-          "decorates"
+          "decorating"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0349",
@@ -16688,11 +17036,12 @@
         "topic": "Present Simple negative",
         "question": "They do not ___ a poster during lunch.",
         "options": [
-          "designing",
           "design",
-          "designs"
+          "designs",
+          "designed",
+          "designing"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0350",
@@ -16700,11 +17049,12 @@
         "topic": "Present Simple negative",
         "question": "We do not ___ a flower at night.",
         "options": [
-          "draws",
           "draw",
-          "drawing"
+          "drawing",
+          "draws",
+          "drew"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0351",
@@ -16712,9 +17062,10 @@
         "topic": "Present Simple question",
         "question": "Do I ___ the cat after school?",
         "options": [
-          "feeds",
           "feeding",
-          "feed"
+          "feeds",
+          "feed",
+          "fed"
         ],
         "correct": 2
       },
@@ -16724,11 +17075,12 @@
         "topic": "Present Simple question",
         "question": "Does he ___ the computer every Sunday?",
         "options": [
+          "fixed",
           "fix",
-          "fixes",
-          "fixing"
+          "fixing",
+          "fixes"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0353",
@@ -16736,11 +17088,12 @@
         "topic": "Present Simple question",
         "question": "Does she ___ a blanket every morning?",
         "options": [
-          "fold",
+          "folding",
           "folds",
-          "folding"
+          "fold",
+          "folded"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0354",
@@ -16750,7 +17103,8 @@
         "options": [
           "learning",
           "learn",
-          "learns"
+          "learns",
+          "learnt"
         ],
         "correct": 1
       },
@@ -16760,11 +17114,12 @@
         "topic": "Present Simple question",
         "question": "Do we ___ a cake after dinner?",
         "options": [
-          "make",
+          "made",
           "making",
-          "makes"
+          "makes",
+          "make"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0356",
@@ -16772,11 +17127,12 @@
         "topic": "Present Simple question",
         "question": "Do I ___ the ingredients every evening?",
         "options": [
+          "mixing",
           "mix",
-          "mixes",
-          "mixing"
+          "mixed",
+          "mixes"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0357",
@@ -16784,11 +17140,12 @@
         "topic": "Present Simple question",
         "question": "Does he ___ a chair before breakfast?",
         "options": [
-          "move",
           "moves",
+          "move",
+          "moved",
           "moving"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0358",
@@ -16796,11 +17153,12 @@
         "topic": "Present Simple question",
         "question": "Does she ___ the window every day?",
         "options": [
-          "opens",
           "open",
-          "opening"
+          "opening",
+          "opens",
+          "opened"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0359",
@@ -16808,11 +17166,12 @@
         "topic": "Present Simple question",
         "question": "Do they ___ a suitcase after school?",
         "options": [
-          "packing",
+          "packs",
+          "packed",
           "pack",
-          "packs"
+          "packing"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0360",
@@ -16821,10 +17180,11 @@
         "question": "Do we ___ a wall every Sunday?",
         "options": [
           "painting",
+          "painted",
           "paints",
           "paint"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0361",
@@ -16834,9 +17194,10 @@
         "options": [
           "picking",
           "picks",
+          "picked",
           "pick"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0362",
@@ -16844,11 +17205,12 @@
         "topic": "Present Simple question",
         "question": "Does he ___ a tree on Saturdays?",
         "options": [
-          "plants",
           "planting",
-          "plant"
+          "plant",
+          "planted",
+          "plants"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0363",
@@ -16856,11 +17218,12 @@
         "topic": "Present Simple question",
         "question": "Does she ___ chess after dinner?",
         "options": [
-          "play",
           "plays",
+          "played",
+          "play",
           "playing"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0364",
@@ -16868,11 +17231,12 @@
         "topic": "Present Simple question",
         "question": "Do they ___ the table every evening?",
         "options": [
+          "polished",
           "polishing",
-          "polish",
-          "polishes"
+          "polishes",
+          "polish"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0365",
@@ -16880,11 +17244,12 @@
         "topic": "Present Simple question",
         "question": "Do we ___ a dance before breakfast?",
         "options": [
-          "practise",
+          "practised",
+          "practises",
           "practising",
-          "practises"
+          "practise"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0366",
@@ -16893,10 +17258,11 @@
         "question": "Do I ___ a meal every day?",
         "options": [
           "preparing",
-          "prepare",
-          "prepares"
+          "prepares",
+          "prepared",
+          "prepare"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0367",
@@ -16904,9 +17270,10 @@
         "topic": "Present Simple question",
         "question": "Does he ___ a book after school?",
         "options": [
-          "reading",
+          "reads",
           "read",
-          "reads"
+          "reading",
+          "to read"
         ],
         "correct": 1
       },
@@ -16916,9 +17283,10 @@
         "topic": "Present Simple question",
         "question": "Does she ___ a broken bicycle every Sunday?",
         "options": [
-          "repairs",
+          "repaired",
           "repairing",
-          "repair"
+          "repair",
+          "repairs"
         ],
         "correct": 2
       },
@@ -16929,10 +17297,11 @@
         "question": "Do they ___ a bicycle every morning?",
         "options": [
           "rides",
+          "rode",
           "riding",
           "ride"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0370",
@@ -16940,11 +17309,12 @@
         "topic": "Present Simple question",
         "question": "Do we ___ the papers on Saturdays?",
         "options": [
+          "sorts",
           "sort",
-          "sorting",
-          "sorts"
+          "sorted",
+          "sorting"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0371",
@@ -16952,11 +17322,12 @@
         "topic": "Present Simple question",
         "question": "Do I ___ English after dinner?",
         "options": [
-          "studying",
+          "studied",
           "studies",
+          "studying",
           "study"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0372",
@@ -16964,9 +17335,10 @@
         "topic": "Present Simple question",
         "question": "Does he ___ the floor every evening?",
         "options": [
-          "sweeping",
+          "sweeps",
           "sweep",
-          "sweeps"
+          "sweeping",
+          "swept"
         ],
         "correct": 1
       },
@@ -16976,11 +17348,12 @@
         "topic": "Present Simple question",
         "question": "Does she ___ a photograph before breakfast?",
         "options": [
+          "took",
           "take",
-          "taking",
-          "takes"
+          "takes",
+          "taking"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0374",
@@ -16988,9 +17361,10 @@
         "topic": "Present Simple question",
         "question": "Do they ___ a museum every day?",
         "options": [
-          "visiting",
+          "visited",
           "visit",
-          "visits"
+          "visits",
+          "visiting"
         ],
         "correct": 1
       },
@@ -17000,11 +17374,12 @@
         "topic": "Present Simple question",
         "question": "Do we ___ the car after school?",
         "options": [
+          "washed",
           "wash",
-          "washes",
-          "washing"
+          "washing",
+          "washes"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0376",
@@ -17012,11 +17387,12 @@
         "topic": "Present Simple question",
         "question": "Do I ___ a film every Sunday?",
         "options": [
-          "watching",
+          "watch",
+          "watched",
           "watches",
-          "watch"
+          "watching"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0377",
@@ -17024,11 +17400,12 @@
         "topic": "Present Simple question",
         "question": "Does he ___ the plants every morning?",
         "options": [
-          "watering",
           "water",
-          "waters"
+          "watered",
+          "waters",
+          "watering"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0378",
@@ -17037,8 +17414,9 @@
         "question": "Does she ___ a story on Saturdays?",
         "options": [
           "write",
-          "writes",
-          "writing"
+          "wrote",
+          "writing",
+          "writes"
         ],
         "correct": 0
       },
@@ -17048,11 +17426,12 @@
         "topic": "Present Simple question",
         "question": "Do they ___ a question after dinner?",
         "options": [
-          "answer",
+          "answering",
+          "answered",
           "answers",
-          "answering"
+          "answer"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0380",
@@ -17062,9 +17441,10 @@
         "options": [
           "baking",
           "bakes",
+          "baked",
           "bake"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0381",
@@ -17073,10 +17453,11 @@
         "question": "Do I ___ the dog before breakfast?",
         "options": [
           "brushes",
+          "brush",
           "brushing",
-          "brush"
+          "brushed"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0382",
@@ -17084,11 +17465,12 @@
         "topic": "Present Simple question",
         "question": "Does he ___ a model every day?",
         "options": [
+          "built",
           "build",
           "building",
           "builds"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0383",
@@ -17096,11 +17478,12 @@
         "topic": "Present Simple question",
         "question": "Does she ___ a box after school?",
         "options": [
-          "carrying",
           "carry",
-          "carries"
+          "carrying",
+          "carries",
+          "carried"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0384",
@@ -17110,7 +17493,8 @@
         "options": [
           "checking",
           "check",
-          "checks"
+          "checks",
+          "checked"
         ],
         "correct": 1
       },
@@ -17120,11 +17504,12 @@
         "topic": "Present Simple question",
         "question": "Do we ___ the room every morning?",
         "options": [
-          "cleans",
           "cleaning",
-          "clean"
+          "clean",
+          "cleaned",
+          "cleans"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0386",
@@ -17132,11 +17517,12 @@
         "topic": "Present Simple question",
         "question": "Do I ___ a hill on Saturdays?",
         "options": [
+          "climbed",
           "climbing",
           "climb",
           "climbs"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0387",
@@ -17144,11 +17530,12 @@
         "topic": "Present Simple question",
         "question": "Does he ___ the window after dinner?",
         "options": [
-          "closes",
           "close",
+          "closes",
+          "closed",
           "closing"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0388",
@@ -17156,11 +17543,12 @@
         "topic": "Present Simple question",
         "question": "Does she ___ a meal every evening?",
         "options": [
+          "cook",
+          "cooked",
           "cooks",
-          "cooking",
-          "cook"
+          "cooking"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0389",
@@ -17170,6 +17558,7 @@
         "options": [
           "cutting",
           "cut",
+          "to cut",
           "cuts"
         ],
         "correct": 1
@@ -17180,9 +17569,10 @@
         "topic": "Present Simple question",
         "question": "Do we ___ the room every day?",
         "options": [
-          "decorates",
+          "decorating",
           "decorate",
-          "decorating"
+          "decorates",
+          "decorated"
         ],
         "correct": 1
       },
@@ -17193,8 +17583,9 @@
         "question": "Do I ___ a poster after school?",
         "options": [
           "design",
+          "designing",
           "designs",
-          "designing"
+          "designed"
         ],
         "correct": 0
       },
@@ -17204,11 +17595,12 @@
         "topic": "Present Simple question",
         "question": "Does he ___ a map every Sunday?",
         "options": [
-          "drawing",
+          "drew",
           "draws",
+          "drawing",
           "draw"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0393",
@@ -17216,11 +17608,12 @@
         "topic": "Present Simple question",
         "question": "Does she ___ the dog every morning?",
         "options": [
-          "feeding",
+          "fed",
           "feeds",
+          "feeding",
           "feed"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0394",
@@ -17230,7 +17623,8 @@
         "options": [
           "fixes",
           "fix",
-          "fixing"
+          "fixing",
+          "fixed"
         ],
         "correct": 1
       },
@@ -17241,10 +17635,11 @@
         "question": "Do we ___ a blanket after dinner?",
         "options": [
           "folding",
+          "folded",
           "fold",
           "folds"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0396",
@@ -17252,11 +17647,12 @@
         "topic": "Present Simple question",
         "question": "Do I ___ English every evening?",
         "options": [
+          "learn",
           "learns",
-          "learning",
-          "learn"
+          "learnt",
+          "learning"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0397",
@@ -17264,11 +17660,12 @@
         "topic": "Present Simple question",
         "question": "Does he ___ a cake before breakfast?",
         "options": [
-          "makes",
           "make",
+          "made",
+          "makes",
           "making"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0398",
@@ -17277,10 +17674,11 @@
         "question": "Does she ___ the ingredients every day?",
         "options": [
           "mixing",
+          "mixed",
           "mix",
           "mixes"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0399",
@@ -17288,11 +17686,12 @@
         "topic": "Present Simple question",
         "question": "Do they ___ a chair after school?",
         "options": [
-          "moves",
           "move",
-          "moving"
+          "moves",
+          "moving",
+          "moved"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0400",
@@ -17301,10 +17700,11 @@
         "question": "Do we ___ the door every Sunday?",
         "options": [
           "opening",
+          "opened",
           "opens",
           "open"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0401",
@@ -17312,11 +17712,12 @@
         "topic": "Past Simple question",
         "question": "Did I ___ a bag yesterday?",
         "options": [
-          "packing",
+          "packed",
+          "packs",
           "pack",
-          "packed"
+          "packing"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0402",
@@ -17324,11 +17725,12 @@
         "topic": "Past Simple question",
         "question": "Did he ___ a picture last Sunday?",
         "options": [
-          "paint",
           "painting",
-          "painted"
+          "paints",
+          "painted",
+          "paint"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0403",
@@ -17336,11 +17738,12 @@
         "topic": "Past Simple question",
         "question": "Did she ___ a flower last night?",
         "options": [
-          "picked",
+          "picks",
+          "pick",
           "picking",
-          "pick"
+          "picked"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0404",
@@ -17348,9 +17751,10 @@
         "topic": "Past Simple question",
         "question": "Did they ___ a flower last week?",
         "options": [
-          "planting",
+          "plants",
           "plant",
-          "planted"
+          "planted",
+          "planting"
         ],
         "correct": 1
       },
@@ -17360,11 +17764,12 @@
         "topic": "Past Simple question",
         "question": "Did we ___ the piano two days ago?",
         "options": [
+          "playing",
           "play",
           "played",
-          "playing"
+          "plays"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0406",
@@ -17372,11 +17777,12 @@
         "topic": "Past Simple question",
         "question": "Did I ___ the table last Monday?",
         "options": [
-          "polished",
           "polish",
-          "polishing"
+          "polishes",
+          "polishing",
+          "polished"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0407",
@@ -17384,9 +17790,10 @@
         "topic": "Past Simple question",
         "question": "Did he ___ the piano yesterday morning?",
         "options": [
-          "practising",
+          "practises",
           "practised",
-          "practise"
+          "practise",
+          "practising"
         ],
         "correct": 2
       },
@@ -17396,11 +17803,12 @@
         "topic": "Past Simple question",
         "question": "Did she ___ a presentation last Friday?",
         "options": [
+          "preparing",
           "prepare",
-          "prepared",
-          "preparing"
+          "prepares",
+          "prepared"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0409",
@@ -17408,11 +17816,12 @@
         "topic": "Past Simple question",
         "question": "Did they ___ a magazine yesterday?",
         "options": [
-          "read",
           "reads",
+          "to read",
+          "read",
           "reading"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0410",
@@ -17420,11 +17829,12 @@
         "topic": "Past Simple question",
         "question": "Did we ___ a broken bicycle last Sunday?",
         "options": [
+          "repairs",
           "repair",
           "repaired",
           "repairing"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0411",
@@ -17432,11 +17842,12 @@
         "topic": "Past Simple question",
         "question": "Did I ___ a bicycle last night?",
         "options": [
-          "ride",
+          "rides",
           "riding",
-          "rode"
+          "rode",
+          "ride"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0412",
@@ -17444,11 +17855,12 @@
         "topic": "Past Simple question",
         "question": "Did he ___ the papers last week?",
         "options": [
+          "sorts",
+          "sorting",
           "sorted",
-          "sort",
-          "sorting"
+          "sort"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0413",
@@ -17458,9 +17870,10 @@
         "options": [
           "studied",
           "studying",
+          "studies",
           "study"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0414",
@@ -17468,11 +17881,12 @@
         "topic": "Past Simple question",
         "question": "Did they ___ the floor last Monday?",
         "options": [
+          "sweeps",
+          "sweeping",
           "swept",
-          "sweep",
-          "sweeping"
+          "sweep"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0415",
@@ -17481,8 +17895,9 @@
         "question": "Did we ___ a photograph yesterday morning?",
         "options": [
           "take",
-          "taking",
-          "took"
+          "takes",
+          "took",
+          "taking"
         ],
         "correct": 0
       },
@@ -17493,10 +17908,11 @@
         "question": "Did I ___ a museum last Friday?",
         "options": [
           "visited",
+          "visit",
           "visiting",
-          "visit"
+          "visits"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0417",
@@ -17504,11 +17920,12 @@
         "topic": "Past Simple question",
         "question": "Did he ___ the car yesterday?",
         "options": [
+          "washed",
           "wash",
-          "washing",
-          "washed"
+          "washes",
+          "washing"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0418",
@@ -17516,8 +17933,9 @@
         "topic": "Past Simple question",
         "question": "Did she ___ a documentary last Sunday?",
         "options": [
-          "watching",
+          "watches",
           "watch",
+          "watching",
           "watched"
         ],
         "correct": 1
@@ -17528,11 +17946,12 @@
         "topic": "Past Simple question",
         "question": "Did they ___ the plants last night?",
         "options": [
-          "watered",
           "water",
-          "watering"
+          "watered",
+          "watering",
+          "waters"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0420",
@@ -17542,7 +17961,8 @@
         "options": [
           "wrote",
           "write",
-          "writing"
+          "writing",
+          "writes"
         ],
         "correct": 1
       },
@@ -17552,11 +17972,12 @@
         "topic": "Past Simple question",
         "question": "Did I ___ a question two days ago?",
         "options": [
-          "answered",
           "answer",
-          "answering"
+          "answers",
+          "answering",
+          "answered"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0422",
@@ -17564,11 +17985,12 @@
         "topic": "Past Simple question",
         "question": "Did he ___ bread last Monday?",
         "options": [
-          "bake",
           "baking",
-          "baked"
+          "bakes",
+          "baked",
+          "bake"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0423",
@@ -17576,11 +17998,12 @@
         "topic": "Past Simple question",
         "question": "Did she ___ the dog yesterday morning?",
         "options": [
-          "brushing",
           "brush",
-          "brushed"
+          "brushed",
+          "brushes",
+          "brushing"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0424",
@@ -17588,8 +18011,9 @@
         "topic": "Past Simple question",
         "question": "Did they ___ a model last Friday?",
         "options": [
-          "building",
+          "builds",
           "build",
+          "building",
           "built"
         ],
         "correct": 1
@@ -17600,9 +18024,10 @@
         "topic": "Past Simple question",
         "question": "Did we ___ a bag yesterday?",
         "options": [
-          "carried",
+          "carrying",
           "carry",
-          "carrying"
+          "carried",
+          "carries"
         ],
         "correct": 1
       },
@@ -17612,11 +18037,12 @@
         "topic": "Past Simple question",
         "question": "Did I ___ the answers last Sunday?",
         "options": [
-          "checked",
+          "checks",
+          "checking",
           "check",
-          "checking"
+          "checked"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0427",
@@ -17624,11 +18050,12 @@
         "topic": "Past Simple question",
         "question": "Did he ___ the kitchen last night?",
         "options": [
+          "clean",
           "cleaning",
           "cleaned",
-          "clean"
+          "cleans"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0428",
@@ -17636,11 +18063,12 @@
         "topic": "Past Simple question",
         "question": "Did she ___ a hill last week?",
         "options": [
-          "climbed",
           "climbing",
-          "climb"
+          "climb",
+          "climbed",
+          "climbs"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0429",
@@ -17648,11 +18076,12 @@
         "topic": "Past Simple question",
         "question": "Did they ___ the door two days ago?",
         "options": [
-          "close",
           "closing",
+          "closes",
+          "close",
           "closed"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0430",
@@ -17660,11 +18089,12 @@
         "topic": "Past Simple question",
         "question": "Did we ___ dinner last Monday?",
         "options": [
+          "cooks",
           "cooking",
           "cooked",
           "cook"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0431",
@@ -17672,11 +18102,12 @@
         "topic": "Past Simple question",
         "question": "Did I ___ the paper yesterday morning?",
         "options": [
+          "to cut",
+          "cutting",
           "cut",
-          "cuts",
-          "cutting"
+          "cuts"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0432",
@@ -17686,7 +18117,8 @@
         "options": [
           "decorate",
           "decorated",
-          "decorating"
+          "decorating",
+          "decorates"
         ],
         "correct": 0
       },
@@ -17696,11 +18128,12 @@
         "topic": "Past Simple question",
         "question": "Did she ___ a poster yesterday?",
         "options": [
+          "designs",
           "designing",
           "designed",
           "design"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0434",
@@ -17708,11 +18141,12 @@
         "topic": "Past Simple question",
         "question": "Did they ___ a picture last Sunday?",
         "options": [
-          "drew",
+          "draws",
           "drawing",
+          "drew",
           "draw"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0435",
@@ -17720,11 +18154,12 @@
         "topic": "Past Simple question",
         "question": "Did we ___ the cat last night?",
         "options": [
+          "fed",
           "feed",
-          "feeding",
-          "fed"
+          "feeds",
+          "feeding"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0436",
@@ -17732,11 +18167,12 @@
         "topic": "Past Simple question",
         "question": "Did I ___ the computer last week?",
         "options": [
-          "fixing",
           "fixed",
+          "fixes",
+          "fixing",
           "fix"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0437",
@@ -17744,8 +18180,9 @@
         "topic": "Past Simple question",
         "question": "Did he ___ a blanket two days ago?",
         "options": [
-          "folding",
+          "folds",
           "fold",
+          "folding",
           "folded"
         ],
         "correct": 1
@@ -17758,9 +18195,10 @@
         "options": [
           "learnt",
           "learning",
+          "learns",
           "learn"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0439",
@@ -17770,7 +18208,8 @@
         "options": [
           "make",
           "making",
-          "made"
+          "made",
+          "makes"
         ],
         "correct": 0
       },
@@ -17780,11 +18219,12 @@
         "topic": "Past Simple question",
         "question": "Did we ___ the ingredients last Friday?",
         "options": [
+          "mixes",
           "mixing",
           "mixed",
           "mix"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0441",
@@ -17792,11 +18232,12 @@
         "topic": "Past Simple question",
         "question": "Did I ___ a chair yesterday?",
         "options": [
+          "moved",
+          "moves",
           "move",
-          "moving",
-          "moved"
+          "moving"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0442",
@@ -17804,11 +18245,12 @@
         "topic": "Past Simple question",
         "question": "Did he ___ the window last Sunday?",
         "options": [
-          "opening",
           "open",
-          "opened"
+          "opening",
+          "opened",
+          "opens"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0443",
@@ -17816,11 +18258,12 @@
         "topic": "Past Simple question",
         "question": "Did she ___ a suitcase last night?",
         "options": [
+          "packed",
           "pack",
           "packing",
-          "packed"
+          "packs"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0444",
@@ -17828,11 +18271,12 @@
         "topic": "Past Simple question",
         "question": "Did they ___ a wall last week?",
         "options": [
-          "paint",
+          "painted",
           "painting",
-          "painted"
+          "paints",
+          "paint"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0445",
@@ -17840,11 +18284,12 @@
         "topic": "Past Simple question",
         "question": "Did we ___ an apple two days ago?",
         "options": [
-          "picking",
           "picked",
+          "picks",
+          "picking",
           "pick"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0446",
@@ -17852,11 +18297,12 @@
         "topic": "Past Simple question",
         "question": "Did I ___ a tree last Monday?",
         "options": [
-          "planting",
           "planted",
-          "plant"
+          "plant",
+          "plants",
+          "planting"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0447",
@@ -17864,9 +18310,10 @@
         "topic": "Past Simple question",
         "question": "Did he ___ chess yesterday morning?",
         "options": [
-          "playing",
+          "played",
           "play",
-          "played"
+          "plays",
+          "playing"
         ],
         "correct": 1
       },
@@ -17877,6 +18324,7 @@
         "question": "Did she ___ the table last Friday?",
         "options": [
           "polish",
+          "polishes",
           "polished",
           "polishing"
         ],
@@ -17888,11 +18336,12 @@
         "topic": "Past Simple question",
         "question": "Did they ___ a dance yesterday?",
         "options": [
-          "practising",
           "practised",
+          "practises",
+          "practising",
           "practise"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0450",
@@ -17900,11 +18349,12 @@
         "topic": "Past Simple question",
         "question": "Did we ___ a meal last Sunday?",
         "options": [
-          "prepare",
+          "prepared",
           "preparing",
-          "prepared"
+          "prepares",
+          "prepare"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0451",
@@ -17912,11 +18362,12 @@
         "topic": "Modal verbs",
         "question": "I must ___ a book before the lesson.",
         "options": [
-          "read",
           "reads",
-          "reading"
+          "to read",
+          "reading",
+          "read"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0452",
@@ -17925,10 +18376,11 @@
         "question": "He must ___ a broken bicycle after school.",
         "options": [
           "repairing",
-          "repairs",
-          "repair"
+          "repair",
+          "repaired",
+          "repairs"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0453",
@@ -17936,11 +18388,12 @@
         "topic": "Modal verbs",
         "question": "She must ___ a bicycle before dinner.",
         "options": [
-          "ride",
           "rides",
-          "riding"
+          "riding",
+          "rode",
+          "ride"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0454",
@@ -17948,11 +18401,12 @@
         "topic": "Modal verbs",
         "question": "They must ___ the papers every morning.",
         "options": [
-          "sorting",
           "sort",
-          "sorts"
+          "sorts",
+          "sorting",
+          "sorted"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0455",
@@ -17960,8 +18414,9 @@
         "topic": "Modal verbs",
         "question": "We must ___ English before the test.",
         "options": [
-          "studying",
+          "studied",
           "study",
+          "studying",
           "studies"
         ],
         "correct": 1
@@ -17972,11 +18427,12 @@
         "topic": "Modal verbs",
         "question": "I must ___ the floor after class.",
         "options": [
+          "swept",
+          "sweeping",
           "sweeps",
-          "sweep",
-          "sweeping"
+          "sweep"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0457",
@@ -17984,11 +18440,12 @@
         "topic": "Modal verbs",
         "question": "He must ___ a photograph every day.",
         "options": [
-          "takes",
+          "take",
           "taking",
-          "take"
+          "took",
+          "takes"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0458",
@@ -17998,9 +18455,10 @@
         "options": [
           "visiting",
           "visits",
+          "visited",
           "visit"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0459",
@@ -18008,11 +18466,12 @@
         "topic": "Modal verbs",
         "question": "They must ___ the car before the lesson.",
         "options": [
-          "washes",
           "washing",
-          "wash"
+          "wash",
+          "washed",
+          "washes"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0460",
@@ -18020,11 +18479,12 @@
         "topic": "Modal verbs",
         "question": "We must ___ a film after school.",
         "options": [
+          "watch",
+          "watched",
           "watching",
-          "watches",
-          "watch"
+          "watches"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0461",
@@ -18032,11 +18492,12 @@
         "topic": "Modal verbs",
         "question": "I must ___ the plants before dinner.",
         "options": [
-          "watering",
           "water",
-          "waters"
+          "watering",
+          "waters",
+          "watered"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0462",
@@ -18046,6 +18507,7 @@
         "options": [
           "write",
           "writing",
+          "wrote",
           "writes"
         ],
         "correct": 0
@@ -18056,9 +18518,10 @@
         "topic": "Modal verbs",
         "question": "She must ___ a question before the test.",
         "options": [
+          "answered",
           "answering",
-          "answers",
-          "answer"
+          "answer",
+          "answers"
         ],
         "correct": 2
       },
@@ -18070,7 +18533,8 @@
         "options": [
           "baking",
           "bake",
-          "bakes"
+          "bakes",
+          "baked"
         ],
         "correct": 1
       },
@@ -18081,8 +18545,9 @@
         "question": "We must ___ the dog every day.",
         "options": [
           "brush",
+          "brushes",
           "brushing",
-          "brushes"
+          "brushed"
         ],
         "correct": 0
       },
@@ -18092,11 +18557,12 @@
         "topic": "Modal verbs",
         "question": "I must ___ a model before bed.",
         "options": [
+          "building",
           "build",
-          "builds",
-          "building"
+          "built",
+          "builds"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0467",
@@ -18104,9 +18570,10 @@
         "topic": "Modal verbs",
         "question": "He must ___ a box before the lesson.",
         "options": [
+          "carried",
           "carries",
-          "carrying",
-          "carry"
+          "carry",
+          "carrying"
         ],
         "correct": 2
       },
@@ -18116,11 +18583,12 @@
         "topic": "Modal verbs",
         "question": "She must ___ the answers after school.",
         "options": [
+          "checks",
+          "checked",
           "check",
-          "checking",
-          "checks"
+          "checking"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0469",
@@ -18128,11 +18596,12 @@
         "topic": "Modal verbs",
         "question": "They must ___ the room before dinner.",
         "options": [
-          "cleans",
+          "clean",
           "cleaning",
-          "clean"
+          "cleaned",
+          "cleans"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0470",
@@ -18140,11 +18609,12 @@
         "topic": "Modal verbs",
         "question": "We must ___ a hill every morning.",
         "options": [
-          "climb",
           "climbing",
-          "climbs"
+          "climb",
+          "climbs",
+          "climbed"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0471",
@@ -18154,6 +18624,7 @@
         "options": [
           "closes",
           "close",
+          "closed",
           "closing"
         ],
         "correct": 1
@@ -18164,11 +18635,12 @@
         "topic": "Modal verbs",
         "question": "He must ___ a meal after class.",
         "options": [
-          "cooks",
           "cooking",
-          "cook"
+          "cook",
+          "cooked",
+          "cooks"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
         "id": "GA-0473",
@@ -18176,11 +18648,12 @@
         "topic": "Modal verbs",
         "question": "She must ___ the paper every day.",
         "options": [
-          "cut",
           "cutting",
-          "cuts"
+          "cut",
+          "cuts",
+          "to cut"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0474",
@@ -18188,11 +18661,12 @@
         "topic": "Modal verbs",
         "question": "They must ___ the room before bed.",
         "options": [
+          "decorated",
+          "decorating",
           "decorates",
-          "decorate",
-          "decorating"
+          "decorate"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0475",
@@ -18200,11 +18674,12 @@
         "topic": "Modal verbs",
         "question": "We must ___ a poster before the lesson.",
         "options": [
-          "design",
           "designing",
-          "designs"
+          "designed",
+          "designs",
+          "design"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0476",
@@ -18213,8 +18688,9 @@
         "question": "I must ___ a flower after school.",
         "options": [
           "draw",
+          "drawing",
           "draws",
-          "drawing"
+          "drew"
         ],
         "correct": 0
       },
@@ -18224,11 +18700,12 @@
         "topic": "Modal verbs",
         "question": "He must ___ the dog before dinner.",
         "options": [
-          "feeding",
           "feed",
-          "feeds"
+          "feeds",
+          "fed",
+          "feeding"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0478",
@@ -18236,11 +18713,12 @@
         "topic": "Modal verbs",
         "question": "She must ___ the computer every morning.",
         "options": [
+          "fix",
+          "fixed",
           "fixes",
-          "fixing",
-          "fix"
+          "fixing"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0479",
@@ -18248,11 +18726,12 @@
         "topic": "Modal verbs",
         "question": "They must ___ a blanket before the test.",
         "options": [
+          "folded",
           "folding",
           "fold",
           "folds"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0480",
@@ -18260,11 +18739,12 @@
         "topic": "Modal verbs",
         "question": "We must ___ English after class.",
         "options": [
-          "learning",
           "learn",
-          "learns"
+          "learnt",
+          "learns",
+          "learning"
         ],
-        "correct": 1
+        "correct": 0
       },
       {
         "id": "GA-0481",
@@ -18274,9 +18754,10 @@
         "options": [
           "making",
           "makes",
+          "made",
           "make"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0482",
@@ -18286,6 +18767,7 @@
         "options": [
           "mixes",
           "mix",
+          "mixed",
           "mixing"
         ],
         "correct": 1
@@ -18296,11 +18778,12 @@
         "topic": "Modal verbs",
         "question": "She must ___ a chair before the lesson.",
         "options": [
-          "moving",
           "moves",
+          "moved",
+          "moving",
           "move"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0484",
@@ -18308,9 +18791,10 @@
         "topic": "Modal verbs",
         "question": "They must ___ the door after school.",
         "options": [
-          "opens",
+          "opening",
           "open",
-          "opening"
+          "opens",
+          "opened"
         ],
         "correct": 1
       },
@@ -18320,11 +18804,12 @@
         "topic": "Modal verbs",
         "question": "We must ___ a bag before dinner.",
         "options": [
-          "packing",
+          "packs",
+          "packed",
           "pack",
-          "packs"
+          "packing"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0486",
@@ -18333,10 +18818,11 @@
         "question": "I must ___ a picture every morning.",
         "options": [
           "paints",
-          "paint",
-          "painting"
+          "painting",
+          "painted",
+          "paint"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0487",
@@ -18344,8 +18830,9 @@
         "topic": "Modal verbs",
         "question": "He must ___ a flower before the test.",
         "options": [
-          "picking",
+          "picked",
           "pick",
+          "picking",
           "picks"
         ],
         "correct": 1
@@ -18356,11 +18843,12 @@
         "topic": "Modal verbs",
         "question": "She must ___ a flower after class.",
         "options": [
+          "planted",
           "plants",
-          "plant",
-          "planting"
+          "planting",
+          "plant"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0489",
@@ -18368,11 +18856,12 @@
         "topic": "Modal verbs",
         "question": "They must ___ the piano every day.",
         "options": [
-          "play",
           "plays",
-          "playing"
+          "played",
+          "playing",
+          "play"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0490",
@@ -18380,11 +18869,12 @@
         "topic": "Modal verbs",
         "question": "We must ___ the table before bed.",
         "options": [
-          "polish",
           "polishes",
+          "polish",
+          "polished",
           "polishing"
         ],
-        "correct": 0
+        "correct": 1
       },
       {
         "id": "GA-0491",
@@ -18393,10 +18883,11 @@
         "question": "I must ___ the piano before the lesson.",
         "options": [
           "practising",
-          "practise",
-          "practises"
+          "practised",
+          "practises",
+          "practise"
         ],
-        "correct": 1
+        "correct": 3
       },
       {
         "id": "GA-0492",
@@ -18404,11 +18895,12 @@
         "topic": "Modal verbs",
         "question": "He must ___ a presentation after school.",
         "options": [
-          "prepare",
+          "prepares",
+          "prepared",
           "preparing",
-          "prepares"
+          "prepare"
         ],
-        "correct": 0
+        "correct": 3
       },
       {
         "id": "GA-0493",
@@ -18417,10 +18909,11 @@
         "question": "She must ___ a magazine before dinner.",
         "options": [
           "reading",
+          "reads",
           "read",
-          "reads"
+          "to read"
         ],
-        "correct": 1
+        "correct": 2
       },
       {
         "id": "GA-0494",
@@ -18428,9 +18921,10 @@
         "topic": "Modal verbs",
         "question": "They must ___ a broken bicycle every morning.",
         "options": [
+          "repaired",
           "repairing",
-          "repairs",
-          "repair"
+          "repair",
+          "repairs"
         ],
         "correct": 2
       },
@@ -18440,11 +18934,12 @@
         "topic": "Modal verbs",
         "question": "We must ___ a bicycle before the test.",
         "options": [
+          "ride",
+          "rode",
           "rides",
-          "riding",
-          "ride"
+          "riding"
         ],
-        "correct": 2
+        "correct": 0
       },
       {
         "id": "GA-0496",
@@ -18453,8 +18948,9 @@
         "question": "I must ___ the papers after class.",
         "options": [
           "sort",
-          "sorting",
-          "sorts"
+          "sorts",
+          "sorted",
+          "sorting"
         ],
         "correct": 0
       },
@@ -18464,11 +18960,12 @@
         "topic": "Modal verbs",
         "question": "He must ___ English every day.",
         "options": [
+          "studied",
           "studies",
           "studying",
           "study"
         ],
-        "correct": 2
+        "correct": 3
       },
       {
         "id": "GA-0498",
@@ -18476,11 +18973,12 @@
         "topic": "Modal verbs",
         "question": "She must ___ the floor before bed.",
         "options": [
-          "sweep",
+          "sweeps",
           "sweeping",
-          "sweeps"
+          "sweep",
+          "swept"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0499",
@@ -18488,11 +18986,12 @@
         "topic": "Modal verbs",
         "question": "They must ___ a photograph before the lesson.",
         "options": [
+          "taking",
+          "took",
           "take",
-          "takes",
-          "taking"
+          "takes"
         ],
-        "correct": 0
+        "correct": 2
       },
       {
         "id": "GA-0500",
@@ -18500,11 +18999,12 @@
         "topic": "Modal verbs",
         "question": "We must ___ a museum after school.",
         "options": [
-          "visit",
+          "visiting",
           "visits",
-          "visiting"
+          "visited",
+          "visit"
         ],
-        "correct": 0
+        "correct": 3
       }
     ]
   }
