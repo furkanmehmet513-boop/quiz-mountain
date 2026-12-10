@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <title>Şövalye Grammar Arenası — Present Simple & Present Continuous</title>
+  <title>Knight Rush — Quiz Mountain</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body {
@@ -384,7 +384,17 @@
     .upg-card:active { transform: scale(0.97); border-color: #ffe066; }
     .restart-btn { min-height: 44px; }
 
+    #question-loading{position:fixed;inset:0;z-index:40;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#1d2b1b 0%,#0d130e 70%);padding:24px}
+    #question-loading img{width:min(280px,64vw);height:auto;display:block;margin:0 auto 14px;border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.55)}
+    #question-loading p{margin:0;font-size:20px;font-weight:800;letter-spacing:.02em;color:#c5e87a;text-align:center}
+    #question-loading span{display:block;margin-top:8px;font-size:13px;color:#b9c9b4;text-align:center}
+    #qmExit{position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top,0px));z-index:30;display:flex;align-items:center;gap:7px;min-height:44px;padding:0 13px;border:1.5px solid #6ebb30;background:#182117;color:#fff;border-radius:999px;text-decoration:none;font:700 12px system-ui;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+    #qmExit svg{width:16px;height:16px;stroke:#91d65b;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    #qmExit:hover{background:#233620;border-color:#8ad63f}
     @media (max-width: 720px) {
+      #qmExit{width:44px;padding:0;justify-content:center}
+      #qmExit span{display:none}
+      .top-hud{right:64px}
       .journey-bar { display: none; }
       .top-hud { flex-direction: column; align-items: stretch; gap: 6px; }
       .panel { padding: 6px 9px; border-radius: 8px; }
@@ -432,6 +442,14 @@
   </style>
 </head>
 <body>
+  <a id="qmExit" href="../../index.html#page=games" aria-label="Exit game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg><span>Exit</span></a>
+  <div id="question-loading" role="status">
+    <div>
+      <img src="../../assets/knight-rush-logo.png" alt="Knight Rush" decoding="async">
+      <p id="ql-name">Knight Rush</p>
+      <span id="ql-msg">Loading questions…</span>
+    </div>
+  </div>
   <canvas id="game"></canvas>
 
   <!-- ÜST DURUM ÇUBUĞU -->
@@ -506,9 +524,17 @@
     </div>
   </div>
 
+  <script src="../../assets/soru-havuzu.js"></script>
   <script>
     const canvas = document.getElementById("game");
     const ctx = canvas.getContext("2d");
+    const uiTr = (() => { try { return localStorage.getItem("qm-language") === "tr"; } catch (_) { return false; } })();
+    if (uiTr) {
+      document.getElementById("ql-msg").textContent = "Sorular yükleniyor…";
+      const exitEl = document.getElementById("qmExit");
+      exitEl.querySelector("span").textContent = "Çıkış";
+      exitEl.setAttribute("aria-label", "Oyundan çık");
+    }
 
     // ---------------------------------------------------------
     // 1. SORU BANKASI: Present Simple & Present Continuous
@@ -519,129 +545,28 @@
     // ---------------------------------------------------------
     const CAT_LABEL = { sp: "Present Simple", pc: "Present Continuous", mix: "Simple mı, Continuous mu?" };
 
-    const RAW_QUESTIONS = [
-      // ===== PRESENT SIMPLE — seviye 1 =====
-      ["sp",1,"She ___ to school every day.","goes","go","going","is go","3. tekil kişide (she/he/it) Present Simple fiile -s/-es alır: goes. 'Every day' düzenli tekrar bildirir."],
-      ["sp",1,"I ___ milk in the morning.","drink","drinks","am drinking","drinking","I ile fiil yalın kalır. Alışkanlık olduğu için Present Simple."],
-      ["sp",1,"They ___ football on Sundays.","play","plays","is playing","playing","They çoğul olduğu için fiil yalın: play. 'On Sundays' düzenli tekrar bildirir."],
-      ["sp",1,"My father ___ a car.","has","have","is having","haves","My father = he. have fiilinin 3. tekil hali has'tir."],
-      ["sp",1,"We ___ English at school.","study","studies","is studying","studying","We ile fiil yalın kalır: study."],
-      ["sp",1,"He ___ TV in the evening.","watches","watch","watchs","watching","-ch ile biten fiillere -es gelir: watches."],
-      ["sp",1,"Birds ___ in the sky.","fly","flies","is fly","flying","Birds çoğul ve genel bir gerçek: fly."],
-      ["sp",1,"The bus ___ at 8:30 every morning.","leaves","leave","leaving","is leave","The bus = it. 3. tekil olduğu için leaves."],
-      ["sp",1,"___ she like pizza?","Does","Do","Is","Are","3. tekil kişide soru: Does + özne + yalın fiil."],
-      ["sp",1,"I ___ like spinach.","don't","doesn't","am not","not","I ile olumsuz: don't + yalın fiil."],
-      ["sp",1,"He ___ play the piano.","doesn't","don't","isn't","not","He ile olumsuz: doesn't + yalın fiil."],
-      ["sp",1,"___ you live in Konya?","Do","Does","Are","Is","You ile soru: Do + özne + yalın fiil."],
-      ["sp",1,"Ali ___ his teeth twice a day.","brushes","brush","brushing","is brush","-sh ile biten fiillere -es gelir: brushes."],
-      ["sp",1,"My mother ___ dinner every evening.","cooks","cook","cooking","is cook","My mother = she. Her akşam tekrar eden iş: cooks."],
-      ["sp",1,"Dogs ___ meat.","like","likes","is liking","liking","Dogs çoğul: fiil yalın. Ayrıca like bir durum fiilidir, genelde -ing almaz."],
-      // ===== PRESENT SIMPLE — seviye 2 =====
-      ["sp",2,"He never ___ late for school.","is","are","does","do","be fiili Present Simple'da am/is/are'dır. He ile is kullanılır."],
-      ["sp",2,"Water ___ at 100 degrees.","boils","boil","is boiling","boiled","Bilimsel gerçekler Present Simple ile söylenir. Water = it → boils."],
-      ["sp",2,"How often ___ your brother visit you?","does","do","is","are","your brother = he. Soru: does + özne + yalın fiil."],
-      ["sp",2,"My cat ___ milk.","doesn't drink","don't drink","doesn't drinks","isn't drink","doesn't'tan sonra fiil yalın gelir (drink), -s almaz."],
-      ["sp",2,"Tom and Sara ___ in a big house.","live","lives","is live","living","Tom and Sara = they. Fiil yalın: live."],
-      ["sp",2,"___ your teacher speak French?","Does","Do","Is","Are","your teacher = she/he. Soru: Does + özne + yalın fiil."],
-      ["sp",2,"We ___ go to the cinema on weekdays.","don't","doesn't","aren't","not","We ile olumsuz: don't + yalın fiil."],
-      ["sp",2,"My brother ___ his homework after school.","does","do","doing","dos","do fiilinin 3. tekil hali does'tur."],
-      ["sp",2,"What time ___ the film start?","does","do","is","are","the film = it. Soru: What time + does + özne + yalın fiil."],
-      ["sp",2,"Ayşe ___ her grandparents every weekend.","visits","visit","visiting","is visit","Ayşe = she. 3. tekil olduğu için visits."],
-      ["sp",2,"Elephants ___ very big ears.","have","has","are have","having","Elephants çoğul: have. (has sadece he/she/it ile.)"],
-      ["sp",2,"Excuse me, ___ this bus go to the city center?","does","do","is","are","this bus = it. Soru: Does + özne + yalın fiil."],
-      // ===== PRESENT SIMPLE — seviye 3 =====
-      ["sp",3,"She always ___ her keys.","loses","lose","is lose","losing","always ile Present Simple; she için fiile -s: loses."],
-      ["sp",3,"Nobody ___ the answer.","knows","know","are knowing","knowing","Nobody tekil sayılır → knows. Ayrıca know durum fiilidir, -ing almaz."],
-      ["sp",3,"Every student in my class ___ a laptop.","has","have","are having","having","Every + tekil isim tekil sayılır → has."],
-      ["sp",3,"Which sentence is correct?","She often plays tennis.","She plays often tennis.","She often play tennis.","She is often play tennis.","Sıklık zarfı (often) özneden sonra, fiilden önce gelir. 3. tekil fiil -s alır."],
-      ["sp",3,"Which sentence is correct?","My brother doesn't like carrots.","My brother don't like carrots.","My brother doesn't likes carrots.","My brother not like carrots.","He/she/it için olumsuz: doesn't + yalın fiil."],
-      ["sp",3,"Which sentence is correct?","Does she work in a bank?","Do she work in a bank?","Does she works in a bank?","Is she work in a bank?","Does'tan sonra fiil yalın gelir: work."],
-      ["sp",3,"___ does your father do? He is a doctor.","What","Where","How","Who","Meslek sorusu: What does he do?"],
-      ["sp",3,"My parents ___ TV very much.","don't watch","doesn't watch","aren't watch","don't watches","My parents = they. Olumsuz: don't + yalın fiil."],
+    // Soru bankası: assets/sorular.json -> games.knight_rush (500 soru)
+    // Oyun içi kalıp: [kategori, seviye, soru, DOĞRU, yanlış1..3, açıklama]
+    // Kategori: sp = Present Simple, pc = Present Continuous, mix = karışık
+    let RAW_QUESTIONS = [];
 
-      // ===== PRESENT CONTINUOUS — seviye 1 =====
-      ["pc",1,"Look! The baby ___ .","is sleeping","sleeps","sleep","sleeping","'Look!' şu an olan bir durumu gösterir. Present Continuous: am/is/are + fiil-ing."],
-      ["pc",1,"I ___ a book now.","am reading","read","reads","reading","'Now' → Present Continuous. I ile am kullanılır."],
-      ["pc",1,"They ___ football at the moment.","are playing","play","is playing","plays","'At the moment' → Present Continuous. They ile are."],
-      ["pc",1,"She ___ to music right now.","is listening","listens","listen","are listening","'Right now' → Present Continuous. She ile is."],
-      ["pc",1,"We ___ lunch now.","are having","have","has","is having","have lunch (yemek yemek) bir eylemdir, bu yüzden -ing alabilir."],
-      ["pc",1,"He ___ a letter at the moment.","is writing","writes","write","is write","write → writing (sondaki e düşer)."],
-      ["pc",1,"Listen! Someone ___ at the door.","is knocking","knocks","knock","are knocking","'Listen!' şu an duyulan bir eylemi gösterir: is knocking."],
-      ["pc",1,"The children ___ in the garden now.","are running","runs","is running","run","run → running (n çift yazılır). The children çoğul → are."],
-      ["pc",1,"My mom ___ dinner now.","is cooking","cooks","cook","are cooking","'Now' → Present Continuous. My mom = she → is."],
-      ["pc",1,"I ___ my homework right now.","am doing","do","does","is doing","'Right now' → am/is/are + fiil-ing. I ile am."],
-      ["pc",1,"Take an umbrella! It ___ now.","is raining","rains","rain","are raining","'Now' → Present Continuous: is raining."],
-      ["pc",1,"What ___ you doing?","are","do","is","does","Present Continuous sorusu: What + am/is/are + özne + fiil-ing. You ile are."],
-      ["pc",1,"He ___ TV now.","isn't watching","doesn't watching","not watching","aren't watching","Olumsuz: am/is/are + not + fiil-ing. He ile isn't."],
-      ["pc",1,"I ___ to the radio now.","am not listening","don't listening","not listening","isn't listening","I ile olumsuz: am not + fiil-ing."],
-      ["pc",1,"___ she cooking now?","Is","Does","Are","Do","Present Continuous sorusunda am/is/are başa gelir. She ile Is."],
-      ["pc",1,"Tom ___ his bike at the moment.","is riding","rides","riding","ride","ride → riding (sondaki e düşer)."],
-      // ===== PRESENT CONTINUOUS — seviye 2 =====
-      ["pc",2,"Are they ___ for the bus?","waiting","wait","waits","waited","Are + özne + fiil-ing: waiting."],
-      ["pc",2,"'What is he doing?' 'He ___ his car.'","is washing","washes","wash","are washing","Şu an yapılan iş sorulduğu için Present Continuous: is washing."],
-      ["pc",2,"The students ___ an exam now, so be quiet.","are taking","take","takes","is taking","'Now' → Present Continuous. The students çoğul → are. take → taking."],
-      ["pc",2,"My sister ___ her hair now.","is brushing","brushes","brush","are brushing","'Now' → is brushing."],
-      ["pc",2,"Why ___ you laughing?","are","do","is","does","Why + am/is/are + özne + fiil-ing. You ile are."],
-      ["pc",2,"I ___ for my keys right now.","am looking","look","looks","is looking","'Right now' → am looking."],
-      ["pc",2,"We ___ in the park at the moment.","aren't walking","doesn't walk","don't walking","isn't walking","We ile olumsuz: aren't + fiil-ing."],
-      ["pc",2,"Where ___ they going?","are","do","is","does","Where + are + they + going? Present Continuous sorusu."],
-      ["pc",2,"The dog ___ the ball now.","is chasing","chases","chase","are chasing","chase → chasing (sondaki e düşer). 'Now' → Present Continuous."],
-      ["pc",2,"Ayşe ___ on the phone right now.","is talking","talks","talk","are talking","'Right now' → is talking."],
-      ["pc",2,"She is ___ in the sea.","swimming","swiming","swimmming","swimings","swim → swimming (m çift yazılır)."],
-      ["pc",2,"He is ___ a cake.","making","makeing","makking","maks","make → making (sondaki e düşer)."],
-      ["pc",2,"We are ___ now.","running","runing","runnning","runs","run → running (n çift yazılır)."],
-      ["pc",2,"Is the baby ___ ?","crying","cries","cry","cried","Is + özne + fiil-ing: crying."],
-      // ===== PRESENT CONTINUOUS — seviye 3 =====
-      ["pc",3,"Listen! The birds ___ .","are singing","sing","sings","is singing","'Listen!' → şu an. The birds çoğul → are singing."],
-      ["pc",3,"What ___ she wearing?","is","does","are","do","What + is + she + wearing? Present Continuous sorusu."],
-      ["pc",3,"We ___ for you right now.","are waiting","wait","waits","is waiting","'Right now' → are waiting."],
-      ["pc",3,"Stop! You ___ on my foot!","are standing","stand","stands","is standing","'Stop!' ve şu an olan bir olay → are standing."],
-      ["pc",3,"Which sentence is correct?","She is not sleeping now.","She not is sleeping now.","She doesn't sleeping now.","She isn't sleep now.","Olumsuz: is + not + fiil-ing."],
-      ["pc",3,"Which sentence is correct?","Are you studying now?","Do you studying now?","Is you studying now?","Are you study now?","Soru: Are + you + fiil-ing."],
-      ["pc",3,"They ___ a new house this year.","are building","build","builds","is building","'This year' süren/geçici bir işi anlatır → are building."],
+    const TOPIC_CAT = {
+      'Present Simple': 'sp',
+      'Present Continuous': 'pc',
+      'Mixed': 'mix',
+    };
+    const DIFF_TIER = { kolay: 1, orta: 2, zor: 3 };
+    const TIER_DIFF = { 1: 'kolay', 2: 'orta', 3: 'zor' };
 
-      // ===== KARIŞIK — seviye 1 =====
-      ["mix",1,"Which tense do we use with 'every day'?","Present Simple","Present Continuous","Past Simple","Future Simple","'Every day' düzenli alışkanlık bildirir → Present Simple."],
-      ["mix",1,"Which tense do we use with 'right now'?","Present Continuous","Present Simple","Past Simple","Future Simple","'Right now' şu an olanı gösterir → Present Continuous."],
-      ["mix",1,"Which word shows Present Continuous?","at the moment","usually","every day","never","'At the moment' (şu anda) Present Continuous işaretidir."],
-      ["mix",1,"Which word shows Present Simple?","usually","now","at the moment","right now","'Usually' (genellikle) Present Simple işaretidir."],
-      ["mix",1,"Which sentence uses Present Continuous?","She is cooking now.","She cooks every day.","She cooked yesterday.","She will cook.","am/is/are + fiil-ing = Present Continuous."],
-      ["mix",1,"Which sentence uses Present Simple?","He plays chess on Fridays.","He is playing chess now.","He played chess.","He will play chess.","Düzenli tekrar eden iş (on Fridays) → Present Simple."],
-      ["mix",1,"I ___ up at 7 every morning.","get","am getting","gets","getting","'Every morning' → alışkanlık → Present Simple."],
-      ["mix",1,"My dad ___ the news every evening.","watches","is watching","watch","watching","'Every evening' → Present Simple. My dad = he → watches."],
-      ["mix",1,"Shh! The teacher ___ .","is coming","comes","come","are coming","'Shh!' şu anki durumu gösterir → Present Continuous."],
-      ["mix",1,"Birds ___ eggs.","lay","are laying","lays","laying","Genel doğru → Present Simple. Birds çoğul → lay."],
-      ["mix",1,"Ali ___ football on Saturdays.","plays","is playing","play","playing","'On Saturdays' düzenli tekrar → Present Simple."],
-      ["mix",1,"Mum is in the kitchen. She ___ a cake.","is baking","bakes","bake","baking","Şu an mutfakta olduğuna göre → Present Continuous."],
-      // ===== KARIŞIK — seviye 2 =====
-      ["mix",2,"My dad usually goes to work by car, but today he ___ by bus.","is going","goes","go","going","'Today' bugüne özel geçici durumu gösterir → Present Continuous."],
-      ["mix",2,"Every summer we ___ to the sea.","go","are going","goes","going","'Every summer' → tekrar eden alışkanlık → Present Simple."],
-      ["mix",2,"Be quiet! I ___ to study.","am trying","try","tries","trying","'Be quiet!' şu anki durumu gösterir → am trying."],
-      ["mix",2,"Water ___ at 0 degrees.","freezes","is freezing","freeze","freezing","Bilimsel gerçek → Present Simple."],
-      ["mix",2,"Look! It ___ .","is snowing","snows","snow","snowing","'Look!' → şu an → Present Continuous."],
-      ["mix",2,"I can't answer the phone. I ___ a shower.","am taking","take","takes","taking","Şu an yapılan iş → Present Continuous."],
-      ["mix",2,"How often ___ you go to the gym?","do","are","does","is","'How often' sıklık sorar → Present Simple: do you go."],
-      ["mix",2,"He ___ a lot of homework every day.","does","is doing","do","doing","'Every day' → Present Simple. He ile does."],
-      ["mix",2,"The Earth ___ around the Sun.","moves","is moving","move","moving","Genel doğru → Present Simple."],
-      ["mix",2,"Listen! Someone ___ the piano.","is playing","plays","play","playing","'Listen!' → şu an duyulan eylem → Present Continuous."],
-      ["mix",2,"Where is Ali? He ___ in the garden.","is playing","plays","play","playing","'Where is Ali?' şu anı sorar → is playing."],
-      ["mix",2,"My uncle ___ in a hospital. He is a doctor.","works","is working","work","working","Mesleği anlatıyor (kalıcı durum) → Present Simple."],
-      ["mix",2,"Don't call him now. He ___ .","is driving","drives","drive","driving","'Now' → şu an → is driving."],
-      // ===== KARIŞIK — seviye 3 =====
-      ["mix",3,"I ___ the answer.","know","am knowing","knows","knowing","know bir durum fiilidir; Present Continuous'ta kullanılmaz."],
-      ["mix",3,"I ___ you. Please repeat.","don't understand","am not understanding","doesn't understand","not understand","understand durum fiilidir, -ing almaz. I ile don't."],
-      ["mix",3,"She ___ a new phone.","has","is having","have","having","Sahip olmak anlamındaki have -ing almaz: has."],
-      ["mix",3,"I ___ this song. It's great!","love","am loving","loves","loving","love durum fiilidir, genelde -ing almaz."],
-      ["mix",3,"She usually does her homework after school, but today she ___ a film.","is watching","watches","watch","watching","'But today' geçici durumu gösterir → Present Continuous."],
-      ["mix",3,"Look at him! He ___ so fast!","is running","runs","run","running","'Look at him!' şu an olanı gösterir → is running."],
-      ["mix",3,"Which sentence is correct?","I know your name.","I am knowing your name.","I knowing your name.","I knows your name.","know durum fiili, -ing almaz. I ile fiil yalın."],
-      ["mix",3,"Which sentence is WRONG?","She is knowing me.","She likes me.","She is sleeping.","She works here.","know durum fiilidir; 'is knowing' yanlıştır, 'She knows me.' denir."],
-      ["mix",3,"Which sentence is WRONG?","He don't like fish.","She doesn't like fish.","I don't like fish.","They don't like fish.","He ile olumsuz: doesn't. 'He don't' yanlıştır."],
-      ["mix",3,"Which sentence is WRONG?","They are play now.","They are playing now.","They play every day.","They don't play.","are'dan sonra fiil-ing gerekir: 'They are playing now.'"],
-    ];
+    function toRawQuestion(q) {
+      const cat = TOPIC_CAT[q.topic] || 'mix';
+      const tier = DIFF_TIER[q.difficulty] || 2;
+      const correct = q.options[q.correct];
+      const wrong = q.options.filter((_, i) => i !== q.correct);
+      return [cat, tier, q.question, correct, wrong[0], wrong[1], wrong[2], q.explain || ''];
+    }
 
-    const QUESTIONS = RAW_QUESTIONS.map(([c, t, q, ok, w1, w2, w3, e], id) =>
-      ({ id, c, t, q, ok, wrong: [w1, w2, w3], e }));
+    let QUESTIONS = [];
 
     // Deste mantığı: görülen sorular kaydedilir, havuz bitmeden tekrar gelmez.
     const usedQuestionIds = new Set();
@@ -2087,9 +2012,23 @@
       requestAnimationFrame(loop);
     }
 
-    resize();
-    resetGame();
-    requestAnimationFrame(loop);
+    const questionLoading = document.getElementById("question-loading");
+    window.quizQuestions.ready.then(bank => {
+      const items = bank.knight_rush;
+      if (!Array.isArray(items) || items.length !== 500) throw new Error("Invalid question bank");
+      RAW_QUESTIONS = items.map(toRawQuestion);
+      QUESTIONS = RAW_QUESTIONS.map(([c, t, q, ok, w1, w2, w3, e], id) =>
+        ({ id, c, t, q, ok, wrong: [w1, w2, w3], e }));
+      if (questionLoading) questionLoading.remove();
+      resize();
+      resetGame();
+      requestAnimationFrame(loop);
+    }).catch(err => {
+      console.error(err);
+      document.getElementById("ql-msg").textContent =
+        "Questions could not be loaded. Check your connection and refresh. / " +
+        "Sorular yüklenemedi. Bağlantını kontrol edip sayfayı yenile.";
+    });
   </script>
 </body>
 </html>
