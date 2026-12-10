@@ -23,7 +23,7 @@ def check(condition, message):
 # ---------- 1) sorular.json ----------
 data = json.loads((ROOT / 'assets' / 'sorular.json').read_text(encoding='utf-8'))
 check('games' in data, 'sorular.json: "games" anahtarı eksik')
-for game, prefix in (('flappy', 'FQ-'), ('grammar', 'GC-')):
+for game, prefix in (('flappy', 'FQ-'), ('grammar', 'GC-'), ('knight_rush', 'KR-')):
     qs = data.get('games', {}).get(game)
     check(isinstance(qs, list) and len(qs) == 500, f'{game}: 500 soru bekleniyordu, {len(qs) if isinstance(qs, list) else "yok"} bulundu')
     if not isinstance(qs, list):

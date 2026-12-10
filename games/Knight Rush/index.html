@@ -1,0 +1,2034 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Knight Rush — Quiz Mountain</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      height: 100dvh;
+      overflow: hidden;
+      background: #141d15;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #eef4ed;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+      overscroll-behavior: none;
+    }
+    canvas {
+      display: block;
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+      touch-action: none;
+    }
+
+    /* ÜST HUD */
+    .top-hud {
+      position: fixed;
+      top: calc(10px + env(safe-area-inset-top, 0px));
+      left: calc(10px + env(safe-area-inset-left, 0px));
+      right: calc(10px + env(safe-area-inset-right, 0px));
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      pointer-events: none;
+      z-index: 10;
+    }
+    .panel {
+      background: rgba(13, 20, 16, 0.86);
+      border: 2px solid rgba(255, 255, 255, 0.18);
+      border-radius: 10px;
+      padding: 8px 12px;
+      backdrop-filter: blur(5px);
+      pointer-events: auto;
+    }
+    .hud-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #ffe066;
+      margin-bottom: 5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .stats-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      font-size: 12px;
+      align-items: center;
+    }
+    .badge {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 6px;
+      padding: 2px 7px;
+      font-weight: 600;
+      color: #e4efe4;
+    }
+    .badge.gold  { background: rgba(255, 224, 102, 0.16); border-color: rgba(255, 224, 102, 0.45); color: #ffe066; }
+    .badge.red   { background: rgba(217, 54, 68, 0.22); border-color: rgba(255, 107, 107, 0.5); color: #ff8787; }
+    .badge.green { background: rgba(140, 198, 63, 0.2); border-color: rgba(140, 198, 63, 0.5); color: #c5e87a; }
+
+    .hp-wrap {
+      width: 150px;
+      height: 14px;
+      background: #2b181d;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 6px;
+      overflow: hidden;
+      position: relative;
+    }
+    .hp-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #d93644, #ff6b6b);
+      transition: width 0.18s ease;
+    }
+    .hp-text {
+      position: absolute;
+      inset: 0;
+      font-size: 10px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-shadow: 0 1px 2px #000;
+    }
+
+    /* SAĞ KENAR DİKEY YOLCULUK / İLERLEME ÇUBUĞU */
+    .journey-bar {
+      position: fixed;
+      right: 14px;
+      top: 50%;
+      transform: translateY(-58%);
+      background: rgba(13, 20, 16, 0.84);
+      border: 2px solid rgba(255, 255, 255, 0.18);
+      border-radius: 12px;
+      padding: 12px 10px;
+      display: flex;
+      flex-direction: column-reverse;
+      gap: 10px;
+      z-index: 12;
+      pointer-events: none;
+      backdrop-filter: blur(4px);
+    }
+    .j-node {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 11px;
+      font-weight: 600;
+      color: #8fa394;
+      transition: color 0.2s, transform 0.2s;
+    }
+    .j-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      border: 2px solid #596b5e;
+      background: #1b261e;
+      flex-shrink: 0;
+    }
+    .j-node.done { color: #c5e87a; }
+    .j-node.done .j-dot { background: #8cc63f; border-color: #c5e87a; }
+    .j-node.active { color: #ffe066; transform: scale(1.06); }
+    .j-node.active .j-dot {
+      background: #ffe066;
+      border-color: #ffffff;
+      box-shadow: 0 0 10px #ffe066;
+    }
+
+    /* BÜYÜK MEKAN GEÇİŞ BAŞLIĞI */
+    .biome-banner {
+      position: fixed;
+      top: 22%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0.92);
+      background: rgba(12, 18, 14, 0.88);
+      border-top: 3px solid #ffe066;
+      border-bottom: 3px solid #ffe066;
+      padding: 12px 34px;
+      text-align: center;
+      z-index: 26;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+    .biome-banner.show {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1);
+    }
+    .biome-banner .bb-sub {
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #c5e87a;
+      font-weight: 700;
+    }
+    .biome-banner .bb-title {
+      font-size: 24px;
+      font-weight: 800;
+      color: #ffe066;
+      margin-top: 2px;
+    }
+
+    /* ALT SORU PANELİ */
+    .quiz-dock {
+      position: fixed;
+      left: 50%;
+      bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+      transform: translateX(-50%);
+      width: min(740px, calc(100vw - 20px - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px)));
+      max-height: 48dvh;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      background: rgba(14, 20, 17, 0.90);
+      border: 2px solid rgba(255, 224, 102, 0.38);
+      border-radius: 12px;
+      padding: 12px 16px;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      z-index: 20;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.48);
+    }
+    .quiz-dock.hidden { display: none; }
+    .quiz-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: #c5d6c8;
+      margin-bottom: 6px;
+    }
+    .timer-bar {
+      width: 100%;
+      height: 6px;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 4px;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+    .timer-fill {
+      height: 100%;
+      width: 100%;
+      background: #8cc63f;
+      transition: width 0.08s linear, background-color 0.2s;
+    }
+    .question-text {
+      font-size: 15px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 10px;
+      line-height: 1.35;
+    }
+    .options-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .opt-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1.5px solid rgba(255, 255, 255, 0.22);
+      border-radius: 8px;
+      color: #f0f6f0;
+      min-height: 44px;
+      padding: 9px 12px;
+      font-size: 13.5px;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      transition: background 0.12s, border-color 0.12s, transform 0.08s;
+    }
+    @media (hover: hover) {
+      .opt-btn:hover:not(:disabled) {
+        background: rgba(255, 224, 102, 0.18);
+        border-color: #ffe066;
+        transform: translateY(-1px);
+      }
+    }
+    .opt-btn:active:not(:disabled) {
+      background: rgba(255, 224, 102, 0.24);
+      border-color: #ffe066;
+      transform: scale(0.98);
+    }
+    .opt-btn.correct { background: rgba(140, 198, 63, 0.38); border-color: #c5e87a; color: #fff; }
+    .opt-btn.wrong   { background: rgba(217, 54, 68, 0.40); border-color: #ff6b6b; color: #fff; }
+    .opt-btn:disabled { cursor: default; opacity: 0.92; }
+    .q-cat {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 1px 8px;
+      border-radius: 999px;
+      margin-left: 6px;
+      border: 1px solid rgba(255,255,255,0.3);
+    }
+    .q-cat.sp  { background: rgba(120, 190, 255, 0.18); color: #9fd0ff; border-color: rgba(120,190,255,0.5); }
+    .q-cat.pc  { background: rgba(255, 170, 90, 0.18);  color: #ffc48a; border-color: rgba(255,170,90,0.5); }
+    .q-cat.mix { background: rgba(200, 150, 255, 0.18); color: #deb8ff; border-color: rgba(200,150,255,0.5); }
+    .q-explain {
+      display: none;
+      margin-top: 9px;
+      padding: 8px 11px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      line-height: 1.4;
+      background: rgba(255, 255, 255, 0.07);
+      border-left: 4px solid #c5e87a;
+      color: #e8f1ea;
+    }
+    .q-explain.show { display: block; }
+    .q-explain.bad { border-left-color: #ff6b6b; }
+
+    /* MODALLAR */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(8, 12, 10, 0.72);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 30;
+      backdrop-filter: blur(4px);
+    }
+    .overlay.hidden { display: none; }
+    .modal-box {
+      width: min(720px, calc(100vw - 24px));
+      max-height: calc(100dvh - 28px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      background: #141d18;
+      border: 2px solid #ffe066;
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.65);
+    }
+    .modal-box h2 { font-size: 20px; color: #ffe066; margin-bottom: 6px; }
+    .modal-box p  { font-size: 13px; color: #cbd9cd; margin-bottom: 16px; }
+    .upgrade-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+    }
+    .upg-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 2px solid rgba(255, 255, 255, 0.18);
+      border-radius: 10px;
+      padding: 14px 10px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.12s, border-color 0.12s, background 0.12s;
+      color: #fff;
+    }
+    .upg-card:hover {
+      transform: translateY(-3px);
+      border-color: #ffe066;
+      background: rgba(255, 224, 102, 0.14);
+    }
+    .upg-card img { width: 56px; height: 56px; image-rendering: pixelated; }
+    .upg-card .upg-name { font-size: 14px; font-weight: 700; color: #ffe066; }
+    .upg-card .upg-desc { font-size: 12px; color: #d5e2d7; line-height: 1.35; }
+
+    .banner-toast {
+      position: fixed;
+      top: 76px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(15, 22, 18, 0.92);
+      border: 2px solid #ffe066;
+      color: #ffe066;
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      z-index: 25;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+    .banner-toast.show   { opacity: 1; }
+    .banner-toast.danger { border-color: #ff6b6b; color: #ff8787; }
+    .banner-toast.good   { border-color: #c5e87a; color: #c5e87a; }
+
+    .restart-btn {
+      background: #d93644;
+      color: #fff;
+      border: 2px solid #ff8787;
+      border-radius: 8px;
+      padding: 10px 22px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .restart-btn:hover { background: #e84553; }
+
+    .upg-card, .restart-btn {
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .upg-card:active { transform: scale(0.97); border-color: #ffe066; }
+    .restart-btn { min-height: 44px; }
+
+    #question-loading{position:fixed;inset:0;z-index:40;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#1d2b1b 0%,#0d130e 70%);padding:24px}
+    #question-loading img{width:min(280px,64vw);height:auto;display:block;margin:0 auto 14px;border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.55)}
+    #question-loading p{margin:0;font-size:20px;font-weight:800;letter-spacing:.02em;color:#c5e87a;text-align:center}
+    #question-loading span{display:block;margin-top:8px;font-size:13px;color:#b9c9b4;text-align:center}
+    #qmExit{position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top,0px));z-index:30;display:flex;align-items:center;gap:7px;min-height:44px;padding:0 13px;border:1.5px solid #6ebb30;background:#182117;color:#fff;border-radius:999px;text-decoration:none;font:700 12px system-ui;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+    #qmExit svg{width:16px;height:16px;stroke:#91d65b;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    #qmExit:hover{background:#233620;border-color:#8ad63f}
+    @media (max-width: 720px) {
+      #qmExit{width:44px;padding:0;justify-content:center}
+      #qmExit span{display:none}
+      .top-hud{right:64px}
+      .journey-bar { display: none; }
+      .top-hud { flex-direction: column; align-items: stretch; gap: 6px; }
+      .panel { padding: 6px 9px; border-radius: 8px; }
+      .hud-title { font-size: 12px; margin-bottom: 4px; }
+      .stats-row { gap: 5px; font-size: 11px; }
+      .badge { padding: 2px 6px; }
+      #hud-sound { padding: 4px 8px; }
+      .hp-wrap { width: 116px; height: 14px; }
+      .banner-toast { top: calc(116px + env(safe-area-inset-top, 0px)); font-size: 12px; padding: 5px 12px; max-width: calc(100vw - 24px); text-align: center; }
+      .biome-banner { padding: 8px 20px; }
+      .biome-banner .bb-title { font-size: 19px; }
+      .quiz-dock { padding: 10px 11px; border-radius: 10px; }
+      .quiz-header { font-size: 11px; margin-bottom: 5px; }
+      .timer-bar { height: 5px; margin-bottom: 7px; }
+      .question-text { font-size: 14px; margin-bottom: 8px; line-height: 1.3; }
+      .options-grid { grid-template-columns: 1fr 1fr; gap: 6px; }
+      .opt-btn { min-height: 44px; padding: 8px 9px; font-size: 12.5px; line-height: 1.25; }
+      .q-explain { font-size: 11.5px; padding: 6px 9px; margin-top: 7px; }
+      .modal-box { padding: 14px; }
+      .modal-box h2 { font-size: 17px; }
+      .modal-box p { font-size: 12px; margin-bottom: 12px; }
+      .upgrade-cards { grid-template-columns: 1fr 1fr; gap: 8px; }
+      .upg-card { padding: 10px 8px; gap: 5px; }
+      .upg-card img { width: 42px; height: 42px; }
+      .upg-card .upg-name { font-size: 13px; }
+      .upg-card .upg-desc { font-size: 11px; }
+    }
+    @media (max-width: 350px) {
+      .options-grid { grid-template-columns: 1fr; }
+      .upgrade-cards { grid-template-columns: 1fr; }
+    }
+    @media (max-height: 520px) {
+      .journey-bar { display: none; }
+      .top-hud { flex-direction: row; gap: 6px; }
+      .panel { padding: 4px 8px; }
+      .hud-title { font-size: 11px; margin-bottom: 2px; }
+      .stats-row { gap: 4px; font-size: 10.5px; }
+      .hp-wrap { width: 96px; height: 12px; }
+      .quiz-dock { padding: 8px 10px; bottom: calc(6px + env(safe-area-inset-bottom, 0px)); max-height: 50dvh; }
+      .question-text { font-size: 13px; margin-bottom: 6px; }
+      .options-grid { grid-template-columns: 1fr 1fr; gap: 5px; }
+      .opt-btn { min-height: 36px; padding: 6px 8px; font-size: 12px; }
+      .timer-bar { margin-bottom: 5px; }
+    }
+  </style>
+</head>
+<body>
+  <a id="qmExit" href="../../index.html#page=games" aria-label="Exit game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg><span>Exit</span></a>
+  <div id="question-loading" role="status">
+    <div>
+      <img src="../../assets/knight-rush-logo.png" alt="Knight Rush" decoding="async">
+      <p id="ql-name">Knight Rush</p>
+      <span id="ql-msg">Loading questions…</span>
+    </div>
+  </div>
+  <canvas id="game"></canvas>
+
+  <!-- ÜST DURUM ÇUBUĞU -->
+  <div class="top-hud">
+    <div class="panel">
+      <div class="hud-title">
+        <span id="hud-stage">Etap 1</span>
+        
+      </div>
+      <div class="stats-row">
+        <div class="hp-wrap">
+          <div class="hp-fill" id="hp-fill" style="width:100%"></div>
+          <div class="hp-text" id="hp-text">100 / 100</div>
+        </div>
+        <span class="badge">Hasar: <b id="st-dmg">28</b></span>
+        <span class="badge">Hız: <b id="st-spd">1.00x</b></span>
+        <span class="badge">Zırh: <b id="st-arm">0</b></span>
+        <span class="badge">Kritik: <b id="st-crit">10%</b></span>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="stats-row">
+        <span class="badge red">Zombi Sv: <b id="st-zlv">1</b></span>
+        <span class="badge green">Kesilen: <b id="st-kills">0</b></span>
+        <span class="badge gold">Doğru: <b id="st-correct">0</b></span>
+        <span class="badge gold">Seri: <b id="st-streak">0</b></span>
+        <span class="badge" id="hud-sound" style="cursor:pointer">Ses: Tıkla Aç</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SAĞ KENAR DİKEY İLERLEME HARİTASI -->
+  <div id="journey-bar" class="journey-bar"></div>
+
+  <!-- BÜYÜK MEKAN BAŞLIK BANDI -->
+  <div id="biome-banner" class="biome-banner">
+    <div id="bb-sub" class="bb-sub">YENİ YOL</div>
+    <div id="bb-title" class="bb-title">Etap 1</div>
+  </div>
+
+  <!-- BİLDİRİM BANDI -->
+  <div id="toast" class="banner-toast"></div>
+
+  <!-- ALT SORU PANELİ -->
+  <div id="quiz-dock" class="quiz-dock">
+    <div class="quiz-header">
+      <span id="q-counter">Etap 1 • Soru 1/3</span>
+      <span id="q-timer" style="font-weight:700; color:#ffe066;">15.0 sn</span>
+    </div>
+    <div class="timer-bar"><div id="timer-fill" class="timer-fill"></div></div>
+    <div id="q-text" class="question-text">Soru yükleniyor...</div>
+    <div id="q-options" class="options-grid"></div>
+    <div id="q-explain" class="q-explain"></div>
+  </div>
+
+  <!-- GÜÇLENDİRME SEÇİM MODALI -->
+  <div id="upgrade-overlay" class="overlay hidden">
+    <div class="modal-box">
+      <h2 id="upg-title">Etap Tamamlandı!</h2>
+      <p id="upg-subtitle">Bir güçlendirme seç ve haritada kuzeye, yeni mekana ilerle.</p>
+      <div id="upgrade-cards" class="upgrade-cards"></div>
+    </div>
+  </div>
+
+  <!-- ÖLÜM MODALI -->
+  <div id="death-overlay" class="overlay hidden">
+    <div class="modal-box" style="border-color:#ff6b6b;">
+      <h2 style="color:#ff6b6b;">Şövalye Düştü!</h2>
+      <p id="death-summary">Zombiler çok güçlendi. 3 saniye içinde baştan başlıyor...</p>
+      <button class="restart-btn" id="restart-now">Hemen Yeniden Başla</button>
+    </div>
+  </div>
+
+  <script src="../../assets/soru-havuzu.js"></script>
+  <script>
+    const canvas = document.getElementById("game");
+    const ctx = canvas.getContext("2d");
+    const uiTr = (() => { try { return localStorage.getItem("qm-language") === "tr"; } catch (_) { return false; } })();
+    if (uiTr) {
+      document.getElementById("ql-msg").textContent = "Sorular yükleniyor…";
+      const exitEl = document.getElementById("qmExit");
+      exitEl.querySelector("span").textContent = "Çıkış";
+      exitEl.setAttribute("aria-label", "Oyundan çık");
+    }
+
+    // ---------------------------------------------------------
+    // 1. SORU BANKASI: Present Simple & Present Continuous
+    //    Satır: [kategori, seviye, soru, DOĞRU, yanlış1, yanlış2, yanlış3, açıklama]
+    //    sp = Present Simple, pc = Present Continuous, mix = Karışık
+    //    Şıklar oyunda her seferinde karıştırılır; sorular deste mantığıyla gelir,
+    //    havuz bitmeden aynı soru tekrar gelmez.
+    // ---------------------------------------------------------
+    const CAT_LABEL = { sp: "Present Simple", pc: "Present Continuous", mix: "Simple mı, Continuous mu?" };
+
+    // Soru bankası: assets/sorular.json -> games.knight_rush (500 soru)
+    // Oyun içi kalıp: [kategori, seviye, soru, DOĞRU, yanlış1..3, açıklama]
+    // Kategori: sp = Present Simple, pc = Present Continuous, mix = karışık
+    let RAW_QUESTIONS = [];
+
+    const TOPIC_CAT = {
+      'Present Simple': 'sp',
+      'Present Continuous': 'pc',
+      'Mixed': 'mix',
+    };
+    const DIFF_TIER = { kolay: 1, orta: 2, zor: 3 };
+    const TIER_DIFF = { 1: 'kolay', 2: 'orta', 3: 'zor' };
+
+    function toRawQuestion(q) {
+      const cat = TOPIC_CAT[q.topic] || 'mix';
+      const tier = DIFF_TIER[q.difficulty] || 2;
+      const correct = q.options[q.correct];
+      const wrong = q.options.filter((_, i) => i !== q.correct);
+      return [cat, tier, q.question, correct, wrong[0], wrong[1], wrong[2], q.explain || ''];
+    }
+
+    let QUESTIONS = [];
+
+    // Deste mantığı: görülen sorular kaydedilir, havuz bitmeden tekrar gelmez.
+    const usedQuestionIds = new Set();
+    let lastQuestionId = -1;
+
+    function shuffleArr(arr) {
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      return arr;
+    }
+
+    function tierForStage(st) { return st <= 2 ? 1 : (st <= 4 ? 2 : 3); }
+
+    function drawQuestion(cat, wantedTier) {
+      const inCat = QUESTIONS.filter(q => q.c === cat);
+      let fresh = inCat.filter(q => !usedQuestionIds.has(q.id) && q.id !== lastQuestionId);
+      if (fresh.length === 0) {
+        inCat.forEach(q => usedQuestionIds.delete(q.id));
+        fresh = inCat.filter(q => q.id !== lastQuestionId);
+      }
+      const near = fresh.filter(q => q.t <= wantedTier && q.t >= wantedTier - 1);
+      const pick = near.length ? near : fresh;
+      const chosen = pick[Math.floor(Math.random() * pick.length)];
+      usedQuestionIds.add(chosen.id);
+      lastQuestionId = chosen.id;
+      return chosen;
+    }
+
+    function buildQuestion(src) {
+      const opts = shuffleArr([src.ok, ...src.wrong]);
+      return { cat: src.c, q: src.q, opts, a: opts.indexOf(src.ok), ok: src.ok, e: src.e };
+    }
+
+    // ---------------------------------------------------------
+    // 2. GÜÇLENDİRME SEÇENEKLERİ
+    // ---------------------------------------------------------
+    const UPGRADES = [
+      { id: "hasar",  name: "Keskin Kılıç",  icon: "assets/ikon/guc_hasar.png",  desc: "Kılıç hasarını +10 artırır.",          apply: () => { player.damage += 10; } },
+      { id: "hiz",    name: "Yıldırım Hızı", icon: "assets/ikon/guc_hiz.png",    desc: "Saldırı hızını +%18 artırır.",        apply: () => { player.attackSpeed = Math.min(3.0, +(player.attackSpeed * 1.18).toFixed(2)); } },
+      { id: "can",    name: "Altın Kalp",    icon: "assets/ikon/guc_can.png",    desc: "Maksimum can +35 ve +45 iyileşme.",    apply: () => { player.maxHp += 35; player.hp = Math.min(player.maxHp, player.hp + 45); } },
+      { id: "menzil", name: "Geniş Savurma", icon: "assets/ikon/guc_menzil.png", desc: "Kılıç savurma menzilini +24 uzatır.",  apply: () => { player.range += 24; } },
+      { id: "zirh",   name: "Çelik Kalkan",  icon: "assets/ikon/guc_zirh.png",   desc: "Zırh +4 (hasar azaltma) ve +20 can.",  apply: () => { player.armor += 4; player.hp = Math.min(player.maxHp, player.hp + 20); } },
+      { id: "kritik", name: "Alevli Darbe",  icon: "assets/ikon/guc_kritik.png", desc: "Kritik vuruş şansı +%15 (2x hasar).",  apply: () => { player.critChance = Math.min(0.85, +(player.critChance + 0.15).toFixed(2)); } },
+    ];
+
+    // ---------------------------------------------------------
+    // 4. SES SİSTEMİ
+    // ---------------------------------------------------------
+    const swordSounds = [
+      new Audio("assets/ses/kilic-1.mp3"),
+      new Audio("assets/ses/kilic-2.mp3"),
+      new Audio("assets/ses/kilic-3.mp3"),
+    ];
+    const zombieDeathBase = new Audio("assets/ses/zombi-olum.mp3");
+
+    let audioCtx = null;
+    let zombieDeathBuffer = null;
+    let soundEnabled = false;
+    let audioUnlocked = false;
+    let userMuted = false;
+    const hudSound = document.getElementById("hud-sound");
+
+    function updateSoundHud() {
+      hudSound.textContent = soundEnabled ? "Ses: Açık (M)" : "Ses: Kapalı (M)";
+    }
+
+    function initWebAudio() {
+      if (audioCtx) return;
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return;
+      audioCtx = new Ctx();
+      if (window.location.protocol !== "file:") {
+        fetch("assets/ses/zombi-olum.mp3")
+          .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.arrayBuffer(); })
+          .then(buf => audioCtx.decodeAudioData(buf))
+          .then(decoded => { zombieDeathBuffer = decoded; })
+          .catch(() => {});
+      }
+    }
+
+    function unlockAudioOnce() {
+      initWebAudio();
+      if (audioCtx && audioCtx.state === "suspended") audioCtx.resume().catch(() => {});
+      if (!audioUnlocked) {
+        audioUnlocked = true;
+        if (!userMuted) {
+          soundEnabled = true;
+          updateSoundHud();
+        }
+      }
+    }
+
+    function toggleSound() {
+      initWebAudio();
+      audioUnlocked = true;
+      soundEnabled = !soundEnabled;
+      userMuted = !soundEnabled;
+      if (soundEnabled && audioCtx && audioCtx.state === "suspended") {
+        audioCtx.resume().catch(() => {});
+      }
+      updateSoundHud();
+    }
+
+    window.addEventListener("pointerdown", (e) => {
+      if (e.target && e.target.closest && e.target.closest("#hud-sound")) return;
+      unlockAudioOnce();
+    });
+    hudSound.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleSound();
+    });
+    window.addEventListener("keydown", (e) => {
+      const key = e.key.toLowerCase();
+      if (key === "m") {
+        toggleSound();
+        return;
+      }
+      unlockAudioOnce();
+
+      if (gamePhase === "playing" && !qLocked) {
+        const keyMap = { "1": 0, "2": 1, "3": 2, "4": 3, "a": 0, "b": 1, "c": 2, "d": 3 };
+        if (key in keyMap) {
+          const btns = document.querySelectorAll(".opt-btn");
+          const btn = btns[keyMap[key]];
+          if (btn && !btn.disabled) btn.click();
+        }
+      } else if (gamePhase === "upgrade") {
+        const upgMap = { "1": 0, "2": 1, "3": 2, "4": 3 };
+        if (key in upgMap) {
+          const cards = document.querySelectorAll(".upg-card");
+          const card = cards[upgMap[key]];
+          if (card) card.click();
+        }
+      } else if (gamePhase === "dead" && (e.key === "Enter" || e.key === " ")) {
+        e.preventDefault();
+        resetGame();
+      }
+    });
+
+    function playSwordSound(hitNum) {
+      if (!soundEnabled) return;
+      const base = swordSounds[hitNum - 1];
+      if (!base) return;
+      const sfx = base.cloneNode();
+      sfx.volume = 0.48;
+      sfx.play().catch(() => {});
+    }
+
+    const ZOMBIE_SFX_PROFILES = {
+      koylu:   { rate: 1.00, filterType: "peaking",  freq: 900,  q: 1.2, gainDb: 3, delay: 0.00 },
+      muhafiz: { rate: 0.76, filterType: "lowpass",  freq: 1050, q: 2.2, gainDb: 0, delay: 0.032 },
+      veba:    { rate: 1.26, filterType: "bandpass", freq: 1450, q: 1.4, gainDb: 0, delay: 0.00 },
+    };
+
+    function playZombieDeathSound(variant, groupIndex = 0, groupTotal = 1) {
+      if (!soundEnabled || groupIndex >= 5) return;
+      const prof = ZOMBIE_SFX_PROFILES[variant] || ZOMBIE_SFX_PROFILES.koylu;
+      const jitter = (Math.random() - 0.5) * 0.06;
+      const vol = Math.min(0.50, 0.46 / Math.sqrt(Math.max(1, Math.min(groupTotal, 5))));
+      const staggerMs = groupIndex * 24;
+
+      if (audioCtx && zombieDeathBuffer) {
+        const startAt = audioCtx.currentTime + staggerMs / 1000;
+        const src = audioCtx.createBufferSource();
+        src.buffer = zombieDeathBuffer;
+        src.playbackRate.value = prof.rate + jitter;
+        const filter = audioCtx.createBiquadFilter();
+        filter.type = prof.filterType;
+        filter.frequency.value = prof.freq;
+        filter.Q.value = prof.q;
+        if (prof.filterType === "peaking") filter.gain.value = prof.gainDb;
+        const gainNode = audioCtx.createGain();
+        gainNode.gain.value = vol;
+        src.connect(filter);
+        filter.connect(gainNode);
+        gainNode.connect(audioCtx.destination);
+        if (prof.delay > 0) {
+          const dly = audioCtx.createDelay();
+          dly.delayTime.value = prof.delay;
+          const dlyGain = audioCtx.createGain();
+          dlyGain.gain.value = 0.28;
+          filter.connect(dly);
+          dly.connect(dlyGain);
+          dlyGain.connect(audioCtx.destination);
+        }
+        src.start(startAt);
+      } else {
+        setTimeout(() => {
+          const sfx = zombieDeathBase.cloneNode();
+          sfx.preservesPitch = false;
+          sfx.playbackRate = prof.rate + jitter;
+          sfx.volume = vol;
+          sfx.play().catch(() => {});
+        }, staggerMs);
+      }
+    }
+
+    // ---------------------------------------------------------
+    // 5. SPRITE YÜKLEME
+    // ---------------------------------------------------------
+    function loadImg(src) { const img = new Image(); img.src = src; return img; }
+    function loadFrames(paths) { return paths.map(loadImg); }
+
+    const tilesetImg = loadImg("assets/orman/Tileset.png");
+    const decorImg   = loadImg("assets/orman/Decorations.png");
+
+    const PROPS = {
+      treeBig:      { x: 11,  y: 143, w: 70, h: 98, footOffset: 86 },
+      treeSlim:     { x: 163, y: 163, w: 38, h: 74, footOffset: 66 },
+      bushBig:      { x: 13,  y: 4,   w: 35, h: 27, footOffset: 23 },
+      bushSmall:    { x: 136, y: 9,   w: 16, h: 14, footOffset: 12 },
+      mossyLog:     { x: 75,  y: 0,   w: 40, h: 32, footOffset: 27 },
+      rockPileG:    { x: 163, y: 133, w: 26, h: 22, footOffset: 19 },
+      rockPileD:    { x: 194, y: 133, w: 27, h: 23, footOffset: 19 },
+      rockSmallG:   { x: 169, y: 109, w: 15, h: 11, footOffset: 9  },
+      rockSmallD:   { x: 200, y: 109, w: 16, h: 12, footOffset: 9  },
+      pebbles:      { x: 138, y: 110, w: 12, h: 10, footOffset: 8  },
+      mushPair:     { x: 170, y: 10,  w: 13, h: 13, footOffset: 11 },
+      mushBig:      { x: 203, y: 8,   w: 13, h: 14, footOffset: 12 },
+      mushCluster:  { x: 235, y: 9,   w: 11, h: 14, footOffset: 12 },
+      cattail1:     { x: 68,  y: 67,  w: 24, h: 27, footOffset: 24 },
+      cattail2:     { x: 100, y: 67,  w: 24, h: 27, footOffset: 24 },
+      reed1:        { x: 8,   y: 70,  w: 14, h: 22, footOffset: 19 },
+      reed2:        { x: 40,  y: 70,  w: 14, h: 22, footOffset: 19 },
+    };
+
+    const knightSprites = {
+      walk: {
+        down:  loadFrames([1,2,3,4].map(i => `assets/karakter/on/sovalye-on-${i}.png`)),
+        right: loadFrames([1,2,3,4].map(i => `assets/karakter/yan/sovalye-yan-${i}.png`)),
+        up:    loadFrames([1,2,3,4].map(i => `assets/karakter/arka/sovalye-arka-${i}.png`)),
+      },
+      attack: {
+        down_yatay:   loadFrames([1,2,3,4].map(i => `assets/saldiri/on_yatay/${i}.png`)),
+        down_yukari:  loadFrames([1,2,3,4].map(i => `assets/saldiri/on_yukari/${i}.png`)),
+        right_yatay:  loadFrames([1,2,3,4].map(i => `assets/saldiri/yan_yatay/${i}.png`)),
+        right_yukari: loadFrames([1,2,3,4].map(i => `assets/saldiri/yan_yukari/${i}.png`)),
+        up_yatay:     loadFrames([1,2,3,4].map(i => `assets/saldiri/arka_yatay/${i}.png`)),
+        up_yukari:    loadFrames([1,2,3,4].map(i => `assets/saldiri/arka_yukari/${i}.png`)),
+      },
+      levelup: loadFrames([1,2,3,4].map(i => `assets/efekt/gelisme/${i}.png`)),
+      death:   loadFrames([1,2,3,4].map(i => `assets/efekt/olme/${i}.png`)),
+    };
+
+    const ZOMBIE_VARIANTS = ["koylu", "muhafiz", "veba"];
+    const ZOMBIE_COLORS = {
+      koylu:   ["#8cc63f", "#c5e87a", "#5c942a"],
+      muhafiz: ["#6ca89e", "#a9d9cf", "#b83b3b"],
+      veba:    ["#66316b", "#d4ff66", "#a99fc4"],
+    };
+
+    const zombieSprites = {};
+    for (const v of ZOMBIE_VARIANTS) {
+      zombieSprites[v] = {
+        down:  loadFrames([1,2,3,4].map(i => `assets/zombi/${v}/on/${i}.png`)),
+        right: loadFrames([1,2,3,4].map(i => `assets/zombi/${v}/yan/${i}.png`)),
+        up:    loadFrames([1,2,3,4].map(i => `assets/zombi/${v}/arka/${i}.png`)),
+      };
+    }
+
+    // ---------------------------------------------------------
+    // 6. RASTGELE HARİTA ÜRETİCİ (isimsiz, her etapta yeni bir harita)
+    //    Tema şablonları sadece görünümü (zemin, renk, hava) belirler;
+    //    yol, göletler, taş duvarlar, ağaçlar, kayalar, meşaleler her seferinde
+    //    rastgele dizilir. Aynı tema arka arkaya gelmez.
+    // ---------------------------------------------------------
+    const TILE_SRC = 16;
+    let SCALE = 3;
+    let TILE_PX = TILE_SRC * SCALE;
+    function updateScale() {
+      const minDim = Math.min(window.innerWidth, window.innerHeight);
+      SCALE = minDim < 520 ? 2 : 3;
+      TILE_PX = TILE_SRC * SCALE;
+    }
+
+    const THEMES = [
+      { ground: "grass", filter: "none",                                                                    overlay: null,                         weather: "sunmotes",  trees: 1.0, rocks: 0.2, wet: 0.30, walls: 0.10, torches: false },
+      { ground: "dirt",  filter: "saturate(0.95) contrast(1.06)",                                           overlay: "rgba(92, 48, 18, 0.10)",     weather: "dust",      trees: 0.2, rocks: 1.0, wet: 0.10, walls: 0.80, torches: false },
+      { ground: "grass", filter: "hue-rotate(28deg) saturate(0.85) brightness(0.88)",                       overlay: "rgba(12, 68, 58, 0.22)",     weather: "fireflies", trees: 0.5, rocks: 0.2, wet: 1.00, walls: 0.00, torches: false },
+      { ground: "grass", filter: "hue-rotate(-44deg) saturate(1.22) brightness(0.96)",                      overlay: "rgba(130, 52, 12, 0.14)",    weather: "leaves",    trees: 1.3, rocks: 0.2, wet: 0.20, walls: 0.00, torches: false },
+      { ground: "dirt",  filter: "hue-rotate(185deg) saturate(0.75) brightness(0.62) contrast(1.18)",       overlay: "rgba(38, 10, 54, 0.34)",     weather: "embers",    trees: 0.1, rocks: 0.9, wet: 0.00, walls: 1.00, torches: true  },
+      { ground: "grass", filter: "hue-rotate(75deg) saturate(0.55) brightness(1.08)",                       overlay: "rgba(170, 210, 255, 0.12)",  weather: "sunmotes",  trees: 0.8, rocks: 0.6, wet: 0.40, walls: 0.20, torches: false },
+      { ground: "grass", filter: "hue-rotate(-18deg) saturate(1.1) brightness(0.80)",                       overlay: "rgba(90, 30, 60, 0.20)",     weather: "fireflies", trees: 1.0, rocks: 0.3, wet: 0.35, walls: 0.15, torches: true  },
+      { ground: "dirt",  filter: "hue-rotate(-12deg) saturate(1.0) brightness(1.0)",                        overlay: "rgba(200, 140, 60, 0.10)",   weather: "dust",      trees: 0.3, rocks: 1.1, wet: 0.00, walls: 0.60, torches: false },
+    ];
+
+    let currentScene = null;
+    let nextScene = null;
+
+    function newSceneSpec(prevTheme) {
+      let t;
+      do { t = Math.floor(Math.random() * THEMES.length); } while (t === prevTheme && THEMES.length > 1);
+      return { theme: t, seed: Math.floor(Math.random() * 1e9) };
+    }
+    let currentSpec = newSceneSpec(-1);
+    let nextSpec = null;
+
+    function mulberry32(a) {
+      return function () {
+        a |= 0; a = (a + 0x6D2B79F5) | 0;
+        let t = Math.imul(a ^ (a >>> 15), 1 | a);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+
+    function hash2d(x, y, seed = 0) {
+      const n = Math.sin((x + seed * 19) * 127.1 + (y + seed * 37) * 311.7) * 43758.5453;
+      return n - Math.floor(n);
+    }
+
+    function drawTile(g, col, row, gx, gy) {
+      g.drawImage(
+        tilesetImg,
+        col * TILE_SRC, row * TILE_SRC, TILE_SRC, TILE_SRC,
+        gx * TILE_PX, gy * TILE_PX, TILE_PX, TILE_PX
+      );
+    }
+
+    function drawPond(g, startC, startR, wTiles, hTiles, onDirt = false) {
+      const baseCol = onDirt ? 3 : 0;
+      for (let pr = 0; pr < hTiles; pr++) {
+        for (let pc = 0; pc < wTiles; pc++) {
+          const tc = baseCol + (pc === 0 ? 0 : (pc === wTiles - 1 ? 2 : 1));
+          const tr = pr === 0 ? 10 : (pr === hTiles - 1 ? 12 : 11);
+          if (tc === 4 && tr === 11) drawTile(g, 1, 11, startC + pc, startR + pr);
+          else drawTile(g, tc, tr, startC + pc, startR + pr);
+        }
+      }
+      if (wTiles >= 3 && hTiles >= 3) {
+        drawTile(g, 7, 13, startC + 1, startR + 1);
+        if (wTiles >= 4) drawTile(g, 7, 14, startC + wTiles - 2, startR + hTiles - 2);
+      }
+    }
+
+    function drawStoneWallRow(g, startC, endC, row, onDirt = false) {
+      const cliffRow = onDirt ? 8 : 5;
+      for (let c = startC; c <= endC; c++) {
+        const tc = c === startC ? 3 : (c === endC ? 5 : 4);
+        drawTile(g, tc, cliffRow, c, row);
+      }
+    }
+
+    function createBiomeScene(spec) {
+      const tpl = THEMES[spec.theme];
+      const rng = mulberry32(spec.seed);
+      const R = (a, b) => a + rng() * (b - a);
+      const RI = (a, b) => Math.floor(R(a, b + 1));
+      const hs = spec.seed % 97;
+
+      const cols = Math.ceil(canvas.width / TILE_PX) + 1;
+      const rows = Math.ceil(canvas.height / TILE_PX) + 1;
+      const W = canvas.width, H = canvas.height;
+      const cx = Math.floor(cols / 2);
+      const isDirt = tpl.ground === "dirt";
+
+      // Aynı şablon bile olsa renk tonu her harita için biraz kayar
+      const hueJ = Math.round(R(-16, 16));
+      const briJ = R(0.93, 1.08).toFixed(2);
+      const jitter = `hue-rotate(${hueJ}deg) brightness(${briJ})`;
+      const biome = {
+        filter: tpl.filter === "none" ? jitter : `${tpl.filter} ${jitter}`,
+        overlay: tpl.overlay,
+        weather: rng() < 0.2 ? ["sunmotes", "dust", "fireflies", "leaves", "embers"][RI(0, 4)] : tpl.weather,
+      };
+
+      const bg = document.createElement("canvas");
+      bg.width = cols * TILE_PX;
+      bg.height = rows * TILE_PX;
+      const g = bg.getContext("2d");
+      g.imageSmoothingEnabled = false;
+
+      const props = [];
+      const torches = [];
+      const addP = (type, x, y) => { if (PROPS[type]) props.push({ type, def: PROPS[type], x, y }); };
+
+      if (!(tilesetImg.complete && tilesetImg.naturalWidth > 0)) {
+        return { bg, props, torches, biome, decor: null };
+      }
+
+      g.save();
+      if ("filter" in g) g.filter = biome.filter;
+
+      // ---- Zemin ----
+      const dA = R(0.74, 0.90), dB = R(0.60, 0.80), dC = R(0.03, 0.10);
+      for (let r = 0; r < rows; r++) {
+        for (let c = 0; c < cols; c++) {
+          const h = hash2d(c, r, hs);
+          if (isDirt) {
+            drawTile(g, 6, 0, c, r);
+            if (h > dA) drawTile(g, 7, 0, c, r);
+            else if (h > dB) drawTile(g, 6, 1, c, r);
+            else if (h < dC + 0.05) drawTile(g, 7, 2, c, r);
+          } else {
+            drawTile(g, 1, 1, c, r);
+            if (h > dA + 0.06) drawTile(g, 5, 1, c, r);
+            else if (h > dB + 0.10) drawTile(g, 5, 0, c, r);
+            else if (h < dC) drawTile(g, 5, 2, c, r);
+          }
+        }
+      }
+      // ---- Yol ----
+      const pathModes = isDirt ? ["none", "none", "strip"] : ["winding", "winding", "cross", "none"];
+      const pathMode = pathModes[RI(0, pathModes.length - 1)];
+      const pathCol = new Array(rows).fill(null);
+      let pathHalf = rng() < 0.3 ? 2 : 1;
+      let bandRow = -99;
+      if (pathMode !== "none") {
+        const amp = R(0.5, 2.4), freq = R(0.22, 0.70), phase = R(0, 6.28), drift = RI(-2, 2);
+        for (let r = 0; r < rows; r++) {
+          const c0 = pathMode === "strip" ? cx + drift : cx + drift + Math.round(Math.sin(r * freq + phase) * amp);
+          pathCol[r] = c0;
+          for (let dc = -pathHalf; dc <= pathHalf; dc++) {
+            const c = c0 + dc;
+            if (c >= 1 && c < cols - 1) {
+              drawTile(g, 6, 0, c, r);
+              if (hash2d(c, r, 3 + hs) > 0.78) drawTile(g, 7, 0, c, r);
+            }
+          }
+        }
+        if (pathMode === "cross") {
+          bandRow = RI(Math.floor(rows * 0.25), Math.floor(rows * 0.60));
+          for (let c = 0; c < cols; c++) {
+            for (let dr = -1; dr <= 1; dr++) {
+              const rr = bandRow + dr;
+              if (rr >= 0 && rr < rows) {
+                drawTile(g, 6, 0, c, rr);
+                if (hash2d(c, rr, 8 + hs) > 0.80) drawTile(g, 7, 0, c, rr);
+              }
+            }
+          }
+        }
+      }
+
+      // ---- Taş duvarlar (ortada geçit açık) ----
+      const walls = []; // {r, c0, c1}
+      if (rng() < tpl.walls) {
+        for (let k = 0, n = RI(1, 3); k < n; k++) {
+          const row = RI(2, Math.max(3, Math.floor(rows * 0.62)));
+          if (walls.some(w => Math.abs(w.r - row) < 2)) continue;
+          const left = rng() < 0.5;
+          if (left) walls.push({ r: row, c0: 1, c1: Math.max(3, cx - RI(3, 5)) });
+          else walls.push({ r: row, c0: Math.min(cols - 4, cx + RI(3, 5)), c1: cols - 2 });
+          if (rng() < 0.55) {
+            // karşı tarafa da kısa bir parça
+            if (left) walls.push({ r: row, c0: Math.min(cols - 4, cx + RI(3, 5)), c1: cols - 2 });
+            else walls.push({ r: row, c0: 1, c1: Math.max(3, cx - RI(3, 5)) });
+          }
+        }
+        for (const w of walls) drawStoneWallRow(g, w.c0, w.c1, w.r, isDirt);
+      }
+
+      // ---- Göletler (şövalyenin merkez alanından uzakta) ----
+      const ponds = []; // tile rect
+      if (cols >= 12 && rows >= 8 && rng() < tpl.wet) {
+        const want = tpl.wet >= 0.9 ? RI(1, 3) : RI(1, 2);
+        for (let attempt = 0; attempt < 14 && ponds.length < want; attempt++) {
+          const w = RI(3, 5), h = RI(3, 4);
+          const left = rng() < 0.5;
+          const leftMax = Math.floor(cols * 0.34) - w;
+          const rightMin = Math.ceil(cols * 0.66);
+          const rightMax = cols - w - 1;
+          if (left && leftMax < 1) continue;
+          if (!left && rightMax < rightMin) continue;
+          const col = left ? RI(1, leftMax) : RI(rightMin, rightMax);
+          const maxRow = Math.min(rows - h - 1, Math.floor(rows * 0.72) - h);
+          if (maxRow < 2) continue;
+          const row = RI(2, maxRow);
+          if (col < 1 || col + w > cols - 1 || row + h > rows - 1) continue;
+          if (ponds.some(p => col < p.c + p.w + 1 && col + w + 1 > p.c && row < p.r + p.h + 1 && row + h + 1 > p.r)) continue;
+          let bad = false;
+          for (let r = row; r < row + h; r++) {
+            if (pathCol[r] !== null && pathCol[r] >= col - pathHalf - 1 && pathCol[r] <= col + w + pathHalf) bad = true;
+            if (walls.some(wl => wl.r === r && col <= wl.c1 && col + w - 1 >= wl.c0)) bad = true;
+          }
+          if (Math.abs(bandRow - (row + h / 2)) < h / 2 + 2) bad = true;
+          if (bad) continue;
+          ponds.push({ c: col, r: row, w, h });
+          drawPond(g, col, row, w, h, isDirt);
+        }
+      }
+
+      // ---- Dekor: kurallı rastgele yerleştirme ----
+      const knightY = getKnightHomeY(H);
+      const weights = [];
+      const wAdd = (type, wt) => { if (wt > 0 && PROPS[type]) weights.push([type, wt]); };
+      wAdd("treeBig", 2.2 * tpl.trees); wAdd("treeSlim", 2.0 * tpl.trees);
+      wAdd("bushBig", 1.2); wAdd("bushSmall", 1.2);
+      wAdd("mossyLog", isDirt ? 0.2 : 0.7);
+      wAdd(isDirt ? "rockPileD" : "rockPileG", 2.0 * tpl.rocks);
+      wAdd(isDirt ? "rockSmallD" : "rockSmallG", 1.6 * tpl.rocks);
+      wAdd("pebbles", 1.0 * tpl.rocks + 0.2);
+      wAdd("mushPair", 0.6); wAdd("mushBig", 0.5); wAdd("mushCluster", 0.5);
+      wAdd("reed1", 1.4 * tpl.wet); wAdd("reed2", 1.4 * tpl.wet);
+      const totalW = weights.reduce((s, w) => s + w[1], 0);
+      const pickType = () => {
+        let x = rng() * totalW;
+        for (const [t, wt] of weights) { x -= wt; if (x <= 0) return t; }
+        return weights[0][0];
+      };
+
+      const placed = [];
+      const okSpot = (x, y, minGap) => {
+        if (Math.abs(x - W / 2) < 130 && Math.abs(y - knightY) < 150) return false;
+        const col = Math.floor(x / TILE_PX), row = Math.floor(y / TILE_PX);
+        if (pathCol[row] !== null && pathCol[row] !== undefined && Math.abs(col - pathCol[row]) <= pathHalf + 1) return false;
+        if (Math.abs(row - bandRow) <= 2) return false;
+        for (const p of ponds) {
+          if (col >= p.c - 1 && col <= p.c + p.w && row >= p.r - 1 && row <= p.r + p.h + 1) return false;
+        }
+        for (const w of walls) {
+          if (Math.abs(row - w.r) <= 1 && col >= w.c0 - 1 && col <= w.c1 + 1) return false;
+        }
+        for (const q of placed) if (Math.hypot(q.x - x, q.y - y) < minGap) return false;
+        return true;
+      };
+
+      const target = Math.round(RI(15, 25) * Math.min(1.1, Math.max(0.55, W / 1200)));
+      for (let attempt = 0, count = 0; attempt < target * 14 && count < target; attempt++) {
+        const type = pickType();
+        const x = R(W * 0.04, W * 0.96), y = R(H * 0.16, H * 0.80);
+        const isTree = type.startsWith("tree");
+        if (isTree && x > W * 0.20 && x < W * 0.80 && y > H * 0.30) continue;
+        const gap = isTree ? 70 : 46;
+        if (!okSpot(x, y, gap)) continue;
+        placed.push({ x, y });
+        addP(type, x, y);
+        count++;
+      }
+      // Göletlerin kenarına sazlık
+      for (const p of ponds) {
+        for (let k = 0, n = RI(1, 3); k < n; k++) {
+          addP(rng() < 0.5 ? "cattail1" : "cattail2",
+               (p.c + R(0, p.w)) * TILE_PX, (p.r + p.h - R(0, 1.2)) * TILE_PX);
+        }
+      }
+      // Meşaleler
+      if (tpl.torches) {
+        for (let k = 0, n = RI(2, 4), attempt = 0; k < n && attempt < 60; attempt++) {
+          const x = R(W * 0.12, W * 0.88), y = R(H * 0.18, H * 0.58);
+          if (!okSpot(x, y, 120)) continue;
+          placed.push({ x, y });
+          torches.push({ x, y });
+          k++;
+        }
+      }
+
+      g.restore();
+      if (biome.overlay) {
+        g.fillStyle = biome.overlay;
+        g.fillRect(0, 0, bg.width, bg.height);
+      }
+      // Dekor çizimini her karede filtrelemek çok yavaş: filtreyi sahne oluşurken bir kez uygula
+      let decor = null;
+      if (decorImg.complete && decorImg.naturalWidth > 0) {
+        decor = document.createElement("canvas");
+        decor.width = decorImg.naturalWidth;
+        decor.height = decorImg.naturalHeight;
+        const dg = decor.getContext("2d");
+        dg.imageSmoothingEnabled = false;
+        if ("filter" in dg) dg.filter = biome.filter;
+        dg.drawImage(decorImg, 0, 0);
+      }
+      return { bg, props, torches, biome, decor };
+    }
+
+    function rebuildScenes() {
+      currentScene = createBiomeScene(currentSpec);
+      if (nextSpec) nextScene = createBiomeScene(nextSpec);
+    }
+    tilesetImg.onload = () => { rebuildScenes(); };
+    decorImg.onload = () => { if (tilesetImg.complete) rebuildScenes(); };
+
+    // ---------------------------------------------------------
+    // 7. ORTAM HAVA PARÇACIKLARI (Güneş tozu, yaprak, ateş böceği, kor)
+    // ---------------------------------------------------------
+    const weatherParticles = [];
+    function initWeather() {
+      weatherParticles.length = 0;
+      for (let i = 0; i < 28; i++) {
+        weatherParticles.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          phase: Math.random() * Math.PI * 2,
+          spd: 18 + Math.random() * 28,
+          size: 3 + Math.floor(Math.random() * 3),
+        });
+      }
+    }
+
+    function updateAndDrawWeather(dt, mode) {
+      for (const p of weatherParticles) {
+        p.phase += dt * 2.2;
+        if (mode === "leaves") {
+          p.x += (22 + Math.sin(p.phase) * 18) * dt;
+          p.y += p.spd * 1.15 * dt;
+        } else if (mode === "embers") {
+          p.x += Math.sin(p.phase) * 16 * dt;
+          p.y -= p.spd * 1.1 * dt;
+        } else if (mode === "fireflies") {
+          p.x += Math.cos(p.phase) * 20 * dt;
+          p.y += Math.sin(p.phase * 1.3) * 14 * dt;
+        } else if (mode === "dust") {
+          p.x += p.spd * 1.4 * dt;
+          p.y += Math.sin(p.phase) * 8 * dt;
+        } else {
+          p.x += Math.sin(p.phase) * 10 * dt;
+          p.y -= p.spd * 0.45 * dt;
+        }
+        if (p.x > canvas.width + 10) p.x = -10;
+        if (p.x < -10) p.x = canvas.width + 10;
+        if (p.y > canvas.height + 10) p.y = -10;
+        if (p.y < -10) p.y = canvas.height + 10;
+
+        if (mode === "leaves") {
+          ctx.fillStyle = p.size > 4 ? "#e67e22" : "#d93644";
+          ctx.globalAlpha = 0.85;
+          ctx.fillRect(Math.round(p.x), Math.round(p.y), p.size + 2, p.size);
+        } else if (mode === "embers") {
+          ctx.fillStyle = p.size > 4 ? "#ff6b6b" : "#ffe066";
+          ctx.globalAlpha = 0.55 + 0.4 * Math.sin(p.phase * 3);
+          ctx.fillRect(Math.round(p.x), Math.round(p.y), p.size, p.size);
+        } else if (mode === "fireflies") {
+          ctx.fillStyle = "#d4ff66";
+          ctx.globalAlpha = 0.35 + 0.6 * Math.abs(Math.sin(p.phase * 2));
+          ctx.fillRect(Math.round(p.x), Math.round(p.y), p.size, p.size);
+        } else if (mode === "dust") {
+          ctx.fillStyle = "#d6b892";
+          ctx.globalAlpha = 0.35;
+          ctx.fillRect(Math.round(p.x), Math.round(p.y), p.size + 2, 2);
+        } else {
+          ctx.fillStyle = "#fff4b8";
+          ctx.globalAlpha = 0.25 + 0.25 * Math.abs(Math.sin(p.phase));
+          ctx.fillRect(Math.round(p.x), Math.round(p.y), p.size, p.size);
+        }
+      }
+      ctx.globalAlpha = 1;
+    }
+
+    // ---------------------------------------------------------
+    // 8. OYUN DURUMU
+    // ---------------------------------------------------------
+    const QUESTION_TIME = 15.0;
+    const COMBO_SEQUENCE = ["yatay", "yatay", "yukari"];
+
+    let gamePhase = "playing"; // "playing" | "levelup" | "upgrade" | "transition" | "dying" | "dead"
+    let stage = 1;
+    let stageQ = 0;
+    let currentQ = null;
+    let stageCats = [];
+    let streak = 0;
+    let stageCorrectCount = 0;
+    let totalCorrect = 0;
+    let killCount = 0;
+    let zombieLevel = 1;
+
+    let qTimer = QUESTION_TIME;
+    let qLocked = false;
+    let transitionProgress = 0;
+    let levelupTimer = 0;
+    let levelupFrame = 0;
+    let deathTimer = 0;
+    let deathFrame = 0;
+    let deathRestartTimeout = null;
+    let nextQuestionTimeout = null;
+    let biomeBannerTimeout = null;
+    let marchDustTimer = 0;
+
+    function resetPlayerAttack() {
+      player.isAttacking = false;
+      player.attackFrame = 0;
+      player.attackTimer = 0;
+      player.hitApplied = false;
+    }
+
+    const player = {
+      x: 0, y: 0, dir: "down",
+      hp: 100, maxHp: 100,
+      damage: 28, attackSpeed: 1.0, range: 138, armor: 0, critChance: 0.10,
+      isAttacking: false, attackType: "yatay", comboStep: 0,
+      attackFrame: 0, attackTimer: 0, hitApplied: false,
+      hurtFlash: 0, walkFrame: 0, walkTimer: 0, moving: false,
+      upgradeCount: 0,
+    };
+
+    const zombies = [];
+    const particles = [];
+    const floatingTexts = [];
+    let spawnTimer = 0.4;
+
+    function showBiomeBanner(stageNum) {
+      const b = document.getElementById("biome-banner");
+      document.getElementById("bb-sub").textContent = "KUZEYE İLERLENDİ";
+      document.getElementById("bb-title").textContent = `Etap ${stageNum}`;
+      b.classList.add("show");
+      if (biomeBannerTimeout) clearTimeout(biomeBannerTimeout);
+      biomeBannerTimeout = setTimeout(() => {
+        biomeBannerTimeout = null;
+        b.classList.remove("show");
+      }, 2300);
+    }
+
+    function renderJourneyBar() {
+      const bar = document.getElementById("journey-bar");
+      bar.innerHTML = "";
+      const first = Math.max(1, stage - 2);
+      for (let k = first; k < first + 5; k++) {
+        const node = document.createElement("div");
+        const cls = k < stage ? "done" : (k === stage ? "active" : "");
+        node.className = `j-node ${cls}`;
+        node.innerHTML = `<span class="j-dot"></span><span>Etap ${k}</span>`;
+        bar.appendChild(node);
+      }
+    }
+
+    function getKnightHomeY(H = canvas.height) {
+      const b = knightBounds(canvas.width || window.innerWidth, H || window.innerHeight);
+      return Math.round((b.y0 + b.y1) * 0.5);
+    }
+
+    function knightBounds(W = canvas.width, H = canvas.height) {
+      const isCompact = W <= 720;
+      const hudEl = document.querySelector(".top-hud");
+      const dockEl = document.getElementById("quiz-dock");
+      const hudBottom = hudEl ? hudEl.getBoundingClientRect().bottom : (isCompact ? 112 : 76);
+      const dockVisible = dockEl && !dockEl.classList.contains("hidden");
+      const dockTop = dockVisible ? dockEl.getBoundingClientRect().top : (H - (isCompact ? 245 : 220));
+      const padX = isCompact ? Math.max(42, W * 0.14) : Math.max(80, W * 0.22);
+      const x0 = Math.min(padX, W * 0.42);
+      const x1 = Math.max(x0 + 20, W - x0);
+      const spriteHead = 36 * SCALE;
+      const y0 = Math.min(H - 120, Math.max(96, hudBottom + spriteHead * 0.65));
+      const y1 = Math.max(y0 + 24, Math.min(H - 60, dockTop - 16));
+      return { x0, x1, y0, y1 };
+    }
+
+    function clampKnight() {
+      const b = knightBounds();
+      player.x = Math.min(b.x1, Math.max(b.x0, player.x));
+      player.y = Math.min(b.y1, Math.max(b.y0, player.y));
+    }
+
+    function resetGame() {
+      if (deathRestartTimeout) { clearTimeout(deathRestartTimeout); deathRestartTimeout = null; }
+      if (nextQuestionTimeout) { clearTimeout(nextQuestionTimeout); nextQuestionTimeout = null; }
+      stage = 1; stageQ = 0; stageCorrectCount = 0; streak = 0;
+      totalCorrect = 0; killCount = 0; zombieLevel = 1;
+      gamePhase = "playing";
+
+      player.hp = 100; player.maxHp = 100; player.damage = 28;
+      player.attackSpeed = 1.0; player.range = 138; player.armor = 0;
+      player.critChance = 0.10; player.dir = "down";
+      resetPlayerAttack();
+      player.comboStep = 0; player.hurtFlash = 0; player.upgradeCount = 0;
+
+      zombies.length = 0; particles.length = 0; floatingTexts.length = 0;
+
+      document.getElementById("death-overlay").classList.add("hidden");
+      document.getElementById("upgrade-overlay").classList.add("hidden");
+      document.getElementById("quiz-dock").classList.remove("hidden");
+
+      currentSpec = newSceneSpec(-1);
+      currentScene = createBiomeScene(currentSpec);
+      nextScene = null; nextSpec = null;
+      player.x = canvas.width / 2;
+      player.y = getKnightHomeY(canvas.height);
+      clampKnight();
+      player.moving = false;
+
+      for (let i = 0; i < 4; i++) spawnZombie();
+      updateHUD();
+      renderJourneyBar();
+      showBiomeBanner(1);
+      loadQuestion();
+    }
+
+    function resize() {
+      const vw = window.visualViewport ? Math.round(window.visualViewport.width) : window.innerWidth;
+      const vh = window.visualViewport ? Math.round(window.visualViewport.height) : window.innerHeight;
+      const prevW = canvas.width || vw;
+      const prevH = canvas.height || vh;
+      updateScale();
+      canvas.width = vw;
+      canvas.height = vh;
+      if (!player.x) {
+        player.x = canvas.width / 2;
+        player.y = getKnightHomeY(canvas.height);
+      } else {
+        player.x = (player.x / prevW) * canvas.width;
+        player.y = (player.y / prevH) * canvas.height;
+      }
+      clampKnight();
+      ctx.imageSmoothingEnabled = false;
+      rebuildScenes();
+      initWeather();
+    }
+    window.addEventListener("resize", resize);
+    window.addEventListener("orientationchange", () => setTimeout(resize, 120));
+    if (window.visualViewport) {
+      window.visualViewport.addEventListener("resize", resize);
+    }
+
+    let toastTimeout = null;
+    function showToast(msg, kind = "") {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.className = "banner-toast show " + kind;
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => el.classList.remove("show"), 1800);
+    }
+
+    function updateHUD() {
+      document.getElementById("hud-stage").textContent = `Etap ${stage}`;
+      const pct = Math.max(0, Math.min(100, (player.hp / player.maxHp) * 100));
+      document.getElementById("hp-fill").style.width = `${pct}%`;
+      document.getElementById("hp-text").textContent = `${Math.ceil(player.hp)} / ${player.maxHp}`;
+      document.getElementById("st-dmg").textContent = Math.round(player.damage);
+      document.getElementById("st-spd").textContent = `${player.attackSpeed.toFixed(2)}x`;
+      document.getElementById("st-arm").textContent = player.armor;
+      document.getElementById("st-crit").textContent = `${Math.round(player.critChance * 100)}%`;
+      document.getElementById("st-zlv").textContent = zombieLevel;
+      document.getElementById("st-kills").textContent = killCount;
+      document.getElementById("st-correct").textContent = totalCorrect;
+      document.getElementById("st-streak").textContent = streak;
+    }
+
+    function loadQuestion() {
+      // Her etapta 3 soru: Present Simple, Present Continuous ve karışık soru (sırası her etapta değişir)
+      if (stageQ === 0) stageCats = shuffleArr(["sp", "pc", "mix"]);
+      currentQ = buildQuestion(drawQuestion(stageCats[stageQ], tierForStage(stage)));
+      qTimer = QUESTION_TIME;
+      qLocked = false;
+      document.getElementById("q-counter").innerHTML =
+        `Etap ${stage} • Soru ${stageQ + 1}/3 <span class="q-cat ${currentQ.cat}">${CAT_LABEL[currentQ.cat]}</span>`;
+      document.getElementById("q-text").textContent = currentQ.q;
+      const ex = document.getElementById("q-explain");
+      ex.className = "q-explain";
+      ex.textContent = "";
+
+      const wrap = document.getElementById("q-options");
+      wrap.innerHTML = "";
+      const letters = ["A", "B", "C", "D"];
+      currentQ.opts.forEach((opt, idx) => {
+        const btn = document.createElement("button");
+        btn.className = "opt-btn";
+        btn.textContent = `${letters[idx]}) ${opt}`;
+        btn.onclick = () => handleAnswer(idx, btn);
+        wrap.appendChild(btn);
+      });
+    }
+
+    function handleAnswer(selectedIdx, clickedBtn) {
+      if (qLocked || gamePhase !== "playing") return;
+      qLocked = true;
+      const qObj = currentQ;
+      const buttons = [...document.querySelectorAll(".opt-btn")];
+      buttons.forEach(b => b.disabled = true);
+
+      const isCorrect = (selectedIdx === qObj.a);
+      if (buttons[qObj.a]) buttons[qObj.a].classList.add("correct");
+      const ex = document.getElementById("q-explain");
+
+      if (isCorrect) {
+        stageCorrectCount++;
+        totalCorrect++;
+        streak++;
+        let heal = 12;
+        if (streak >= 3) heal += 8;
+        player.hp = Math.min(player.maxHp, player.hp + heal);
+        const label = streak >= 3 ? `SERİ x${streak}! +${heal} CAN` : `+${heal} CAN • GÜÇLENDİ!`;
+        floatingTexts.push({ x: player.x, y: player.y - 90, text: label, color: "#c5e87a", life: 1.0 });
+        showToast(streak >= 3 ? `Doğru! ${streak} soruluk seri!` : "Doğru Cevap! Şövalye güç kazandı!", "good");
+        ex.className = "q-explain show";
+        ex.textContent = "✔ Doğru! " + qObj.e;
+      } else {
+        streak = 0;
+        if (clickedBtn) clickedBtn.classList.add("wrong");
+        zombieLevel++;
+        spawnZombie(true);
+        spawnZombie(true);
+        floatingTexts.push({ x: player.x, y: player.y - 90, text: "ZOMBİLER GÜÇLENDİ!", color: "#ff6b6b", life: 1.1 });
+        showToast(selectedIdx === -1 ? "Süre Doldu! Zombiler güçlendi!" : "Yanlış Cevap! Zombiler güçlendi!", "danger");
+        ex.className = "q-explain show bad";
+        ex.textContent = `✘ Doğru cevap: ${qObj.ok}. ` + qObj.e;
+      }
+      updateHUD();
+
+      // Doğruysa kısa, yanlışsa açıklamayı okumak için biraz daha uzun bekle
+      if (nextQuestionTimeout) clearTimeout(nextQuestionTimeout);
+      nextQuestionTimeout = setTimeout(() => {
+        nextQuestionTimeout = null;
+        if (gamePhase !== "playing") return;
+        stageQ++;
+        if (stageQ >= 3) openUpgradeModal();
+        else loadQuestion();
+      }, isCorrect ? 1700 : 2800);
+    }
+
+    function openUpgradeModal() {
+      if (nextQuestionTimeout) { clearTimeout(nextQuestionTimeout); nextQuestionTimeout = null; }
+      resetPlayerAttack();
+      gamePhase = "upgrade";
+      document.getElementById("quiz-dock").classList.add("hidden");
+      const overlay = document.getElementById("upgrade-overlay");
+      const cardsWrap = document.getElementById("upgrade-cards");
+      cardsWrap.innerHTML = "";
+
+      const perfect = (stageCorrectCount === 3);
+      document.getElementById("upg-title").textContent =
+        perfect ? `Kusursuz Etap! (3/3 Doğru)` : `Etap ${stage} Bitti! (${stageCorrectCount}/3 Doğru)`;
+      document.getElementById("upg-subtitle").textContent = perfect
+        ? "Hepsini bildin, 4 güçlendirmeden birini seç ve yeni yola çık!"
+        : "Bir güçlendirme seç ve kuzeydeki yeni yola ilerle.";
+
+      const pool = shuffleArr([...UPGRADES]).slice(0, perfect ? 4 : 3);
+      for (const upg of pool) {
+        const card = document.createElement("button");
+        card.className = "upg-card";
+        card.innerHTML = `
+          <img src="${upg.icon}" alt="${upg.name}" />
+          <div class="upg-name">${upg.name}</div>
+          <div class="upg-desc">${upg.desc}</div>
+        `;
+        card.onclick = () => selectUpgrade(upg);
+        cardsWrap.appendChild(card);
+      }
+      overlay.classList.remove("hidden");
+    }
+
+    function selectUpgrade(upg) {
+      upg.apply();
+      player.upgradeCount++;
+      document.getElementById("upgrade-overlay").classList.add("hidden");
+      updateHUD();
+
+      gamePhase = "levelup";
+      levelupTimer = 0;
+      levelupFrame = 0;
+      zombies.length = 0;
+      for (let i = 0; i < 20; i++) {
+        const ang = (Math.PI * 2 * i) / 20;
+        particles.push({
+          x: player.x, y: player.y - 36,
+          vx: Math.cos(ang) * 140, vy: Math.sin(ang) * 90 - 40,
+          size: 5, life: 0.65, maxLife: 0.65,
+          color: i % 2 === 0 ? "#ffe066" : "#ffffff",
+        });
+      }
+      showToast(`${upg.name} kazanıldı!`, "good");
+    }
+
+    function startUpwardMapTransition() {
+      resetPlayerAttack();
+      gamePhase = "transition";
+      transitionProgress = 0;
+      nextSpec = newSceneSpec(currentSpec.theme);
+      nextScene = createBiomeScene(nextSpec);
+      player.dir = "up";
+      showBiomeBanner(stage + 1);
+    }
+
+    function triggerPlayerDeath() {
+      if (nextQuestionTimeout) { clearTimeout(nextQuestionTimeout); nextQuestionTimeout = null; }
+      resetPlayerAttack();
+      gamePhase = "dying";
+      deathTimer = 0;
+      deathFrame = 0;
+      document.getElementById("quiz-dock").classList.add("hidden");
+      document.getElementById("upgrade-overlay").classList.add("hidden");
+      showToast("Şövalye yenildi!", "danger");
+    }
+
+    document.getElementById("restart-now").onclick = resetGame;
+
+    // ---------------------------------------------------------
+    // 9. ZOMBİ & SAVAŞ
+    // ---------------------------------------------------------
+    function spawnZombie(enraged = false) {
+      const side = Math.floor(Math.random() * 4);
+      const pad = 45;
+      let zx, zy;
+      if (side === 0) {
+        zx = player.x + (Math.random() - 0.5) * Math.min(canvas.width * 0.5, 380);
+        zy = -pad;
+      } else if (side === 1) {
+        zx = player.x + (Math.random() - 0.5) * Math.min(canvas.width * 0.5, 380);
+        zy = canvas.height + pad;
+      } else if (side === 2) {
+        zx = -pad;
+        zy = player.y + (Math.random() - 0.5) * 220;
+      } else {
+        zx = canvas.width + pad;
+        zy = player.y + (Math.random() - 0.5) * 220;
+      }
+
+      const r = Math.random();
+      let variant = "koylu";
+      if (enraged || zombieLevel >= 3) variant = r < 0.25 ? "koylu" : (r < 0.65 ? "muhafiz" : "veba");
+      else if (zombieLevel === 2)      variant = r < 0.45 ? "koylu" : (r < 0.80 ? "muhafiz" : "veba");
+      else                             variant = r < 0.60 ? "koylu" : (r < 0.85 ? "muhafiz" : "veba");
+
+      const baseHp = variant === "muhafiz" ? 34 : (variant === "veba" ? 26 : 22);
+      const maxHp = Math.round(baseHp + (zombieLevel - 1) * 14);
+      const speed = (variant === "veba" ? 86 : 68) + Math.min(55, (zombieLevel - 1) * 7) + Math.random() * 18;
+      const dmg = 5 + (zombieLevel - 1) * 3;
+
+      zombies.push({
+        x: zx, y: zy, variant, speed, hp: maxHp, maxHp, dmg,
+        dir: "down", frame: Math.floor(Math.random() * 4),
+        animTimer: 0, biteCooldown: 0.4, hitFlash: 0,
+      });
+    }
+
+    function getDirectionTo(tx, ty) {
+      const dx = tx - player.x, dy = ty - player.y;
+      if (Math.abs(dx) >= Math.abs(dy)) return dx >= 0 ? "right" : "left";
+      return dy >= 0 ? "down" : "up";
+    }
+
+    function startAttackToward(dir) {
+      player.dir = dir;
+      player.attackType = COMBO_SEQUENCE[player.comboStep];
+      const hitNum = player.comboStep + 1;
+      player.comboStep = (player.comboStep + 1) % COMBO_SEQUENCE.length;
+      player.isAttacking = true;
+      player.attackFrame = 0;
+      player.attackTimer = 0;
+      player.hitApplied = false;
+      playSwordSound(hitNum);
+    }
+
+    function applySlashHit() {
+      const isHeavy = (player.attackType === "yukari");
+      const scaleFactor = SCALE / 3;
+      const hitRange = (isHeavy ? player.range + 28 : player.range + 14) * scaleFactor;
+      const dirVec = {
+        right: { x: 1, y: 0 }, left: { x: -1, y: 0 },
+        down:  { x: 0, y: 1 }, up:   { x: 0, y: -1 },
+      }[player.dir];
+
+      const killedVariants = [];
+      for (let i = zombies.length - 1; i >= 0; i--) {
+        const z = zombies[i];
+        const dx = z.x - player.x, dy = z.y - player.y;
+        const dist = Math.hypot(dx, dy);
+        const dot = dist > 0 ? (dx * dirVec.x + dy * dirVec.y) / dist : 1;
+
+        if (dist <= 64 * scaleFactor || (dist <= hitRange && dot > 0.10)) {
+          const isCrit = Math.random() < player.critChance;
+          const dmg = Math.round(player.damage * (isHeavy ? 1.35 : 1.0) * (isCrit ? 2.0 : 1.0));
+          z.hp -= dmg;
+          z.hitFlash = 0.14;
+          if (dist > 1) {
+            z.x += (dx / dist) * (isHeavy ? 26 : 16);
+            z.y += (dy / dist) * (isHeavy ? 26 : 16);
+          }
+          floatingTexts.push({
+            x: z.x, y: z.y - 68,
+            text: isCrit ? `${dmg}!` : `${dmg}`,
+            color: isCrit ? "#ffe066" : "#ffffff",
+            life: 0.65,
+          });
+          if (z.hp <= 0) {
+            killedVariants.push(z.variant);
+            killCount++;
+            const cols = ZOMBIE_COLORS[z.variant];
+            for (let p = 0; p < 12; p++) {
+              const ang = Math.random() * Math.PI * 2;
+              const spd = 55 + Math.random() * 125;
+              particles.push({
+                x: z.x + (Math.random() - 0.5) * 20, y: z.y - 34 + (Math.random() - 0.5) * 26,
+                vx: Math.cos(ang) * spd, vy: Math.sin(ang) * spd - 30,
+                size: p % 3 === 0 ? 6 : 4, life: 0.30 + Math.random() * 0.2, maxLife: 0.5,
+                color: p < 3 ? "#ffffff" : (p < 6 ? "#ffe066" : cols[p % cols.length]),
+              });
+            }
+            zombies.splice(i, 1);
+          }
+        }
+      }
+      if (killedVariants.length > 0) {
+        killedVariants.forEach((v, idx) => playZombieDeathSound(v, idx, killedVariants.length));
+        updateHUD();
+      }
+    }
+
+    // ---------------------------------------------------------
+    // 10. ANA DÖNGÜ
+    // ---------------------------------------------------------
+    let lastTime = performance.now();
+
+    function update(dt) {
+      if (player.hurtFlash > 0) player.hurtFlash -= dt;
+
+      if (gamePhase === "playing") {
+        if (!qLocked) {
+          qTimer -= dt;
+          if (qTimer <= 0) { qTimer = 0; handleAnswer(-1, null); }
+          const tFill = document.getElementById("timer-fill");
+          tFill.style.width = `${(qTimer / QUESTION_TIME) * 100}%`;
+          tFill.style.backgroundColor = qTimer < 3.5 ? "#ff6b6b" : (qTimer < 7 ? "#ffe066" : "#8cc63f");
+          document.getElementById("q-timer").textContent = `${qTimer.toFixed(1)} sn`;
+        }
+
+        spawnTimer -= dt;
+        if (spawnTimer <= 0) {
+          const maxZ = Math.min(14, 5 + zombieLevel * 2);
+          if (zombies.length < maxZ) spawnZombie();
+          spawnTimer = Math.max(0.55, 1.35 - zombieLevel * 0.10);
+        }
+
+        let nearest = null, nearestDist = Infinity;
+        for (const z of zombies) {
+          if (z.hitFlash > 0) z.hitFlash -= dt;
+          const dx = player.x - z.x, dy = player.y - z.y;
+          const dist = Math.hypot(dx, dy);
+          if (dist > 40) {
+            z.x += (dx / dist) * z.speed * dt;
+            z.y += (dy / dist) * z.speed * dt;
+          } else {
+            z.biteCooldown -= dt;
+            if (z.biteCooldown <= 0) {
+              z.biteCooldown = 0.85;
+              const taken = Math.max(2, z.dmg - player.armor);
+              player.hp = Math.max(0, player.hp - taken);
+              player.hurtFlash = 0.18;
+              floatingTexts.push({ x: player.x, y: player.y - 78, text: `-${taken}`, color: "#ff6b6b", life: 0.7 });
+              updateHUD();
+              if (player.hp <= 0) { triggerPlayerDeath(); return; }
+            }
+          }
+          if (Math.abs(dx) >= Math.abs(dy)) z.dir = dx >= 0 ? "right" : "left";
+          else z.dir = dy >= 0 ? "down" : "up";
+          z.animTimer += dt;
+          if (z.animTimer >= 0.14) { z.animTimer = 0; z.frame = (z.frame + 1) % 4; }
+          if (dist < nearestDist) { nearestDist = dist; nearest = z; }
+        }
+
+        // Şövalye sahada dolaşır: en yakın zombiye doğru ilerler, zombi yoksa ortaya döner
+        player.moving = false;
+        {
+          let mx = 0, my = 0, spd = 0;
+          const scaleFactor = SCALE / 3;
+          if (nearest && nearestDist > 70 * scaleFactor) {
+            mx = nearest.x - player.x; my = nearest.y - player.y; spd = 58 * scaleFactor;
+          } else if (!nearest) {
+            const hx = canvas.width / 2, hy = getKnightHomeY(canvas.height);
+            mx = hx - player.x; my = hy - player.y; spd = 40 * scaleFactor;
+            if (Math.hypot(mx, my) < 14) spd = 0;
+          }
+          const ml = Math.hypot(mx, my);
+          if (spd > 0 && ml > 0) {
+            player.x += (mx / ml) * spd * dt;
+            player.y += (my / ml) * spd * dt;
+            clampKnight();
+            player.moving = true;
+          }
+        }
+        if (player.moving) {
+          player.walkTimer += dt;
+          if (player.walkTimer >= 0.12) { player.walkTimer = 0; player.walkFrame = (player.walkFrame + 1) % 4; }
+        }
+        if (!player.isAttacking) {
+          if (nearest) {
+            const targetDir = getDirectionTo(nearest.x, nearest.y);
+            player.dir = targetDir;
+            if (nearestDist <= player.range * (SCALE / 3)) startAttackToward(targetDir);
+          }
+        } else {
+          const baseDur = player.attackType === "yukari" ? [0.10, 0.08, 0.09, 0.10] : [0.085, 0.075, 0.085, 0.09];
+          player.attackTimer += dt;
+          while (player.isAttacking) {
+            if (player.attackFrame === 1 && !player.hitApplied) { player.hitApplied = true; applySlashHit(); }
+            const curDur = baseDur[player.attackFrame] / player.attackSpeed;
+            if (player.attackTimer < curDur) break;
+            player.attackTimer -= curDur;
+            player.attackFrame++;
+            if (player.attackFrame >= 4) {
+              player.isAttacking = false;
+              player.attackFrame = 0;
+              player.attackTimer = 0;
+              break;
+            }
+          }
+        }
+      } else if (gamePhase === "levelup") {
+        levelupTimer += dt;
+        if (levelupTimer >= 0.17) {
+          levelupTimer = 0;
+          levelupFrame++;
+          if (levelupFrame >= 4) startUpwardMapTransition();
+        }
+      } else if (gamePhase === "transition") {
+        // Akıcı kuzeye yürüyüş + ayak izi toz efektleri!
+        transitionProgress += dt / 2.2;
+        player.walkTimer += dt;
+        if (player.walkTimer >= 0.10) {
+          player.walkTimer = 0;
+          player.walkFrame = (player.walkFrame + 1) % 4;
+        }
+        marchDustTimer -= dt;
+        if (marchDustTimer <= 0) {
+          marchDustTimer = 0.08;
+          particles.push({
+            x: player.x + (Math.random() - 0.5) * 26,
+            y: player.y + 4,
+            vx: (Math.random() - 0.5) * 24,
+            vy: 65 + Math.random() * 45,
+            size: 5, life: 0.35, maxLife: 0.35, color: "#d6c8a8",
+          });
+        }
+        if (transitionProgress >= 1.0) {
+          currentSpec = nextSpec;
+          currentScene = nextScene;
+          nextScene = null; nextSpec = null;
+          // Şövalye ışınlanmadan, yeni haritaya yürüdüğü noktadan devam eder
+          clampKnight();
+          stage++;
+          stageQ = 0;
+          stageCorrectCount = 0;
+          zombieLevel++;
+          gamePhase = "playing";
+          document.getElementById("quiz-dock").classList.remove("hidden");
+          player.hp = Math.min(player.maxHp, player.hp + 20);
+          const hordeStage = (stage % 5 === 0);
+          for (let i = 0; i < (hordeStage ? 8 : 4); i++) spawnZombie();
+          if (hordeStage) showToast("ZOMBİ SÜRÜSÜ! Dikkat et, şövalye!", "danger");
+          updateHUD();
+          renderJourneyBar();
+          loadQuestion();
+        }
+      } else if (gamePhase === "dying") {
+        deathTimer += dt;
+        if (deathTimer >= 0.24) {
+          deathTimer = 0;
+          if (deathFrame < 3) deathFrame++;
+          else {
+            gamePhase = "dead";
+            document.getElementById("death-summary").textContent =
+              `Etap ${stage}'de yenildin • ${totalCorrect} doğru cevap • ${killCount} zombi kesildi. 3 saniye içinde baştan başlıyor...`;
+            document.getElementById("death-overlay").classList.remove("hidden");
+            deathRestartTimeout = setTimeout(resetGame, 3000);
+          }
+        }
+      }
+
+      for (let i = particles.length - 1; i >= 0; i--) {
+        const p = particles[i];
+        p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 200 * dt; p.life -= dt;
+        if (p.life <= 0) particles.splice(i, 1);
+      }
+      for (let i = floatingTexts.length - 1; i >= 0; i--) {
+        const ft = floatingTexts[i];
+        ft.y -= 36 * dt; ft.life -= dt;
+        if (ft.life <= 0) floatingTexts.splice(i, 1);
+      }
+    }
+
+    function drawTorch(x, y, nowSec) {
+      const flick = Math.sin(nowSec * 14 + x) * 4;
+      // Meşale direği
+      ctx.fillStyle = "#382213";
+      ctx.fillRect(Math.round(x - 4), Math.round(y - 24), 8, 26);
+      // Alev
+      ctx.fillStyle = "#d93644";
+      ctx.fillRect(Math.round(x - 6), Math.round(y - 34), 12, 12);
+      ctx.fillStyle = "#ffe066";
+      ctx.fillRect(Math.round(x - 3), Math.round(y - 32 - flick * 0.3), 6, 8);
+      // Işık halesi
+      const grad = ctx.createRadialGradient(x, y - 28, 4, x, y - 28, 72 + flick);
+      grad.addColorStop(0, "rgba(255, 180, 60, 0.38)");
+      grad.addColorStop(1, "rgba(255, 120, 20, 0)");
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.arc(x, y - 28, 72 + flick, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    function draw(nowSec, dt) {
+      ctx.imageSmoothingEnabled = false;
+      const H = canvas.height;
+      // Smooth ease-in-out scroll during upward march
+      const ease = transitionProgress < 0.5
+        ? 2 * transitionProgress * transitionProgress
+        : 1 - Math.pow(-2 * transitionProgress + 2, 2) / 2;
+      const scrollY = (gamePhase === "transition") ? Math.round(ease * H) : 0;
+
+      if (currentScene && currentScene.bg) ctx.drawImage(currentScene.bg, 0, scrollY);
+      if (gamePhase === "transition" && nextScene && nextScene.bg) {
+        ctx.drawImage(nextScene.bg, 0, scrollY - H);
+      }
+
+      const renderList = [];
+      if (decorImg.complete && decorImg.naturalWidth > 0) {
+        if (currentScene) {
+          for (const prop of currentScene.props) {
+            renderList.push({ kind: "prop", y: prop.y + scrollY, prop, yOff: scrollY, decor: currentScene.decor });
+          }
+        }
+        if (gamePhase === "transition" && nextScene) {
+          for (const prop of nextScene.props) {
+            renderList.push({ kind: "prop", y: prop.y + scrollY - H, prop, yOff: scrollY - H, decor: nextScene.decor });
+          }
+        }
+      }
+
+      // Şövalye
+      let kImg, kw, kh, kax, kay, kFlip = false;
+      if (gamePhase === "levelup") {
+        kImg = knightSprites.levelup[Math.min(3, levelupFrame)];
+        kw = 48 * SCALE; kh = 48 * SCALE; kax = 24 * SCALE; kay = 44 * SCALE;
+      } else if (gamePhase === "dying" || gamePhase === "dead") {
+        kImg = knightSprites.death[Math.min(3, deathFrame)];
+        kw = 48 * SCALE; kh = 48 * SCALE; kax = 24 * SCALE; kay = 44 * SCALE;
+      } else if (gamePhase === "transition") {
+        kImg = knightSprites.walk.up[player.walkFrame];
+        kw = 32 * SCALE; kh = 33 * SCALE; kax = 16 * SCALE; kay = 32 * SCALE;
+      } else if (player.isAttacking) {
+        kFlip = (player.dir === "left");
+        const kBase = kFlip ? "right" : player.dir;
+        kImg = knightSprites.attack[`${kBase}_${player.attackType}`][player.attackFrame];
+        kw = 48 * SCALE; kh = 48 * SCALE; kax = 24 * SCALE; kay = 44 * SCALE;
+      } else {
+        kFlip = (player.dir === "left");
+        const kBase = kFlip ? "right" : player.dir;
+        kImg = knightSprites.walk[kBase][player.moving ? player.walkFrame : 0];
+        kw = 32 * SCALE; kh = 33 * SCALE; kax = 16 * SCALE; kay = 32 * SCALE;
+      }
+      renderList.push({ kind: "player", x: player.x, y: player.y, img: kImg, w: kw, h: kh, ax: kax, ay: kay, flip: kFlip });
+
+      for (const z of zombies) {
+        const zFlip = (z.dir === "left");
+        const zBase = zFlip ? "right" : z.dir;
+        renderList.push({
+          kind: "zombie", z, x: z.x, y: z.y,
+          img: zombieSprites[z.variant][zBase][z.frame],
+          w: 32 * SCALE, h: 33 * SCALE, ax: 16 * SCALE, ay: 32 * SCALE, flip: zFlip,
+        });
+      }
+
+      renderList.sort((a, b) => a.y - b.y);
+
+      for (const ent of renderList) {
+        if (ent.kind === "prop") {
+          const d = ent.prop.def;
+          const dw = d.w * SCALE, dh = d.h * SCALE;
+          const dx = Math.round(ent.prop.x - dw / 2);
+          const dy = Math.round(ent.prop.y + ent.yOff - d.footOffset * SCALE);
+          ctx.drawImage(ent.decor || decorImg, d.x, d.y, d.w, d.h, dx, dy, dw, dh);
+        } else {
+          // Güçlendikçe şövalyenin altında altın güç halesi belirir!
+          if (ent.kind === "player" && player.upgradeCount > 0 && gamePhase !== "dying" && gamePhase !== "dead") {
+            const pulse = 0.25 + 0.12 * Math.sin(nowSec * 5);
+            const r = (15 + Math.min(8, player.upgradeCount * 2)) * SCALE;
+            ctx.fillStyle = `rgba(255, 224, 102, ${pulse})`;
+            ctx.beginPath();
+            ctx.ellipse(ent.x, ent.y - 2, r, r * 0.36, 0, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          ctx.fillStyle = "rgba(12, 24, 14, 0.36)";
+          ctx.beginPath();
+          ctx.ellipse(ent.x, ent.y - 2, 11 * SCALE, 4 * SCALE, 0, 0, Math.PI * 2);
+          ctx.fill();
+
+          if (ent.img && ent.img.complete && ent.img.naturalWidth > 0) {
+            ctx.save();
+            ctx.translate(Math.round(ent.x), Math.round(ent.y));
+            if (ent.flip) ctx.scale(-1, 1);
+            const isFlashing = (ent.kind === "player" && player.hurtFlash > 0) || (ent.kind === "zombie" && ent.z.hitFlash > 0);
+            if (isFlashing && "filter" in ctx) {
+              ctx.filter = "brightness(2.1)";
+            }
+            ctx.drawImage(ent.img, -ent.ax, -ent.ay, ent.w, ent.h);
+            if (isFlashing && !("filter" in ctx)) {
+              ctx.globalCompositeOperation = "lighter";
+              ctx.globalAlpha = 0.45;
+              ctx.drawImage(ent.img, -ent.ax, -ent.ay, ent.w, ent.h);
+            }
+            ctx.restore();
+          }
+
+          if (ent.kind === "zombie" && ent.z.hp < ent.z.maxHp) {
+            const bw = Math.round(44 * (SCALE / 3)), bh = 5;
+            const bx = Math.round(ent.x - bw / 2), by = Math.round(ent.y - 35 * SCALE);
+            ctx.fillStyle = "#1a1014";
+            ctx.fillRect(bx - 1, by - 1, bw + 2, bh + 2);
+            ctx.fillStyle = "#ff6b6b";
+            ctx.fillRect(bx, by, Math.max(0, Math.round(bw * (ent.z.hp / ent.z.maxHp))), bh);
+          }
+
+          if (ent.kind === "player" && gamePhase !== "dying" && gamePhase !== "dead") {
+            const bw = Math.round(58 * (SCALE / 3)), bh = 6;
+            const bx = Math.round(ent.x - bw / 2), by = Math.round(ent.y - 36 * SCALE);
+            ctx.fillStyle = "#141c16";
+            ctx.fillRect(bx - 1, by - 1, bw + 2, bh + 2);
+            ctx.fillStyle = player.hp / player.maxHp < 0.35 ? "#ff6b6b" : "#8cc63f";
+            ctx.fillRect(bx, by, Math.max(0, Math.round(bw * (player.hp / player.maxHp))), bh);
+          }
+        }
+      }
+
+      // Lanetli Avlu meşaleleri
+      if (currentScene && currentScene.torches) {
+        for (const t of currentScene.torches) drawTorch(t.x, t.y + scrollY, nowSec);
+      }
+      if (gamePhase === "transition" && nextScene && nextScene.torches) {
+        for (const t of nextScene.torches) drawTorch(t.x, t.y + scrollY - H, nowSec);
+      }
+
+      // Ortam hava efektleri (güneş tozu / kanyon tozu / ateş böceği / sonbahar yaprağı / kor)
+      const activeBiome = (gamePhase === "transition" && transitionProgress > 0.5 && nextScene)
+        ? nextScene.biome
+        : (currentScene ? currentScene.biome : { weather: "sunmotes" });
+      updateAndDrawWeather(dt, activeBiome.weather);
+
+      for (const p of particles) {
+        ctx.globalAlpha = Math.max(0, p.life / p.maxLife);
+        ctx.fillStyle = p.color;
+        ctx.fillRect(Math.round(p.x), Math.round(p.y), p.size, p.size);
+      }
+      ctx.globalAlpha = 1;
+
+      ctx.font = "bold 14px system-ui, sans-serif";
+      ctx.textAlign = "center";
+      for (const ft of floatingTexts) {
+        ctx.globalAlpha = Math.min(1, ft.life * 1.5);
+        ctx.fillStyle = "#000";
+        ctx.fillText(ft.text, Math.round(ft.x) + 1, Math.round(ft.y) + 1);
+        ctx.fillStyle = ft.color;
+        ctx.fillText(ft.text, Math.round(ft.x), Math.round(ft.y));
+      }
+      ctx.globalAlpha = 1;
+    }
+
+    function loop(now) {
+      const dt = Math.min(0.05, (now - lastTime) / 1000);
+      lastTime = now;
+      update(dt);
+      draw(now / 1000, dt);
+      requestAnimationFrame(loop);
+    }
+
+    const questionLoading = document.getElementById("question-loading");
+    window.quizQuestions.ready.then(bank => {
+      const items = bank.knight_rush;
+      if (!Array.isArray(items) || items.length !== 500) throw new Error("Invalid question bank");
+      RAW_QUESTIONS = items.map(toRawQuestion);
+      QUESTIONS = RAW_QUESTIONS.map(([c, t, q, ok, w1, w2, w3, e], id) =>
+        ({ id, c, t, q, ok, wrong: [w1, w2, w3], e }));
+      if (questionLoading) questionLoading.remove();
+      resize();
+      resetGame();
+      requestAnimationFrame(loop);
+    }).catch(err => {
+      console.error(err);
+      document.getElementById("ql-msg").textContent =
+        "Questions could not be loaded. Check your connection and refresh. / " +
+        "Sorular yüklenemedi. Bağlantını kontrol edip sayfayı yenile.";
+    });
+  </script>
+</body>
+</html>
