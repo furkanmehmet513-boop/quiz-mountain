@@ -36,6 +36,7 @@
       top: calc(10px + env(safe-area-inset-top, 0px));
       left: calc(10px + env(safe-area-inset-left, 0px));
       right: calc(10px + env(safe-area-inset-right, 0px));
+      padding-right: 96px; /* sabit çıkış butonu için nefes payı */
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
@@ -394,7 +395,7 @@
     @media (max-width: 720px) {
       #qmExit{width:44px;padding:0;justify-content:center}
       #qmExit span{display:none}
-      .top-hud{right:64px}
+      .top-hud{right:64px;padding-right:0}
       .journey-bar { display: none; }
       .top-hud { flex-direction: column; align-items: stretch; gap: 6px; }
       .panel { padding: 6px 9px; border-radius: 8px; }
